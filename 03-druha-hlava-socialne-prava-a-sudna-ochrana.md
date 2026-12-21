@@ -210,7 +210,7 @@ Odsek 2 obsahuje dve práva. Prvé je právo každého vykonať platbu za nákup
 
 Odsek 3 umožňuje zákonu ustanoviť podmienky a obmedzenia práva podľa odseku 2, napríklad obmedzenie platieb v hotovosti nad určitú sumu z dôvodu predchádzania daňovým únikom.
 
-Ustanovenie je zaradené medzi hospodárske, sociálne a kultúrne práva a nadväzuje na slobodu podnikania (čl. 35) a ochranu vlastníctva (čl. 20). Keďže čl. 39a nie je uvedený v čl. 51 ods. 1, možno sa ho dovolávať priamo, a nie len v medziach vykonávacieho zákona; obmedzenia podľa odseku 3 však musia spĺňať požiadavky čl. 13 ods. 2 až 4.
+Ustanovenie je zaradené medzi hospodárske, sociálne a kultúrne práva a nadväzuje na slobodu podnikania (čl. 35) a ochranu vlastníctva (čl. 20). Čl. 51 ods. 1 obmedzuje možnosť domáhať sa práv uvedených v „čl. 38 až 42“ len na medze vykonávacích zákonov; keďže čl. 39a leží číselne v tomto rozpätí, treba počítať s výkladom, že aj práv podľa čl. 39a sa možno domáhať len v medziach zákona. Tomu zodpovedá aj odsek 3, ktorý zákonnú úpravu podmienok a obmedzení výslovne predpokladá; obmedzenia však musia spĺňať požiadavky čl. 13 ods. 2 až 4.
 
 Príklad: Predajňa potravín, ktorá by bez akéhokoľvek dôvodu odmietala prijímať platby v hotovosti a akceptovala len platobné karty, by konala v rozpore s čl. 39a ods. 2.
 
