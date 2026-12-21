@@ -1,0 +1,569 @@
+# Kapitola komentára 03 — Druhá hlava, štvrtý až ôsmy oddiel — Práva menšín, hospodárske, sociálne a kultúrne práva, životné prostredie, súdna ochrana, spoločné ustanovenia (Čl. 33 – Čl. 54)
+
+#### DRUHÁ HLAVA — ZÁKLADNÉ PRÁVA A SLOBODY
+
+#### Štvrtý oddiel — PRÁVA NÁRODNOSTNÝCH MENŠÍN A ETNICKÝCH SKUPÍN
+
+### Čl. 33
+
+**Znenie predpisu:**
+
+> Príslušnosť ku ktorejkoľvek národnostnej menšine alebo etnickej skupine nesmie byť nikomu na ujmu.
+
+Článok 33 otvára štvrtý oddiel druhej hlavy o právach národnostných menšín a etnických skupín. Obsahuje všeobecný zákaz: príslušnosť ku ktorejkoľvek národnostnej menšine alebo etnickej skupine nesmie byť nikomu na ujmu.
+
+Ustanovenie je osobitným prejavom všeobecného zákazu diskriminácie podľa čl. 12 ods. 2, ktorý medzi zakázanými dôvodmi uvádza aj príslušnosť k národnosti alebo etnickej skupine. Čl. 33 však zdôrazňuje, že ani samotná príslušnosť (nielen jej prejav) nesmie viesť k akejkoľvek ujme. Na rozdiel od čl. 34 sa čl. 33 vzťahuje na „nikoho“, teda nielen na občanov.
+
+O príslušnosti k menšine rozhoduje podľa čl. 12 ods. 3 jednotlivec slobodne. Štát teda nemôže nikomu „priradiť“ príslušnosť k menšine proti jeho vôli a nemôže ho za ňu ani za jej neuvedenie postihovať.
+
+Príklad: Ak by obec pri prideľovaní nájomných bytov zvýhodňovala žiadateľov podľa toho, či sa hlásia k väčšinovej národnosti, porušila by čl. 33 aj čl. 12 ods. 2.
+
+### Čl. 34
+
+**Znenie predpisu:**
+
+> (1) Občanom tvoriacim v Slovenskej republike národnostné menšiny alebo etnické skupiny sa zaručuje všestranný rozvoj, najmä právo spoločne s inými príslušníkmi menšiny alebo skupiny rozvíjať vlastnú kultúru, právo rozširovať a prijímať informácie v ich materinskom jazyku, združovať sa v národnostných združeniach, zakladať a udržiavať vzdelávacie a kultúrne inštitúcie. Podrobnosti ustanoví zákon.
+>
+> (2) Občanom patriacim k národnostným menšinám alebo etnickým skupinám sa za podmienok ustanoveným zákonom zaručuje okrem práva na osvojenie si štátneho jazyka aj
+>
+> a) právo na vzdelanie v ich jazyku,
+>
+> b) právo používať ich jazyk v úradnom styku,
+>
+> c) právo zúčastňovať sa na riešení vecí týkajúcich sa národnostných menšín a etnických skupín.
+>
+> (3) Výkon práv občanov patriacich k národnostným menšinám a etnickým skupinám zaručených v tejto ústave nesmie viesť k ohrozeniu zvrchovanosti a územnej celistvosti Slovenskej republiky a k diskriminácii jej ostatného obyvateľstva.
+
+Článok 34 zaručuje kolektívne a individuálne práva príslušníkov národnostných menšín a etnických skupín. Na rozdiel od čl. 33 sa vzťahuje len na **občanov**, ktorí tvoria menšinu alebo k nej patria.
+
+Odsek 1 zaručuje všestranný rozvoj menšín, najmä právo spoločne s inými príslušníkmi rozvíjať vlastnú kultúru, rozširovať a prijímať informácie v materinskom jazyku, združovať sa v národnostných združeniach a zakladať a udržiavať vzdelávacie a kultúrne inštitúcie. Výpočet je demonštratívny („najmä“). Podrobnosti ustanoví zákon.
+
+Odsek 2 zaručuje okrem práva na osvojenie si štátneho jazyka aj a) právo na vzdelanie v jazyku menšiny, b) právo používať jazyk menšiny v úradnom styku (porov. čl. 6 ods. 2) a c) právo zúčastňovať sa na riešení vecí týkajúcich sa menšín. Tieto práva sa zaručujú „za podmienok ustanovených zákonom“. Čl. 51 ods. 1, ktorý pri vybraných hospodárskych a sociálnych právach obmedzuje ich uplatnenie na medze vykonávacích zákonov, sa na čl. 34 nevzťahuje; zákon teda určuje podmienky výkonu menšinových práv, nemôže ich však vyprázdniť. Formulácia „okrem práva na osvojenie si štátneho jazyka“ vyjadruje, že práva menšín nie sú alternatívou k štátnemu jazyku, ale ho dopĺňajú.
+
+Odsek 3 obsahuje limit: výkon menšinových práv nesmie viesť k ohrozeniu zvrchovanosti a územnej celistvosti Slovenskej republiky (čl. 1 ods. 1 a čl. 3 ods. 1) ani k diskriminácii ostatného obyvateľstva. Menšinové práva teda nemôžu byť nástrojom privilegovania menšiny na úkor väčšiny.
+
+Príklad: Rodičia, ktorí patria k národnostnej menšine, žiadajú, aby ich dieťa navštevovalo školu s vyučovacím jazykom menšiny. Ich právo vyplýva z čl. 34 ods. 2 písm. a), podmienky (napr. minimálny počet žiakov) však ustanoví zákon.
+
+#### Piaty oddiel — HOSPODÁRSKE, SOCIÁLNE A KULTÚRNE PRÁVA
+
+### Čl. 35
+
+**Znenie predpisu:**
+
+> (1) Každý má právo na slobodnú voľbu povolania a prípravu naň, ako aj právo podnikať a uskutočňovať inú zárobkovú činnosť.
+>
+> (2) Zákon môže ustanoviť podmienky a obmedzenia výkonu určitých povolaní alebo činností.
+>
+> (3) Občania majú právo na prácu. Štát v primeranom rozsahu hmotne zabezpečuje občanov, ktorí nie z vlastnej viny nemôžu toto právo vykonávať. Podmienky ustanoví zákon.
+>
+> (4) Zákon môže ustanoviť odchylnú úpravu práv uvedených v odsekoch 1 až 3 pre cudzincov.
+
+Článok 35 otvára piaty oddiel o hospodárskych, sociálnych a kultúrnych právach. Upravuje slobodu povolania, právo podnikať a právo na prácu.
+
+Odsek 1 priznáva každému právo na slobodnú voľbu povolania a prípravu naň, ako aj právo podnikať a uskutočňovať inú zárobkovú činnosť. Ide o slobodu, ktorá chráni jednotlivca pred štátnym nariaďovaním povolania alebo vylúčením z hospodárskej činnosti.
+
+Odsek 2 umožňuje zákonu ustanoviť podmienky a obmedzenia výkonu určitých povolaní alebo činností (napr. požiadavky na odbornú spôsobilosť, bezúhonnosť, povolenie). Zákonné podmienky musia byť odôvodnené povahou činnosti a primerané.
+
+Odsek 3 obsahuje právo občanov na prácu. Nejde o nárok na konkrétne pracovné miesto od štátu, ale o povinnosť štátu v primeranom rozsahu hmotne zabezpečiť občanov, ktorí nie z vlastnej viny nemôžu toto právo vykonávať (napr. podporou v nezamestnanosti). Podmienky ustanoví zákon.
+
+Odsek 4 umožňuje zákonu ustanoviť odchylnú úpravu práv podľa odsekov 1 až 3 pre cudzincov (napr. povolenie na zamestnanie). Ide o výnimku z čl. 52 ods. 2, podľa ktorého cudzinci inak požívajú základné práva rovnako.
+
+Podľa čl. 51 ods. 1 sa práv podľa čl. 35 možno domáhať len v medziach zákonov, ktoré ich vykonávajú. Zákonodarca má teda pri ich úprave širší priestor než pri osobných a politických právach. Podľa čl. 54 môže zákon obmedziť právo na podnikanie a inú hospodársku činnosť sudcom a prokurátorom.
+
+Príklad: Zákon môže podmieniť výkon advokácie odbornou skúškou a praxou, pretože ide o podmienku výkonu určitého povolania podľa odseku 2; nemôže však bez legitímneho dôvodu úplne vylúčiť určitú skupinu osôb z prístupu k povolaniu.
+
+### Čl. 36
+
+**Znenie predpisu:**
+
+> (1) Zamestnanci majú právo na spravodlivé a uspokojujúce pracovné podmienky. Zákon im zabezpečuje najmä
+>
+> a) právo na odmenu za vykonanú prácu, dostatočnú na to, aby im umožnila dôstojnú životnú úroveň,
+>
+> b) ochranu proti svojvoľnému prepúšťaniu zo zamestnania a diskriminácii v zamestnaní,
+>
+> c) ochranu bezpečnosti a zdravia pri práci,
+>
+> d) najvyššiu prípustnú dĺžku pracovného času,
+>
+> e) primeraný odpočinok po práci,
+>
+> f) najkratšiu prípustnú dĺžku platenej dovolenky na zotavenie,
+>
+> g) právo na kolektívne vyjednávanie.
+>
+> (2) Každý zamestnanec má právo, aby jeho odmena za vykonanú prácu nebola nižšia ako minimálna mzda. Podrobnosti o úprave minimálnej mzdy ustanoví zákon.
+>
+> (3) Rovnosť medzi mužmi a ženami pri odmeňovaní za vykonanú prácu sa zaručuje.
+
+Článok 36 zaručuje zamestnancom spravodlivé a uspokojujúce pracovné podmienky a určuje minimálny obsah, ktorý im musí zabezpečiť zákon.
+
+Odsek 1 obsahuje výpočet záruk, ktoré zákon zabezpečuje „najmä“: a) odmenu za vykonanú prácu, dostatočnú na dôstojnú životnú úroveň; b) ochranu proti svojvoľnému prepúšťaniu a diskriminácii v zamestnaní; c) ochranu bezpečnosti a zdravia pri práci; d) najvyššiu prípustnú dĺžku pracovného času; e) primeraný odpočinok po práci; f) najkratšiu prípustnú dĺžku platenej dovolenky na zotavenie; g) právo na kolektívne vyjednávanie. Adresátom je zákonodarca, ktorý musí tieto inštitúty upraviť; konkrétne parametre (dĺžka pracovného času, výmera dovolenky) sú na zákone.
+
+Odsek 2 priznáva každému zamestnancovi právo, aby jeho odmena nebola nižšia ako minimálna mzda. Podrobnosti o úprave minimálnej mzdy ustanoví zákon. Ide o ústavnú záruku dolnej hranice odmeny.
+
+Odsek 3 zaručuje rovnosť mužov a žien pri odmeňovaní za vykonanú prácu. Ide o osobitné vyjadrenie zákazu diskriminácie podľa čl. 12 ods. 2 v oblasti odmeňovania.
+
+Podľa čl. 51 ods. 1 sa práv z čl. 36 možno domáhať len v medziach vykonávacích zákonov. Zamestnanec sa teda nemôže pred súdom domáhať napríklad určitej výšky odmeny priamo z čl. 36 ods. 1 písm. a), ale len zo zákona, ktorý toto ustanovenie vykonáva. Ústavná norma však slúži ako výkladové kritérium a ako meradlo ústavnosti zákonov.
+
+Príklad: Ak by zákon úplne zrušil inštitút platenej dovolenky, bol by v rozpore s čl. 36 ods. 1 písm. f), hoci samotnú výmeru dovolenky ústava neurčuje.
+
+### Čl. 37
+
+**Znenie predpisu:**
+
+> (1) Každý má právo sa slobodne združovať s inými na ochranu svojich hospodárskych a sociálnych záujmov.
+>
+> (2) Odborové organizácie vznikajú nezávisle od štátu. Obmedzovať počet odborových organizácií, ako aj zvýhodňovať niektoré z nich v podniku alebo v odvetví, je neprípustné.
+>
+> (3) Činnosť odborových organizácií a vznik a činnosť iných združení na ochranu hospodárskych a sociálnych záujmov možno obmedziť zákonom, ak ide o opatrenie v demokratickej spoločnosti nevyhnutné na ochranu bezpečnosti štátu, verejného poriadku alebo práv a slobôd druhých.
+>
+> (4) Právo na štrajk sa zaručuje. Podmienky ustanoví zákon. Toto právo nemajú sudcovia, prokurátori, príslušníci ozbrojených síl a ozbrojených zborov a príslušníci a zamestnanci hasičských a záchranných zborov.
+
+Článok 37 upravuje koaličnú slobodu, odborové organizácie a právo na štrajk.
+
+Odsek 1 priznáva každému právo slobodne sa združovať s inými na ochranu svojich hospodárskych a sociálnych záujmov. Ide o osobitnú formu slobody združovania podľa čl. 29 ods. 1.
+
+Odsek 2 zaručuje nezávislosť odborových organizácií od štátu a zakazuje obmedzovať ich počet a zvýhodňovať niektoré z nich v podniku alebo v odvetví. Ústava teda chráni odborový pluralizmus.
+
+Odsek 3 pripúšťa obmedzenie činnosti odborových organizácií a iných združení na ochranu hospodárskych a sociálnych záujmov zákonom, ak ide o opatrenie v demokratickej spoločnosti nevyhnutné na ochranu bezpečnosti štátu, verejného poriadku alebo práv a slobôd druhých.
+
+Odsek 4 zaručuje právo na štrajk; podmienky ustanoví zákon. Tretia veta priamo vylučuje právo na štrajk pre sudcov, prokurátorov, príslušníkov ozbrojených síl a ozbrojených zborov a príslušníkov a zamestnancov hasičských a záchranných zborov. Čl. 54 ďalej umožňuje zákonom obmedziť právo na štrajk zamestnancom štátnej správy a územnej samosprávy vo funkciách, ktoré zákon určí, a osobám v povolaniach bezprostredne nevyhnutných na ochranu života a zdravia.
+
+Podľa čl. 51 ods. 1 sa práva na štrajk (čl. 37 ods. 4) možno domáhať len v medziach vykonávacieho zákona; ostatné odseky čl. 37 do tejto kategórie nepatria.
+
+Príklad: Ak by zákon určil, že v podniku môže pôsobiť len jedna odborová organizácia, porušil by čl. 37 ods. 2.
+
+### Čl. 38
+
+**Znenie predpisu:**
+
+> (1) Ženy, mladiství a osoby zdravotne postihnuté majú právo na zvýšenú ochranu zdravia pri práci a osobitné pracovné podmienky.
+>
+> (2) Mladiství a osoby zdravotne postihnuté majú právo na osobitnú ochranu v pracovných vzťahoch a na pomoc pri príprave na povolanie.
+>
+> (3) Podrobnosti o právach podľa odsekov 1 a 2 ustanoví zákon.
+
+Článok 38 zaručuje zvýšenú ochranu určitých skupín zamestnancov – žien, mladistvých a osôb zdravotne postihnutých.
+
+Odsek 1 priznáva ženám, mladistvým a zdravotne postihnutým osobám právo na zvýšenú ochranu zdravia pri práci a osobitné pracovné podmienky. Ide o pozitívne opatrenia, ktoré nie sú diskrimináciou podľa čl. 12 ods. 2, pretože reagujú na objektívne odlišné potreby týchto skupín.
+
+Odsek 2 priznáva mladistvým a zdravotne postihnutým osobám právo na osobitnú ochranu v pracovných vzťahoch a na pomoc pri príprave na povolanie. Ženy tu už uvedené nie sú, čo zodpovedá tomu, že osobitná ochrana žien je odôvodnená najmä ochranou zdravia (odsek 1) a tehotenstvom (čl. 41 ods. 3).
+
+Odsek 3 odkazuje podrobnosti na zákon. Podľa čl. 51 ods. 1 sa týchto práv možno domáhať len v medziach vykonávacích zákonov.
+
+Výkladovou otázkou je, nakoľko môže zvýšená ochrana žien podľa odseku 1 viesť k obmedzeniu ich prístupu k určitým prácam; ochranné opatrenia musia byť primerané a nesmú sa stať zámienkou na neodôvodnené vylúčenie žien z povolania, čo by bolo v rozpore s čl. 35 ods. 1 a čl. 12 ods. 2.
+
+Príklad: Zákonný zákaz zamestnávať mladistvých nočnou prácou je ústavne podložený čl. 38 ods. 1 a 2.
+
+### Čl. 39
+
+**Znenie predpisu:**
+
+> (1) Občania majú právo na primerané hmotné zabezpečenie v starobe a pri nespôsobilosti na prácu, ako aj pri strate živiteľa.
+>
+> (2) Primerané hmotné zabezpečenie v starobe sa vykonáva prostredníctvom priebežne financovaného dôchodkového systému a systému starobného dôchodkového sporenia. Štát podporuje dobrovoľné sporenie na dôchodok.
+>
+> (3) Po dosiahnutí ustanovenej doby účasti na systéme primeraného hmotného zabezpečenia v starobe má osoba, ktorá dosiahla ustanovený vek, nárok na primerané hmotné zabezpečenie v starobe. Zo systému primeraného hmotného zabezpečenia v starobe možno zabezpečiť aj osobu, ktorá po dosiahnutí ustanovenej doby účasti na tomto systéme dosiahla ustanovený počet odpracovaných rokov.
+>
+> (4) Nemožnosť vykonávať zárobkovú činnosť z dôvodu dlhodobej starostlivosti o dieťa počas zákonom ustanovenej doby po jeho narodení nesmie mať negatívny vplyv na primerané hmotné zabezpečenie v starobe.
+>
+> (5) Každý má právo rozhodnúť, že časť uhradenej dane alebo časť uhradenej platby spojenej s účasťou na systéme primeraného hmotného zabezpečenia v starobe, bude poskytnutá osobe, ktorá ho vychovala a ktorej je poskytované hmotné zabezpečenie v starobe. Výkon práva podľa prvej vety nesmie mať negatívny vplyv na primerané hmotné zabezpečenie v starobe.
+>
+> (6) Každý, kto je v hmotnej núdzi, má právo na takú pomoc, ktorá je nevyhnutná na zabezpečenie základných životných podmienok.
+>
+> (7) Podrobnosti o právach podľa odsekov 1 až 6 ustanoví zákon.
+
+Článok 39 upravuje právo na hmotné zabezpečenie v starobe, pri nespôsobilosti na prácu a pri strate živiteľa, ako aj pomoc v hmotnej núdzi. Ide o ústavný základ sociálneho zabezpečenia.
+
+Odsek 1 priznáva **občanom** právo na primerané hmotné zabezpečenie v starobe, pri nespôsobilosti na prácu a pri strate živiteľa.
+
+Odsek 2 ústavne určuje architektúru zabezpečenia v starobe: vykonáva sa prostredníctvom priebežne financovaného dôchodkového systému a systému starobného dôchodkového sporenia. Štát podporuje dobrovoľné sporenie na dôchodok. Zákonodarca teda nemôže zrušiť ani jeden z týchto dvoch systémov bez zmeny ústavy.
+
+Odsek 3 upravuje nárok: po dosiahnutí ustanovenej doby účasti na systéme a ustanoveného veku má osoba nárok na primerané hmotné zabezpečenie v starobe. Druhá veta umožňuje zabezpečiť aj osobu, ktorá po dosiahnutí ustanovenej doby účasti dosiahla ustanovený počet odpracovaných rokov – ústava tak pripúšťa odchod do dôchodku podľa počtu odpracovaných rokov, nielen podľa veku.
+
+Odsek 4 chráni rodičov: nemožnosť vykonávať zárobkovú činnosť z dôvodu dlhodobej starostlivosti o dieťa počas zákonom ustanovenej doby po jeho narodení nesmie mať negatívny vplyv na zabezpečenie v starobe.
+
+Odsek 5 priznáva každému právo rozhodnúť, že časť uhradenej dane alebo časť platby spojenej s účasťou na systéme zabezpečenia v starobe bude poskytnutá osobe, ktorá ho vychovala a ktorej sa poskytuje zabezpečenie v starobe (tzv. rodičovský príspevok k dôchodku). Výkon tohto práva nesmie mať negatívny vplyv na zabezpečenie samotného platiteľa.
+
+Odsek 6 priznáva **každému**, kto je v hmotnej núdzi, právo na pomoc nevyhnutnú na zabezpečenie základných životných podmienok. Ide o minimálnu záruku existenčného minima.
+
+Odsek 7 odkazuje podrobnosti na zákon a podľa čl. 51 ods. 1 sa práv z čl. 39 možno domáhať len v medziach vykonávacích zákonov.
+
+Príklad: Matka, ktorá päť rokov nepracovala z dôvodu starostlivosti o malé deti, nesmie mať podľa odseku 4 nižší starobný dôchodok len preto, že v tomto období nemala príjem zo zárobkovej činnosti, ak ide o zákonom ustanovenú dobu starostlivosti.
+
+### Čl. 39a
+
+**Znenie predpisu:**
+
+> (1) Vydávanie hotovosti ako zákonného platidla sa zaručuje.
+>
+> (2) Každý má právo vykonať platbu za nákup tovarov a poskytnutie služieb v hotovosti zákonným platidlom, pričom prijatie takejto platby možno odmietnuť len z primeraných alebo všeobecne uplatňovaných dôvodov. Právo vykonať hotovostnú operáciu v banke alebo pobočke zahraničnej banky sa zaručuje.
+>
+> (3) Zákon ustanoví podmienky a obmedzenia práva podľa odseku 2.
+
+Článok 39a zaručuje hotovosť ako zákonné platidlo a právo platiť v hotovosti.
+
+Odsek 1 zaručuje vydávanie hotovosti ako zákonného platidla. Ústava tak vylučuje, aby štát úplne nahradil hotovosť bezhotovostnými formami platenia.
+
+Odsek 2 obsahuje dve práva. Prvé je právo každého vykonať platbu za nákup tovarov a poskytnutie služieb v hotovosti zákonným platidlom. Prijatie takejto platby možno odmietnuť len z primeraných alebo všeobecne uplatňovaných dôvodov – napr. pri neprimerane vysokej nominálnej hodnote bankovky vzhľadom na cenu tovaru alebo pri predaji výlučne cez internet. Druhé je právo vykonať hotovostnú operáciu v banke alebo pobočke zahraničnej banky (napr. vklad alebo výber hotovosti).
+
+Odsek 3 umožňuje zákonu ustanoviť podmienky a obmedzenia práva podľa odseku 2, napríklad obmedzenie platieb v hotovosti nad určitú sumu z dôvodu predchádzania daňovým únikom.
+
+Ustanovenie je zaradené medzi hospodárske, sociálne a kultúrne práva a nadväzuje na slobodu podnikania (čl. 35) a ochranu vlastníctva (čl. 20). Keďže čl. 39a nie je uvedený v čl. 51 ods. 1, možno sa ho dovolávať priamo, a nie len v medziach vykonávacieho zákona; obmedzenia podľa odseku 3 však musia spĺňať požiadavky čl. 13 ods. 2 až 4.
+
+Príklad: Predajňa potravín, ktorá by bez akéhokoľvek dôvodu odmietala prijímať platby v hotovosti a akceptovala len platobné karty, by konala v rozpore s čl. 39a ods. 2.
+
+### Čl. 40
+
+**Znenie predpisu:**
+
+> Každý má právo na ochranu zdravia. Na základe zdravotného poistenia majú občania právo na bezplatnú zdravotnú starostlivosť a na zdravotnícke pomôcky za podmienok, ktoré ustanoví zákon.
+
+Článok 40 upravuje právo na ochranu zdravia a bezplatnú zdravotnú starostlivosť.
+
+Prvá veta priznáva **každému** právo na ochranu zdravia. Ide o všeobecný ústavný príkaz štátu, aby vytváral podmienky na ochranu zdravia obyvateľstva, a o základ pre verejnoprávne opatrenia na ochranu zdravia (napr. hygienické požiadavky).
+
+Druhá veta priznáva **občanom** na základe zdravotného poistenia právo na bezplatnú zdravotnú starostlivosť a na zdravotnícke pomôcky za podmienok, ktoré ustanoví zákon. Kľúčové sú tri prvky: právo je viazané na zdravotné poistenie, bezplatnosť sa vzťahuje na starostlivosť poskytovanú z poistenia a podmienky (rozsah hradenej starostlivosti, prípadné spoluúčasti) určuje zákon. Ústava teda nezaručuje bezplatnosť každého zdravotného výkonu, ale vyžaduje, aby systém zdravotného poistenia zabezpečoval bezplatnú starostlivosť v zákonom vymedzenom rozsahu.
+
+Podľa čl. 51 ods. 1 sa práva z čl. 40 možno domáhať len v medziach vykonávacích zákonov. Zákonodarca však nemôže vymedziť rozsah bezplatnej starostlivosti tak úzko, aby sa právo vyprázdnilo.
+
+Príklad: Ak zákon ustanoví, že určitý nadštandardný výkon (napr. kozmetický zákrok bez zdravotnej indikácie) sa z poistenia nehradí, nie je to v rozpore s čl. 40, keďže rozsah bezplatnej starostlivosti určuje zákon.
+
+### Čl. 41
+
+**Znenie predpisu:**
+
+> (1) Manželstvo je jedinečný zväzok medzi mužom a ženou. Slovenská republika manželstvo všestranne chráni a napomáha jeho dobru. Manželstvo, rodičovstvo a rodina sú pod ochranou zákona. Zaručuje sa osobitná ochrana detí a mladistvých.
+>
+> (2) Rodičmi dieťaťa sú matka a otec; matkou dieťaťa je žena a otcom dieťaťa je muž.
+>
+> (3) Žene v tehotenstve sa zaručuje osobitná starostlivosť, ochrana v pracovných vzťahoch a zodpovedajúce pracovné podmienky.
+>
+> (4) Deti narodené v manželstve i mimo neho majú rovnaké práva.
+>
+> (5) Osvojiť maloleté dieťa môžu manželia alebo jeden z manželov, ktorý žije s niektorým z rodičov dieťaťa v manželstve, alebo pozostalý manžel po rodičovi alebo osvojiteľovi maloletého dieťaťa. Maloleté dieťa môže výnimočne osvojiť aj osamelá osoba, ak je osvojenie v záujme dieťaťa. O osvojení rozhoduje súd.
+>
+> (6) Starostlivosť o deti a ich výchova je právom rodičov; deti majú právo na rodičovskú výchovu a starostlivosť. Práva rodičov možno obmedziť a maloleté deti možno od rodičov odlúčiť proti vôli rodičov len rozhodnutím súdu na základe zákona.
+>
+> (7) Výchovu a vzdelávanie detí v oblasti formovania intímneho života a sexuálneho správania možno poskytovať len so súhlasom zákonného zástupcu. Vzdelávanie zamerané na ochranu zdravia, telesnú integritu a prevenciu zneužívania tvorí súčasť všeobecného vzdelávania detí v podobe primeranej ich veku.
+>
+> (8) Rodičia, ktorí sa starajú o deti, majú právo na pomoc štátu.
+>
+> (9) Podrobnosti o právach podľa odsekov 1 až 8 ustanoví zákon.
+
+Článok 41 upravuje ochranu manželstva, rodičovstva, rodiny a detí. V platnom znení obsahuje deväť odsekov.
+
+Odsek 1 definuje manželstvo ako jedinečný zväzok medzi mužom a ženou, ktorý štát všestranne chráni a napomáha jeho dobru. Manželstvo, rodičovstvo a rodina sú pod ochranou zákona a zaručuje sa osobitná ochrana detí a mladistvých. Ústavná definícia vylučuje, aby zákon priznal postavenie manželstva inému zväzku.
+
+Odsek 2 určuje, že rodičmi dieťaťa sú matka a otec, pričom matkou je žena a otcom muž. Ustanovenie súvisí s čl. 15 ods. 5 (zákaz dohody o porodení dieťaťa pre iného) a s čl. 52a (uznanie len biologicky určeného pohlavia).
+
+Odsek 3 zaručuje tehotnej žene osobitnú starostlivosť, ochranu v pracovných vzťahoch a zodpovedajúce pracovné podmienky (porov. čl. 38 ods. 1).
+
+Odsek 4 zaručuje rovnaké práva deťom narodeným v manželstve i mimo neho.
+
+Odsek 5 upravuje osvojenie maloletého dieťaťa. Osvojiť ho môžu manželia, jeden z manželov, ktorý žije v manželstve s rodičom dieťaťa, alebo pozostalý manžel po rodičovi alebo osvojiteľovi. Výnimočne môže osvojiť aj osamelá osoba, ak je to v záujme dieťaťa. O osvojení rozhoduje súd.
+
+Odsek 6 zaručuje rodičom právo na starostlivosť o deti a ich výchovu a deťom právo na rodičovskú výchovu a starostlivosť. Práva rodičov možno obmedziť a maloleté deti od rodičov odlúčiť proti ich vôli len rozhodnutím súdu na základe zákona.
+
+Odsek 7 viaže výchovu a vzdelávanie detí v oblasti formovania intímneho života a sexuálneho správania na súhlas zákonného zástupcu. Druhá veta však ustanovuje, že vzdelávanie zamerané na ochranu zdravia, telesnú integritu a prevenciu zneužívania je súčasťou všeobecného vzdelávania v podobe primeranej veku; na tento typ vzdelávania sa súhlas nevyžaduje. Hranica medzi oboma kategóriami bude predmetom výkladu.
+
+Odsek 8 priznáva rodičom, ktorí sa starajú o deti, právo na pomoc štátu. Odsek 9 odkazuje podrobnosti na zákon a podľa čl. 51 ods. 1 sa práv z čl. 41 možno domáhať len v medziach vykonávacích zákonov.
+
+Príklad: Orgán sociálnoprávnej ochrany nemôže sám, bez rozhodnutia súdu, odobrať dieťa rodičom proti ich vôli; takéto opatrenie môže podľa odseku 6 nariadiť iba súd na základe zákona.
+
+### Čl. 42
+
+**Znenie predpisu:**
+
+> (1) Každý má právo na vzdelanie. Školská dochádzka je povinná. Jej dĺžku po vekovú hranicu ustanoví zákon.
+>
+> (2) Občania majú právo na bezplatné vzdelanie v základných školách a stredných školách, podľa schopností občana a možnosti spoločnosti aj na vysokých školách.
+>
+> (3) Zriaďovať iné školy ako štátne a vyučovať v nich možno len za podmienok ustanovených zákonom; v takýchto školách sa môže vzdelávanie poskytovať za úhradu.
+>
+> (4) Zákon ustanoví, za akých podmienok majú občania pri štúdiu právo na pomoc štátu.
+
+Článok 42 zaručuje právo na vzdelanie.
+
+Odsek 1 priznáva každému právo na vzdelanie a ustanovuje povinnú školskú dochádzku; jej dĺžku po vekovú hranicu ustanoví zákon. Právo na vzdelanie je teda zároveň povinnosťou.
+
+Odsek 2 priznáva **občanom** právo na bezplatné vzdelanie v základných a stredných školách a podľa schopností občana a možností spoločnosti aj na vysokých školách. Bezplatnosť vysokoškolského vzdelania je teda podmienená schopnosťami a možnosťami spoločnosti, čo umožňuje zákonodarcovi upraviť určité poplatky alebo výberové kritériá.
+
+Odsek 3 pripúšťa zriaďovanie iných než štátnych škôl (súkromných, cirkevných) a vyučovanie v nich za podmienok ustanovených zákonom; v takých školách sa môže vzdelávanie poskytovať za úhradu.
+
+Odsek 4 odkazuje na zákon, ktorý ustanoví, za akých podmienok majú občania pri štúdiu právo na pomoc štátu (napr. štipendiá).
+
+Podľa čl. 51 ods. 1 sa práv z čl. 42 možno domáhať len v medziach vykonávacích zákonov. S čl. 42 súvisí čl. 34 ods. 2 písm. a) (vzdelanie v jazyku menšiny) a čl. 41 ods. 7 (súhlas zákonného zástupcu pri určitej forme výchovy).
+
+Príklad: Súkromná stredná škola môže od žiakov požadovať školné (odsek 3); štátna stredná škola od občanov za samotné vzdelávanie úhradu požadovať nemôže (odsek 2).
+
+### Čl. 43
+
+**Znenie predpisu:**
+
+> (1) Sloboda vedeckého bádania a umenia sa zaručuje. Práva na výsledky tvorivej duševnej činnosti chráni zákon.
+>
+> (2) Právo prístupu ku kultúrnemu bohatstvu sa zaručuje za podmienok ustanovených zákonom.
+
+Článok 43 zaručuje slobodu vedeckého bádania a umenia a prístup ku kultúrnemu bohatstvu.
+
+Odsek 1 v prvej vete zaručuje slobodu vedeckého bádania a umenia. Ide o osobitný prejav slobody prejavu (čl. 26) a slobody myslenia (čl. 24), ktorý chráni nielen výsledky, ale aj samotný proces bádania a tvorby. Druhá veta ustanovuje, že práva na výsledky tvorivej duševnej činnosti chráni zákon; ide o ústavný základ ochrany duševného vlastníctva.
+
+Odsek 2 zaručuje právo prístupu ku kultúrnemu bohatstvu za podmienok ustanovených zákonom (napr. prístup do múzeí, galérií, knižníc, ku kultúrnym pamiatkam).
+
+Čl. 43 nie je uvedený v čl. 51 ods. 1, takže slobody podľa odseku 1 sa možno dovolávať priamo. Sloboda vedy a umenia však nie je neobmedzená – môže kolidovať s inými ústavnými hodnotami (napr. ochrana ľudskej dôstojnosti podľa čl. 19 ods. 1, ochrana života a zdravia), a vtedy treba hľadať rovnováhu.
+
+Príklad: Štát nemôže zakázať vedecký výskum len preto, že jeho výsledky by mohli byť politicky nepohodlné; môže ho však obmedziť zákonom z dôvodu ochrany zdravia účastníkov výskumu.
+
+#### Šiesty oddiel — PRÁVO NA OCHRANU ŽIVOTNÉHO PROSTREDIA A KULTÚRNEHO DEDIČSTVA
+
+### Čl. 44
+
+**Znenie predpisu:**
+
+> (1) Každý má právo na priaznivé životné prostredie.
+>
+> (2) Každý je povinný chrániť a zveľaďovať životné prostredie a kultúrne dedičstvo.
+>
+> (3) Nikto nesmie nad mieru ustanovenú zákonom ohrozovať ani poškodzovať životné prostredie, prírodné zdroje a kultúrne pamiatky.
+>
+> (4) Štát dbá o šetrné využívanie prírodných zdrojov, o ochranu poľnohospodárskej pôdy a lesnej pôdy, o ekologickú rovnováhu a o účinnú starostlivosť o životné prostredie a zabezpečuje ochranu určeným druhom voľne rastúcich rastlín a voľne žijúcich živočíchov.
+>
+> (5) Poľnohospodárska pôda a lesná pôda ako neobnoviteľné prírodné zdroje požívajú osobitnú ochranu zo strany štátu a spoločnosti.
+>
+> (6) Podrobnosti o právach a povinnostiach podľa odsekov 1 až 5 ustanoví zákon.
+
+Článok 44 otvára šiesty oddiel o práve na ochranu životného prostredia a kultúrneho dedičstva.
+
+Odsek 1 priznáva každému právo na priaznivé životné prostredie. Ide o právo, ktorého obsah určuje zákon (čl. 51 ods. 1 a odsek 6).
+
+Odsek 2 ukladá každému povinnosť chrániť a zveľaďovať životné prostredie a kultúrne dedičstvo – ide o jednu z mála povinností jednotlivca priamo v ústave.
+
+Odsek 3 zakazuje komukoľvek nad mieru ustanovenú zákonom ohrozovať alebo poškodzovať životné prostredie, prírodné zdroje a kultúrne pamiatky. Zákon teda určí prípustnú mieru zásahu (limity emisií a pod.); nad touto mierou ide o protiústavné konanie. Ustanovenie nadväzuje na čl. 20 ods. 3.
+
+Odsek 4 ukladá štátu povinnosť dbať o šetrné využívanie prírodných zdrojov, ochranu poľnohospodárskej a lesnej pôdy, ekologickú rovnováhu a účinnú starostlivosť o životné prostredie a zabezpečovať ochranu určeným druhom voľne rastúcich rastlín a voľne žijúcich živočíchov. Nadväzuje na čl. 4 ods. 1.
+
+Odsek 5 priznáva poľnohospodárskej a lesnej pôde ako neobnoviteľným prírodným zdrojom osobitnú ochranu zo strany štátu a spoločnosti. To môže odôvodniť zákonné obmedzenia nakladania s takou pôdou (porov. aj čl. 20 ods. 2 o potravinovej bezpečnosti).
+
+Odsek 6 odkazuje podrobnosti na zákon.
+
+Príklad: Ak zákon určí limit znečistenia vodného toku, prevádzkovateľ, ktorý tento limit prekročí, porušuje nielen zákon, ale aj ústavný zákaz podľa čl. 44 ods. 3.
+
+### Čl. 45
+
+**Znenie predpisu:**
+
+> Každý má právo na včasné a úplné informácie o stave životného prostredia a o príčinách a následkoch tohto stavu.
+
+Článok 45 priznáva každému právo na včasné a úplné informácie o stave životného prostredia a o príčinách a následkoch tohto stavu.
+
+Ide o osobitné informačné právo, ktoré dopĺňa všeobecné právo na informácie podľa čl. 26 ods. 1 a povinnosť orgánov verejnej moci poskytovať informácie podľa čl. 26 ods. 5. Na rozdiel od nich je čl. 45 zameraný výlučne na environmentálne informácie a zdôrazňuje ich **včasnosť** (informácia musí byť poskytnutá v čase, keď je ešte užitočná) a **úplnosť** (nemôže byť selektívna). Rozsah práva zahŕňa nielen samotný stav prostredia, ale aj jeho príčiny a následky.
+
+Podľa čl. 51 ods. 1 sa práva z čl. 45 možno domáhať len v medziach vykonávacích zákonov. Právo na environmentálne informácie je pritom predpokladom účinného výkonu práva na priaznivé životné prostredie (čl. 44 ods. 1) – bez informácií si jednotlivec nemôže svoje právo účinne chrániť.
+
+Príklad: Obyvatelia obce v blízkosti priemyselného podniku majú právo dozvedieť sa od príslušného orgánu výsledky meraní znečistenia ovzdušia v okolí podniku, a to bez zbytočného odkladu po ich získaní.
+
+#### Siedmy oddiel — PRÁVO NA SÚDNU A INÚ PRÁVNU OCHRANU
+
+### Čl. 46
+
+**Znenie predpisu:**
+
+> (1) Každý sa môže domáhať zákonom ustanoveným postupom svojho práva na nezávislom a nestrannom súde a v prípadoch ustanovených zákonom na inom orgáne Slovenskej republiky.
+>
+> (2) Kto tvrdí, že bol na svojich právach ukrátený rozhodnutím orgánu verejnej správy, môže sa obrátiť na súd, aby preskúmal zákonnosť takéhoto rozhodnutia, ak zákon neustanoví inak. Z právomoci súdu však nesmie byť vylúčené preskúmanie rozhodnutí týkajúcich sa základných práv a slobôd.
+>
+> (3) Každý má právo na náhradu škody spôsobenej nezákonným rozhodnutím súdu, iného štátneho orgánu či orgánu verejnej správy alebo nesprávnym úradným postupom.
+>
+> (4) Podmienky a podrobnosti o súdnej a inej právnej ochrane ustanoví zákon.
+
+Článok 46 otvára siedmy oddiel o práve na súdnu a inú právnu ochranu. Ide o kľúčové procesné právo, ktoré umožňuje ochranu všetkých ostatných práv.
+
+Odsek 1 zaručuje každému právo domáhať sa zákonom ustanoveným postupom svojho práva na nezávislom a nestrannom súde a v prípadoch ustanovených zákonom na inom orgáne Slovenskej republiky. Ide o právo na prístup k súdu a na spravodlivý proces. Formulácia „zákonom ustanoveným postupom“ znamená, že jednotlivec musí dodržať procesné pravidlá (lehoty, formu podania); zákon však nemôže prístup k súdu sťažiť tak, aby sa právo vyprázdnilo.
+
+Odsek 2 upravuje súdny prieskum rozhodnutí orgánov verejnej správy. Kto tvrdí, že bol na svojich právach ukrátený rozhodnutím takého orgánu, môže sa obrátiť na súd, ak zákon neustanoví inak. Druhá veta však obsahuje absolútnu hranicu: z právomoci súdu nesmie byť vylúčené preskúmanie rozhodnutí týkajúcich sa základných práv a slobôd. Zákon teda môže vylúčiť z prieskumu niektoré rozhodnutia, ale nie tie, ktoré sa dotýkajú základných práv.
+
+Odsek 3 zaručuje právo na náhradu škody spôsobenej nezákonným rozhodnutím súdu, iného štátneho orgánu či orgánu verejnej správy alebo nesprávnym úradným postupom. Ide o ústavný základ zodpovednosti štátu za škodu.
+
+Odsek 4 odkazuje podmienky a podrobnosti na zákon. Podľa čl. 51 ods. 1 sa práv z čl. 46 možno domáhať len v medziach vykonávacích zákonov.
+
+Príklad: Osoba, ktorej daňový úrad nezákonne zablokoval účet a spôsobil jej tým ušlý zisk, sa môže domáhať náhrady škody od štátu na základe čl. 46 ods. 3 a vykonávacieho zákona.
+
+### Čl. 47
+
+**Znenie predpisu:**
+
+> (1) Každý má právo odoprieť výpoveď, ak by ňou spôsobil nebezpečenstvo trestného stíhania sebe alebo blízkej osobe.
+>
+> (2) Každý má právo na právnu pomoc v konaní pred súdmi, inými štátnymi orgánmi alebo orgánmi verejnej správy od začiatku konania, a to za podmienok ustanovených zákonom.
+>
+> (3) Všetci účastníci sú si v konaní podľa odseku 2 rovní.
+>
+> (4) Kto vyhlási, že neovláda jazyk, v ktorom sa vedie konanie podľa odseku 2, má právo na tlmočníka.
+
+Článok 47 obsahuje súbor procesných záruk, ktoré sa uplatňujú v konaniach pred súdmi, inými štátnymi orgánmi a orgánmi verejnej správy.
+
+Odsek 1 priznáva každému právo odoprieť výpoveď, ak by ňou spôsobil nebezpečenstvo trestného stíhania sebe alebo blízkej osobe. Toto právo sa vzťahuje na svedkov aj na iné osoby, ktoré vypovedajú v akomkoľvek konaní. Pre obvineného platí osobitná záruka v čl. 50 ods. 4.
+
+Odsek 2 zaručuje právo na právnu pomoc v konaní pred súdmi, inými štátnymi orgánmi a orgánmi verejnej správy od začiatku konania, a to za podmienok ustanovených zákonom. Ide o právo dať sa zastúpiť alebo poradiť; zákon môže upraviť podmienky (napr. bezplatnú právnu pomoc pre osoby v hmotnej núdzi).
+
+Odsek 3 zaručuje rovnosť všetkých účastníkov konania podľa odseku 2 (rovnosť zbraní). Žiadny účastník nesmie mať procesne výhodnejšie postavenie, ktoré by nebolo odôvodnené povahou konania.
+
+Odsek 4 priznáva právo na tlmočníka tomu, kto vyhlási, že neovláda jazyk, v ktorom sa vedie konanie. Rozhodujúce je vyhlásenie osoby, nie objektívne posúdenie jej jazykových znalostí orgánom. Ustanovenie súvisí s čl. 6 (štátny jazyk) a čl. 34 ods. 2 písm. b) (jazyk menšín v úradnom styku).
+
+Čl. 47 nie je uvedený v čl. 51 ods. 1 – ide o procesné práva, ktorých sa možno dovolávať priamo.
+
+Príklad: Svedok v občianskoprávnom spore môže odmietnuť odpovedať na otázku, ktorou by priznal, že jeho brat spáchal trestný čin; ide o výkon práva podľa čl. 47 ods. 1.
+
+### Čl. 48
+
+**Znenie predpisu:**
+
+> (1) Nikoho nemožno odňať jeho zákonnému sudcovi. Príslušnosť súdu ustanoví zákon.
+>
+> (2) Každý má právo, aby sa jeho vec verejne prerokovala bez zbytočných prieťahov a v jeho prítomnosti a aby sa mohol vyjadriť ku všetkým vykonávaným dôkazom. Verejnosť možno vylúčiť len v prípadoch ustanovených zákonom.
+
+Článok 48 zaručuje právo na zákonného sudcu a základné zásady súdneho konania.
+
+Odsek 1 zakazuje odňať niekoho jeho zákonnému sudcovi. Príslušnosť súdu ustanoví zákon. Zákonný sudca je sudca určený vopred podľa všeobecných pravidiel (zákonná príslušnosť súdu a rozvrh práce), nie ad hoc pre konkrétnu vec. Ustanovenie chráni pred manipuláciou s pridelením vecí.
+
+Odsek 2 obsahuje niekoľko záruk: právo, aby sa vec verejne prerokovala, bez zbytočných prieťahov a v prítomnosti dotknutej osoby, a aby sa mohla vyjadriť ku všetkým vykonávaným dôkazom. Verejnosť možno vylúčiť len v prípadoch ustanovených zákonom.
+
+Právo na prerokovanie veci **bez zbytočných prieťahov** má v praxi veľký význam, pretože jeho porušenie je častým dôvodom sťažností na Ústavný súd podľa čl. 127. Neprimerane dlhé konanie je samo osebe porušením ústavy, aj keď je výsledok konania vecne správny.
+
+Právo vyjadriť sa ku všetkým vykonávaným dôkazom je súčasťou kontradiktórnosti konania a zásady rovnosti zbraní (čl. 47 ods. 3).
+
+Príklad: Ak predseda súdu mimo rozvrhu práce pridelí konkrétnu vec vybranému sudcovi, aby zabezpečil určitý výsledok, porušuje čl. 48 ods. 1.
+
+### Čl. 49
+
+**Znenie predpisu:**
+
+> Len zákon ustanoví, ktoré konanie je trestným činom a aký trest, prípadne iné ujmy na právach alebo majetku možno uložiť za jeho spáchanie.
+
+Článok 49 zakotvuje zásadu zákonnosti v trestnom práve (nullum crimen, nulla poena sine lege). Len zákon ustanoví, ktoré konanie je trestným činom a aký trest, prípadne iné ujmy na právach alebo majetku možno uložiť za jeho spáchanie.
+
+Z ustanovenia vyplývajú viaceré požiadavky. Trestné činy a tresty môže ustanoviť len zákon – nie podzákonný predpis, nariadenie vlády ani všeobecne záväzné nariadenie obce. Zákon musí byť dostatočne určitý, aby jednotlivec vedel, ktoré konanie je trestné. Zákaz sa vzťahuje aj na „iné ujmy na právach alebo majetku“, teda nielen na tresty v užšom zmysle, ale aj na iné sankcie spojené so spáchaním trestného činu (napr. ochranné opatrenia).
+
+Ustanovenie úzko súvisí s čl. 50 ods. 6, ktorý upravuje časovú pôsobnosť trestných zákonov (zákaz retroaktivity v neprospech páchateľa), a s čl. 50 ods. 1, podľa ktorého o vine a treste rozhoduje len súd.
+
+Príklad: Ak by ministerstvo vyhláškou určilo, že určité konanie sa trestá odňatím slobody, išlo by o porušenie čl. 49, keďže trestné činy a tresty môže ustanoviť iba zákon.
+
+### Čl. 50
+
+**Znenie predpisu:**
+
+> (1) Len súd rozhoduje o vine a treste za trestné činy.
+>
+> (2) Každý, proti komu sa vedie trestné konanie, považuje sa za nevinného, kým súd nevysloví právoplatným odsudzujúcim rozsudkom jeho vinu.
+>
+> (3) Obvinený má právo, aby mu bol poskytnutý čas a možnosť na prípravu obhajoby a aby sa mohol obhajovať sám alebo prostredníctvom obhajcu.
+>
+> (4) Obvinený má právo odoprieť výpoveď; tohto práva ho nemožno pozbaviť nijakým spôsobom.
+>
+> (5) Nikoho nemožno trestne stíhať za čin, za ktorý bol už právoplatne odsúdený alebo oslobodený spod obžaloby. Táto zásada nevylučuje uplatnenie mimoriadnych opravných prostriedkov v súlade so zákonom.
+>
+> (6) Trestnosť činu sa posudzuje a trest sa ukladá podľa zákona účinného v čase, keď bol čin spáchaný. Neskorší zákon sa použije, ak je to pre páchateľa priaznivejšie.
+
+Článok 50 obsahuje základné záruky v trestnom konaní.
+
+Odsek 1 vyhradzuje rozhodovanie o vine a treste za trestné činy výlučne súdu. Iný orgán (prokurátor, polícia) môže viesť prípravné konanie, ale nemôže rozhodnúť o vine.
+
+Odsek 2 zakotvuje prezumpciu neviny: každý, proti komu sa vedie trestné konanie, sa považuje za nevinného, kým súd nevysloví právoplatným odsudzujúcim rozsudkom jeho vinu. Prezumpcia zaväzuje orgány činné v trestnom konaní aj iné orgány verejnej moci, ktoré nesmú pred právoplatným odsúdením označovať obvineného za páchateľa.
+
+Odsek 3 zaručuje obvinenému čas a možnosť na prípravu obhajoby a právo obhajovať sa sám alebo prostredníctvom obhajcu.
+
+Odsek 4 zaručuje obvinenému právo odoprieť výpoveď, ktorého ho nemožno pozbaviť nijakým spôsobom. Ide o silnejšiu záruku než čl. 47 ods. 1 – obvinený nemusí uvádzať žiadny dôvod a z odopretia výpovede nemožno vyvodzovať jeho vinu.
+
+Odsek 5 zakotvuje zásadu ne bis in idem: nikoho nemožno trestne stíhať za čin, za ktorý bol už právoplatne odsúdený alebo oslobodený. Zásada nevylučuje mimoriadne opravné prostriedky v súlade so zákonom.
+
+Odsek 6 upravuje časovú pôsobnosť: trestnosť činu sa posudzuje a trest ukladá podľa zákona účinného v čase spáchania činu. Neskorší zákon sa použije, ak je pre páchateľa priaznivejší. Ide o zákaz retroaktivity v neprospech a príkaz retroaktivity v prospech páchateľa.
+
+Príklad: Ak sa po spáchaní krádeže zmierni horná hranica trestnej sadzby, súd uloží trest podľa nového, priaznivejšieho zákona (odsek 6 druhá veta); ak by sa sadzba sprísnila, uplatní sa zákon účinný v čase spáchania činu.
+
+#### Ôsmy oddiel — SPOLOČNÉ USTANOVENIA K PRVEJ A DRUHEJ HLAVE
+
+### Čl. 51
+
+**Znenie predpisu:**
+
+> (1) Domáhať sa práv uvedených v čl. 35, 36, 37 ods. 4, čl. 38 až 42 a čl. 44 až 46 tejto ústavy sa možno len v medziach zákonov, ktoré tieto ustanovenia vykonávajú.
+>
+> (2) Podmienky a rozsah obmedzenia základných práv a slobôd a rozsah povinností v čase vojny, vojnového stavu, výnimočného stavu a núdzového stavu ustanoví ústavný zákon.
+
+Článok 51 otvára ôsmy oddiel so spoločnými ustanoveniami k prvej a druhej hlave. Upravuje dve otázky: priamu uplatniteľnosť vybraných práv a obmedzenie práv v mimoriadnych situáciách.
+
+Odsek 1 ustanovuje, že práv uvedených v čl. 35, 36, 37 ods. 4, čl. 38 až 42 a čl. 44 až 46 sa možno domáhať len v medziach zákonov, ktoré tieto ustanovenia vykonávajú. Ide prevažne o hospodárske, sociálne a kultúrne práva, právo na štrajk, environmentálne práva a právo na súdnu ochranu. Pri týchto právach jednotlivec nemôže priamo z ústavy odvodiť konkrétny nárok – rozsah práva určuje zákon. Ústavná norma však nie je bezvýznamná: zákon nesmie právo úplne vyprázdniť, musí rešpektovať jeho podstatu a zmysel (čl. 13 ods. 4) a ústavná norma slúži ako výkladové pravidlo. Naopak, práva, ktoré v odseku 1 uvedené nie sú (napr. čl. 14 až 34, čl. 39a, čl. 43, čl. 47 až 50), sú priamo uplatniteľné.
+
+Odsek 2 ustanovuje, že podmienky a rozsah obmedzenia základných práv a slobôd a rozsah povinností v čase vojny, vojnového stavu, výnimočného stavu a núdzového stavu ustanoví ústavný zákon. Obmedzenia v mimoriadnych situáciách teda vyžadujú zvýšenú legitimitu ústavného zákona (čl. 84 ods. 4). Ani ústavný zákon však nemôže zasiahnuť do práv, ktoré sú svojou povahou absolútne (napr. zákaz mučenia podľa čl. 16 ods. 2 alebo zákaz trestu smrti podľa čl. 15 ods. 3).
+
+Príklad: Občan nemôže na súde žalovať štát o konkrétnu výšku dôchodku priamo na základe čl. 39 ods. 1; môže sa domáhať len nároku vyplývajúceho z vykonávacieho zákona. Ak by však zákon zabezpečenie v starobe úplne zrušil, bol by protiústavný.
+
+### Čl. 52
+
+**Znenie predpisu:**
+
+> (1) Kde sa v prvej a druhej hlave tejto ústavy používa pojem „občan“, rozumie sa tým štátny občan Slovenskej republiky.
+>
+> (2) Cudzinci požívajú v Slovenskej republike základné ľudské práva a slobody zaručené touto ústavou, ak nie sú výslovne priznané iba občanom.
+>
+> (3) Kde sa v doterajších právnych predpisoch používa pojem „občan“, rozumie sa ním každý človek, ak ide o práva a slobody, ktoré táto ústava priznáva bez ohľadu na štátne občianstvo.
+
+Článok 52 obsahuje legálne definície a výkladové pravidlá pre pojem „občan“ a postavenie cudzincov.
+
+Odsek 1 ustanovuje, že pojem „občan“ v prvej a druhej hlave ústavy znamená štátneho občana Slovenskej republiky. Práva priznané „občanom“ (napr. čl. 23 ods. 4, čl. 29 ods. 2, čl. 30 ods. 1, čl. 32, čl. 34, čl. 39 ods. 1, čl. 40 druhá veta, čl. 42 ods. 2) teda patria len štátnym občanom.
+
+Odsek 2 ustanovuje, že cudzinci požívajú v Slovenskej republike základné ľudské práva a slobody zaručené ústavou, ak nie sú výslovne priznané iba občanom. Ide o všeobecné pravidlo rovnosti cudzincov; výnimky musia vyplývať priamo z ústavy (formulácia „občan“) alebo z výslovného zmocnenia (napr. čl. 35 ods. 4).
+
+Odsek 3 je výkladovým pravidlom pre staršie právne predpisy: kde sa v doterajších právnych predpisoch používa pojem „občan“, rozumie sa ním každý človek, ak ide o práva a slobody, ktoré ústava priznáva bez ohľadu na štátne občianstvo. Ustanovenie zabraňuje tomu, aby starší predpis, ktorý používal pojem „občan“ v širšom zmysle, bol vykladaný ako obmedzujúci práva cudzincov.
+
+Príklad: Cudzinec, ktorý žije na Slovensku, má právo na ochranu súkromia (čl. 19) a právo na súdnu ochranu (čl. 46) rovnako ako občan, nemá však právo zakladať politické strany podľa čl. 29 ods. 2.
+
+### Čl. 52a
+
+**Znenie predpisu:**
+
+> Slovenská republika uznáva len biologicky určené pohlavie muža a ženy.
+
+Článok 52a ustanovuje, že Slovenská republika uznáva len biologicky určené pohlavie muža a ženy.
+
+Ustanovenie je zaradené medzi spoločné ustanovenia k prvej a druhej hlave, čím sa jeho pôsobnosť vzťahuje na výklad celého katalógu základných práv a základných ustanovení ústavy. Pojem „pohlavie“ v iných ustanoveniach ústavy – napr. pri zákaze diskriminácie podľa čl. 12 ods. 2 – sa teda vykladá v zmysle biologicky určeného pohlavia muža a ženy. Ustanovenie súvisí s čl. 41 ods. 1 (manželstvo ako zväzok muža a ženy) a čl. 41 ods. 2 (matkou je žena, otcom muž).
+
+Text ústavy nevymedzuje, podľa akých kritérií sa biologicky určené pohlavie zisťuje, ani aké sú dôsledky pre zápisy v úradných evidenciách; tieto otázky ponecháva zákonu. Vzťah ustanovenia k ochrane súkromia (čl. 19 ods. 2), k ľudskej dôstojnosti (čl. 19 ods. 1) a k medzinárodným záväzkom podľa čl. 1 ods. 2 a čl. 7 ods. 5 je výkladovou otázkou, ktorú treba posudzovať aj s ohľadom na čl. 7 ods. 6 a 7, podľa ktorých otázky osobného stavu patria do oblasti národnej identity.
+
+### Čl. 53
+
+**Znenie predpisu:**
+
+> Slovenská republika poskytuje azyl cudzincom prenasledovaným za uplatňovanie politických práv a slobôd. Azyl možno odoprieť tomu, kto konal v rozpore so základnými ľudskými právami a slobodami. Podrobnosti ustanoví zákon.
+
+Článok 53 upravuje azyl. Slovenská republika poskytuje azyl cudzincom prenasledovaným za uplatňovanie politických práv a slobôd.
+
+Ústava vymedzuje dôvod azylu úzko: prenasledovanie za uplatňovanie politických práv a slobôd (porov. tretí oddiel druhej hlavy, čl. 26 až 32). Iné dôvody ochrany (napr. pred vojnovým konfliktom) môže upraviť zákon, ústava ich však výslovne nezakladá.
+
+Druhá veta umožňuje azyl odoprieť tomu, kto konal v rozpore so základnými ľudskými právami a slobodami. Ide o výnimku, ktorá bráni tomu, aby ochranu získali osoby, ktoré sa samy dopustili závažných porušení ľudských práv.
+
+Podrobnosti ustanoví zákon. Formulácia „poskytuje“ naznačuje, že pri splnení podmienok štát azyl poskytnúť má; zákonná úprava však určuje konanie a podrobnejšie kritériá. Podľa čl. 156 nadobudol čl. 53 účinnosť až so zmenou ústavných pomerov vtedajšej federácie.
+
+Príklad: Novinár, ktorý je vo svojom štáte prenasledovaný za kritické články o vláde, spĺňa ústavný dôvod azylu; ak by však sám predtým ako príslušník bezpečnostných zložiek mučil väzňov, azyl by mu mohol byť odopretý podľa druhej vety.
+
+### Čl. 54
+
+**Znenie predpisu:**
+
+> Zákon môže sudcom a prokurátorom obmedziť právo na podnikanie a inú hospodársku činnosť a právo uvedené v čl. 29 ods. 2, zamestnancom štátnej správy a územnej samosprávy vo funkciách, ktoré určí aj právo uvedené v čl. 37 ods. 4, príslušníkom ozbrojených síl a ozbrojených zborov aj práva uvedené v čl. 27 a 28, pokiaľ súvisia s výkonom služby. Osobám v povolaniach, ktoré sú bezprostredne nevyhnutné na ochranu života a zdravia, môže zákon obmedziť právo na štrajk.
+
+Článok 54 umožňuje zákonom obmedziť určité základné práva vybraným skupinám osôb z dôvodu povahy ich funkcie alebo povolania.
+
+Ustanovenie obsahuje štyri skupiny obmedzení:
+- **sudcom a prokurátorom** môže zákon obmedziť právo na podnikanie a inú hospodársku činnosť (čl. 35 ods. 1) a právo zakladať politické strany a hnutia a združovať sa v nich (čl. 29 ods. 2) – dôvodom je ochrana ich nezávislosti a nestrannosti;
+- **zamestnancom štátnej správy a územnej samosprávy** vo funkciách, ktoré zákon určí, môže zákon obmedziť aj právo na štrajk (čl. 37 ods. 4);
+- **príslušníkom ozbrojených síl a ozbrojených zborov** môže zákon obmedziť aj petičné právo (čl. 27) a zhromažďovacie právo (čl. 28), pokiaľ súvisia s výkonom služby;
+- **osobám v povolaniach bezprostredne nevyhnutných na ochranu života a zdravia** môže zákon obmedziť právo na štrajk.
+
+Pri zamestnancoch štátnej správy a územnej samosprávy sa obmedzenie viaže len na funkcie, ktoré zákon určí, nie na všetkých zamestnancov verejnej správy. Pri príslušníkoch ozbrojených síl je obmedzenie petičného a zhromažďovacieho práva viazané na súvislosť s výkonom služby. Výpočet obmedzení je taxatívny; iné práva týmto skupinám obmedziť podľa čl. 54 nemožno.
+
+Čl. 54 dopĺňa priamy zákaz štrajku sudcov, prokurátorov, príslušníkov ozbrojených síl a zborov a hasičských a záchranných zborov podľa čl. 37 ods. 4.
+
+Príklad: Zákon môže zakázať lekárom na urgentnom príjme vstúpiť do štrajku, pretože ich povolanie je bezprostredne nevyhnutné na ochranu života a zdravia.

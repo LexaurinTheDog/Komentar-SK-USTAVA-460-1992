@@ -1,0 +1,490 @@
+# Kapitola komentára 02 — Druhá hlava, prvý až tretí oddiel — Všeobecné ustanovenia, základné ľudské práva a slobody, politické práva (Čl. 12 – Čl. 32)
+
+#### DRUHÁ HLAVA — ZÁKLADNÉ PRÁVA A SLOBODY
+
+#### Prvý oddiel — VŠEOBECNÉ USTANOVENIA
+
+### Čl. 12
+
+**Znenie predpisu:**
+
+> (1) Ľudia sú slobodní a rovní v dôstojnosti i v právach. Základné práva a slobody sú neodňateľné, nescudziteľné, nepremlčateľné a nezrušiteľné.
+>
+> (2) Základné práva a slobody sa zaručujú na území Slovenskej republiky všetkým bez ohľadu na pohlavie, rasu, farbu pleti, jazyk, vieru a náboženstvo, politické, či iné zmýšľanie, národný alebo sociálny pôvod, príslušnosť k národnosti alebo etnickej skupine, majetok, rod alebo iné postavenie. Nikoho nemožno z týchto dôvodov poškodzovať, zvýhodňovať alebo znevýhodňovať.
+>
+> (3) Každý má právo slobodne rozhodovať o svojej národnosti. Zakazuje sa akékoľvek ovplyvňovanie tohto rozhodovania a všetky spôsoby nátlaku smerujúce k odnárodňovaniu.
+>
+> (4) Nikomu nesmie byť spôsobená ujma na právach pre to, že uplatňuje svoje základné práva a slobody.
+
+Článok 12 otvára druhú hlavu ústavy a obsahuje všeobecné zásady, ktoré platia pre všetky základné práva a slobody. Je kľúčom k výkladu celého katalógu práv v čl. 14 až 54.
+
+Odsek 1 vychádza z prirodzenoprávneho chápania: ľudia sú slobodní a rovní v dôstojnosti i v právach. Základné práva a slobody sú **neodňateľné** (štát ich nemôže odňať), **nescudziteľné** (jednotlivec ich nemôže previesť na iného), **nepremlčateľné** (nezanikajú nevykonávaním) a **nezrušiteľné** (nemožno ich zrušiť ani ústavným zákonom v ich podstate). Ústava teda práva nezakladá, ale uznáva a zaručuje.
+
+Odsek 2 obsahuje všeobecnú zásadu rovnosti a zákaz diskriminácie. Práva sa zaručujú „všetkým“ na území Slovenskej republiky, nielen občanom, bez ohľadu na pohlavie, rasu, farbu pleti, jazyk, vieru a náboženstvo, politické či iné zmýšľanie, národný alebo sociálny pôvod, príslušnosť k národnosti alebo etnickej skupine, majetok, rod alebo iné postavenie. Výpočet je demonštratívny („iné postavenie“). Druhá veta zakazuje z týchto dôvodov poškodzovať, zvýhodňovať aj znevýhodňovať; ústava teda zakazuje nielen negatívne rozlišovanie, ale aj neodôvodnené zvýhodnenie. Rozlišovanie, ktoré má legitímny cieľ a je primerané, nie je zakázanou diskrimináciou.
+
+Odsek 3 zaručuje slobodu rozhodovania o svojej národnosti a zakazuje akékoľvek ovplyvňovanie tohto rozhodovania a nátlak smerujúci k odnárodňovaniu. Národnosť je vecou subjektívneho rozhodnutia jednotlivca, nie objektívnych kritérií určovaných štátom. Ustanovenie nadväzuje na práva menšín v čl. 33 a 34.
+
+Odsek 4 zakazuje spôsobiť komukoľvek ujmu na právach pre to, že uplatňuje svoje základné práva a slobody. Ide o ochranu pred postihom (tzv. viktimizáciou).
+
+Príklad: Zamestnávateľ preradí zamestnanca na horšie platenú pozíciu po tom, čo sa zúčastnil na pokojnom zhromaždení. Takýto postih by bol v rozpore s čl. 12 ods. 4 v spojení s čl. 28.
+
+### Čl. 13
+
+**Znenie predpisu:**
+
+> (1) Povinnosti možno ukladať
+>
+> a) zákonom alebo na základe zákona, v jeho medziach a pri zachovaní základných práv a slobôd,
+>
+> b) medzinárodnou zmluvou podľa čl. 7 ods. 4, ktorá priamo zakladá práva a povinnosti fyzických osôb alebo právnických osôb, alebo
+>
+> c) nariadením vlády podľa čl. 120 ods. 2.
+>
+> (2) Medze základných práv a slobôd možno upraviť za podmienok ustanovených touto ústavou len zákonom.
+>
+> (3) Zákonné obmedzenia základných práv a slobôd musia platiť rovnako pre všetky prípady, ktoré spĺňajú ustanovené podmienky.
+>
+> (4) Pri obmedzovaní základných práv a slobôd sa musí dbať na ich podstatu a zmysel. Takéto obmedzenia sa môžu použiť len na ustanovený cieľ.
+
+Článok 13 upravuje ústavné podmienky ukladania povinností a obmedzovania základných práv. Ide o jedno z najčastejšie aplikovaných ustanovení ústavy, pretože určuje formu aj obsahové limity zásahov štátu.
+
+Odsek 1 taxatívne vymenúva tri formy, ktorými možno ukladať povinnosti: a) **zákonom alebo na základe zákona**, v jeho medziach a pri zachovaní základných práv a slobôd – „na základe zákona“ znamená, že povinnosť môže uložiť aj podzákonný predpis alebo individuálny akt, ak má oporu v zákone a neprekročí jeho medze; b) **medzinárodnou zmluvou podľa čl. 7 ods. 4**, ktorá priamo zakladá práva a povinnosti fyzických alebo právnických osôb; c) **nariadením vlády podľa čl. 120 ods. 2**, teda nariadením, ktoré vláda vydáva, ak tak ustanoví zákon, na vykonanie Európskej dohody o pridružení a medzinárodných zmlúv podľa čl. 7 ods. 2 (porov. aj čl. 7 ods. 2 tretiu vetu o prevzatí právne záväzných aktov, ktoré vyžadujú implementáciu). Iná forma ukladania povinností (napr. interným pokynom úradu) je neprípustná; na to nadväzuje čl. 2 ods. 3.
+
+Odsek 2 vyhradzuje úpravu medzí základných práv a slobôd výlučne zákonu, a to len „za podmienok ustanovených touto ústavou“. Obmedzenie je teda prípustné iba vtedy, ak ho pri konkrétnom práve ústava pripúšťa (napr. čl. 23 ods. 3, čl. 26 ods. 4, čl. 28 ods. 2), a len zákonom, nie podzákonným predpisom.
+
+Odsek 3 vyžaduje všeobecnosť obmedzenia: zákonné obmedzenia musia platiť rovnako pre všetky prípady, ktoré spĺňajú ustanovené podmienky. Zakazuje teda individuálne zákony, ktoré by obmedzovali práva konkrétnej osoby alebo úzko vymedzenej skupiny bez objektívneho dôvodu.
+
+Odsek 4 obsahuje dve materiálne podmienky. Pri obmedzovaní treba dbať na **podstatu a zmysel** základného práva – obmedzenie nesmie právo vyprázdniť. Obmedzenie možno použiť len na **ustanovený cieľ** – nesmie sa zneužiť na iný účel, než na ktorý bolo zavedené. Z týchto požiadaviek sa v ústavnej praxi odvodzuje test proporcionality (vhodnosť, nevyhnutnosť a primeranosť v užšom zmysle).
+
+Príklad: Zákon umožní orgánu dozoru obmedziť prevádzku podniku z dôvodu ochrany verejného zdravia. Ak by orgán tento nástroj použil na vymáhanie nezaplatených poplatkov, porušil by čl. 13 ods. 4, pretože obmedzenie by sa použilo na iný než ustanovený cieľ.
+
+#### Druhý oddiel — ZÁKLADNÉ ĽUDSKÉ PRÁVA A SLOBODY
+
+### Čl. 14
+
+**Znenie predpisu:**
+
+> Každý má spôsobilosť na práva.
+
+Článok 14 zakotvuje všeobecnú spôsobilosť na práva: každý má spôsobilosť na práva. Ide o základný predpoklad, aby človek mohol byť nositeľom akýchkoľvek práv a povinností. Ustanovenie otvára druhý oddiel druhej hlavy o základných ľudských právach a slobodách.
+
+Pojem „každý“ znamená, že spôsobilosť na práva má každý človek bez ohľadu na vek, zdravotný stav, štátne občianstvo alebo iné vlastnosti. Spôsobilosť na práva nemožno odňať ani obmedziť; tým sa odlišuje od spôsobilosti na právne úkony, ktorú ústava neupravuje a ktorej obmedzenie je vecou zákona.
+
+V spojení s čl. 12 ods. 1 (ľudia sú rovní v dôstojnosti i v právach) z čl. 14 vyplýva, že právny poriadok nesmie poznať kategórie ľudí, ktorí by boli vylúčení z právnej subjektivity. Ako výkladovú otázku treba vnímať vzťah k čl. 15 ods. 1 druhej vete, podľa ktorej je ľudský život hodný ochrany už pred narodením; ústava tým priznáva ochranu nenarodenému životu, ale samotný čl. 14 nevymedzuje začiatok spôsobilosti na práva – to je vecou zákona.
+
+### Čl. 15
+
+**Znenie predpisu:**
+
+> (1) Každý má právo na život. Ľudský život je hodný ochrany už pred narodením.
+>
+> (2) Nikto nesmie byť pozbavený života.
+>
+> (3) Trest smrti sa nepripúšťa.
+>
+> (4) Podľa tohto článku nie je porušením práv, ak bol niekto pozbavený života v súvislosti s konaním, ktoré podľa zákona nie je trestné.
+>
+> (5) Dohoda o porodení dieťaťa pre iného sa zakazuje.
+
+Článok 15 zaručuje právo na život, ktoré je predpokladom výkonu všetkých ostatných práv.
+
+Odsek 1 v prvej vete priznáva každému právo na život. Druhá veta ustanovuje, že ľudský život je hodný ochrany už pred narodením. Ústava tým nepriznáva nenarodenému dieťaťu priamo subjektívne právo na život, ale ukladá štátu povinnosť chrániť nenarodený život ako ústavnú hodnotu; spôsob a rozsah tejto ochrany určuje zákonodarca, ktorý musí túto hodnotu vyvažovať s inými ústavnými právami.
+
+Odsek 2 zakazuje pozbaviť niekoho života. Odsek 3 bezvýnimočne vylučuje trest smrti – ani zákon, ani ústavný zákon podľa čl. 51 ods. 2 v čase vojny ho nemôže zaviesť bez zmeny tohto článku.
+
+Odsek 4 vymedzuje výnimku: porušením práva na život nie je, ak bol niekto pozbavený života v súvislosti s konaním, ktoré podľa zákona nie je trestné. Ide napríklad o situácie, keď zákon za určitých podmienok vylučuje protiprávnosť konania; ústava sama tieto situácie nevymenúva a odkazuje na zákonnú úpravu trestnosti.
+
+Odsek 5 zakazuje dohodu o porodení dieťaťa pre iného (tzv. náhradné materstvo na základe dohody). Zákaz je priamo ústavný a znamená, že takáto dohoda nemôže vyvolať právne účinky, na ktoré smeruje. Systematicky súvisí s čl. 41 ods. 2, podľa ktorého matkou dieťaťa je žena a otcom muž, a s ochranou ľudskej dôstojnosti v čl. 19 ods. 1.
+
+Príklad: Ak by sa dvojica písomne dohodla so ženou, že pre ňu porodí dieťa a po pôrode ho odovzdá, dohoda by bola v rozpore s čl. 15 ods. 5 a nevznikol by z nej vymáhateľný nárok na odovzdanie dieťaťa ani na zaplatenie dohodnutej odmeny.
+
+### Čl. 16
+
+**Znenie predpisu:**
+
+> (1) Nedotknuteľnosť osoby a jej súkromia je zaručená. Obmedzená môže byť len v prípadoch ustanovených zákonom.
+>
+> (2) Nikoho nemožno mučiť ani podrobiť krutému, neľudskému či ponižujúcemu zaobchádzaniu alebo trestu.
+
+Článok 16 chráni telesnú a duševnú integritu človeka.
+
+Odsek 1 zaručuje nedotknuteľnosť osoby a jej súkromia. Nedotknuteľnosť osoby zahŕňa ochranu telesnej integrity (pred zásahmi do tela, napr. odberom vzoriek bez súhlasu) aj duševnej integrity. Ochrana súkromia je tu formulovaná všeobecne; konkrétnejšie ju rozvíjajú čl. 19 ods. 2 a 3 (súkromný a rodinný život, osobné údaje), čl. 21 (obydlie) a čl. 22 (listové tajomstvo). Druhá veta pripúšťa obmedzenie len v prípadoch ustanovených zákonom, pričom sa uplatnia všeobecné limity podľa čl. 13 ods. 2 až 4.
+
+Odsek 2 obsahuje absolútny zákaz mučenia a krutého, neľudského či ponižujúceho zaobchádzania alebo trestu. Na rozdiel od odseku 1 tento zákaz nepripúšťa žiadne výnimky ani obmedzenia zákonom, a to ani v čase vojny či núdzového stavu (čl. 51 ods. 2 sa naň nemôže vzťahovať tak, aby ho vyprázdnil). Zákaz zaväzuje štát nielen zdržať sa takého konania, ale aj zabezpečiť účinné vyšetrenie tvrdení o zlom zaobchádzaní.
+
+Rozlíšenie medzi mučením, neľudským a ponižujúcim zaobchádzaním závisí od intenzity a účelu zásahu; spoločné je, že ide o zaobchádzanie, ktoré prekračuje nevyhnutnú mieru utrpenia spojeného so zákonným opatrením (napr. so zadržaním podľa čl. 17).
+
+Príklad: Ak by príslušníci polície pri výsluchu zadržanej osoby použili fyzické násilie na vynútenie priznania, išlo by o porušenie čl. 16 ods. 2, ktoré nemožno ospravedlniť žiadnym verejným záujmom.
+
+### Čl. 17
+
+**Znenie predpisu:**
+
+> (1) Osobná sloboda sa zaručuje.
+>
+> (2) Nikoho nemožno stíhať alebo pozbaviť slobody inak, ako z dôvodov a spôsobom, ktorý ustanoví zákon. Nikoho nemožno pozbaviť slobody len pre neschopnosť dodržať zmluvný záväzok.
+>
+> (3) Obvineného alebo podozrivého z trestného činu možno zadržať len v prípadoch ustanovených zákonom. Zadržaná osoba musí byť ihneď oboznámená s dôvodmi zadržania, vypočutá a najneskôr do 48 hodín a pri trestných činoch terorizmu do 96 hodín prepustená na slobodu alebo odovzdaná súdu. Sudca musí zadržanú osobu do 48 hodín a pri obzvlášť závažných trestných činoch do 72 hodín od prevzatia vypočuť a rozhodnúť o väzbe alebo o jej prepustení na slobodu.
+>
+> (4) Obvineného možno zatknúť iba na odôvodnený písomný príkaz sudcu. Zatknutá osoba musí byť do 24 hodín odovzdaná súdu. Sudca musí zatknutú osobu do 48 hodín a pri obzvlášť závažných trestných činoch do 72 hodín od prevzatia vypočuť a rozhodnúť o väzbe alebo o jej prepustení na slobodu.
+>
+> (5) Do väzby možno vziať iba z dôvodov a na čas ustanovený zákonom a na základe rozhodnutia súdu.
+>
+> (6) Zákon ustanoví, v ktorých prípadoch možno prevziať osobu do ústavnej zdravotníckej starostlivosti alebo ju v nej držať bez jej súhlasu. Takéto opatrenie sa musí do 24 hodín oznámiť súdu, ktorý o tomto umiestnení rozhodne do piatich dní.
+>
+> (7) Skúmanie duševného stavu osoby obvinenej z trestného činu je možné iba na písomný príkaz súdu.
+
+Článok 17 je jedným z najpodrobnejších ustanovení druhej hlavy a upravuje osobnú slobodu a procesné záruky pri jej obmedzení.
+
+Odsek 1 zaručuje osobnú slobodu. Odsek 2 vyžaduje, aby stíhanie alebo pozbavenie slobody bolo možné len z dôvodov a spôsobom, ktorý ustanoví zákon (zásada zákonnosti). Druhá veta zakazuje pozbavenie slobody len pre neschopnosť dodržať zmluvný záväzok – vylučuje teda väzenie pre dlhy.
+
+Odsek 3 upravuje **zadržanie** obvineného alebo podozrivého z trestného činu. Zadržaná osoba musí byť ihneď oboznámená s dôvodmi a vypočutá. Najneskôr do 48 hodín, pri trestných činoch terorizmu do 96 hodín, musí byť prepustená alebo odovzdaná súdu. Sudca ju potom musí do 48 hodín, pri obzvlášť závažných trestných činoch do 72 hodín od prevzatia vypočuť a rozhodnúť o väzbe alebo prepustení.
+
+Odsek 4 upravuje **zatknutie** obvineného, ktoré je možné iba na odôvodnený písomný príkaz sudcu. Zatknutá osoba musí byť do 24 hodín odovzdaná súdu a sudca ju musí do 48 hodín (pri obzvlášť závažných trestných činoch do 72 hodín) vypočuť a rozhodnúť o väzbe alebo prepustení.
+
+Odsek 5 vyžaduje pri **väzbe** zákonné dôvody, zákonom ustanovený čas a rozhodnutie súdu. O väzbe nemôže rozhodnúť iný orgán než súd.
+
+Odsek 6 sa týka **nedobrovoľnej hospitalizácie**: zákon ustanoví, kedy možno osobu prevziať do ústavnej zdravotníckej starostlivosti alebo ju v nej držať bez jej súhlasu. Opatrenie sa musí do 24 hodín oznámiť súdu, ktorý o umiestnení rozhodne do piatich dní.
+
+Odsek 7 vyžaduje písomný príkaz súdu na skúmanie duševného stavu osoby obvinenej z trestného činu.
+
+Lehoty v odsekoch 3, 4 a 6 sú ústavné, preto ich zákon nemôže predĺžiť. Ich prekročenie má za následok, že ďalšie obmedzenie slobody je protiústavné.
+
+Príklad: Polícia zadrží podozrivého z krádeže v pondelok o 10.00 hod. Ak ho do stredy do 10.00 hod. neodovzdá súdu ani neprepustí, porušuje čl. 17 ods. 3, keďže nejde o trestný čin terorizmu, pri ktorom by platila 96-hodinová lehota.
+
+### Čl. 18
+
+**Znenie predpisu:**
+
+> (1) Nikoho nemožno poslať na nútené práce alebo nútené služby.
+>
+> (2) Ustanovenie odseku 1 sa nevzťahuje na
+>
+> a) práce ukladané podľa zákona osobám vo výkone trestu odňatia slobody alebo osobám vykonávajúcim iný trest, nahradzujúci trest odňatia slobody,
+>
+> b) vojenskú službu alebo inú službu ustanovenú zákonom namiesto povinnej vojenskej služby,
+>
+> c) službu vyžadovanú na základe zákona v prípade živelných pohrôm, nehôd alebo iného nebezpečenstva, ktoré ohrozuje životy, zdravie alebo značné majetkové hodnoty,
+>
+> d) konanie uložené zákonom na ochranu života, zdravia alebo práv iných,
+>
+> e) menšie obecné služby na základe zákona.
+
+Článok 18 zakazuje nútené práce a nútené služby a zároveň vymedzuje, čo sa za nútenú prácu nepovažuje.
+
+Odsek 1 obsahuje všeobecný zákaz: nikoho nemožno poslať na nútené práce alebo nútené služby. Nútenou prácou sa rozumie práca alebo služba vyžadovaná pod hrozbou sankcie, na ktorú sa osoba dobrovoľne neponúkla.
+
+Odsek 2 taxatívne vymenúva výnimky, na ktoré sa zákaz nevzťahuje:
+- a) práce ukladané podľa zákona osobám vo výkone trestu odňatia slobody alebo osobám vykonávajúcim iný trest nahradzujúci trest odňatia slobody (napr. trest povinnej práce);
+- b) vojenská služba alebo iná služba ustanovená zákonom namiesto povinnej vojenskej služby – nadväzuje na čl. 25;
+- c) služba vyžadovaná na základe zákona pri živelných pohromách, nehodách alebo inom nebezpečenstve ohrozujúcom životy, zdravie alebo značné majetkové hodnoty;
+- d) konanie uložené zákonom na ochranu života, zdravia alebo práv iných;
+- e) menšie obecné služby na základe zákona.
+
+Spoločnou podmienkou všetkých výnimiek je zákonný základ. Výnimky treba vykladať reštriktívne – ak povinnosť pracovať nespadá pod žiadne z písmen a) až e), je zakázaná.
+
+Príklad: Obec by nemohla všeobecne záväzným nariadením bez opory v zákone uložiť všetkým obyvateľom povinnosť odpracovať určitý počet hodín na údržbe obecných ciest; išlo by o nútenú prácu, ktorá nespĺňa podmienku písm. e).
+
+### Čl. 19
+
+**Znenie predpisu:**
+
+> (1) Každý má právo na zachovanie ľudskej dôstojnosti, osobnej cti, dobrej povesti a na ochranu mena.
+>
+> (2) Každý má právo na ochranu pred neoprávneným zasahovaním do súkromného a rodinného života.
+>
+> (3) Každý má právo na ochranu pred neoprávneným zhromažďovaním, zverejňovaním alebo iným zneužívaním údajov o svojej osobe.
+
+Článok 19 chráni osobnú integritu človeka v jej nemateriálnych zložkách – dôstojnosť, česť, povesť, meno, súkromie a osobné údaje.
+
+Odsek 1 zaručuje právo na zachovanie ľudskej dôstojnosti, osobnej cti, dobrej povesti a na ochranu mena. Ľudská dôstojnosť je pritom aj všeobecnou hodnotou, z ktorej vychádza celý katalóg práv (čl. 12 ods. 1). Ochrana cti a povesti často koliduje so slobodou prejavu podľa čl. 26; pri riešení kolízie treba vyvažovať oba záujmy s ohľadom na povahu výroku (skutkové tvrdenie alebo hodnotiaci úsudok), postavenie dotknutej osoby a verejný záujem na informácii.
+
+Odsek 2 zaručuje ochranu pred neoprávneným zasahovaním do súkromného a rodinného života. Na rozdiel od čl. 16 ods. 1 sa tu zdôrazňuje aj rodinný život, ktorý ďalej chráni čl. 41.
+
+Odsek 3 zaručuje ochranu pred neoprávneným zhromažďovaním, zverejňovaním alebo iným zneužívaním údajov o svojej osobe. Ide o ústavný základ ochrany osobných údajov (porov. aj čl. 22 ods. 1). Rozhodujúce je slovo „neoprávnené“ – spracúvanie údajov, ktoré má zákonný základ a sleduje legitímny cieľ, ústava nevylučuje.
+
+Všetky tri odseky zaväzujú nielen štát, ale svojím vyžarovacím účinkom aj súkromné osoby; štát je povinný zabezpečiť účinnú ochranu týchto hodnôt aj vo vzťahoch medzi jednotlivcami (napr. prostredníctvom súdnej ochrany osobnosti).
+
+Príklad: Ak súkromná firma bez právneho základu zverejní na internete zoznam svojich dlžníkov s ich rodnými číslami a adresami, ide o zásah do práva podľa čl. 19 ods. 3, proti ktorému musí štát poskytnúť dotknutým osobám účinnú ochranu.
+
+### Čl. 20
+
+**Znenie predpisu:**
+
+> (1) Každý má právo vlastniť majetok. Vlastnícke právo všetkých vlastníkov má rovnaký zákonný obsah a ochranu. Majetok nadobudnutý v rozpore s právnym poriadkom ochranu nepožíva. Dedenie sa zaručuje.
+>
+> (2) Zákon ustanoví, ktorý ďalší majetok okrem majetku uvedeného v čl. 4 tejto ústavy, nevyhnutný na zabezpečovanie potrieb spoločnosti, potravinovej bezpečnosti štátu, rozvoja národného hospodárstva a verejného záujmu, môže byť iba vo vlastníctve štátu, obce, určených právnických osôb alebo určených fyzických osôb. Zákon tiež môže ustanoviť, že určité veci môžu byť iba vo vlastníctve občanov alebo právnických osôb so sídlom v Slovenskej republike.
+>
+> (3) Vlastníctvo zaväzuje. Nemožno ho zneužiť na ujmu práv iných alebo v rozpore so všeobecnými záujmami chránenými zákonom. Výkon vlastníckeho práva nesmie poškodzovať ľudské zdravie, prírodu, kultúrne pamiatky a životné prostredie nad mieru ustanovenú zákonom.
+>
+> (4) Vyvlastnenie alebo nútené obmedzenie vlastníckeho práva je možné iba v nevyhnutnej miere a vo verejnom záujme, a to na základe zákona a za primeranú náhradu.
+>
+> (5) Iné zásahy do vlastníckeho práva možno dovoliť iba vtedy, ak ide o majetok nadobudnutý nezákonným spôsobom alebo z nelegálnych príjmov a ide o opatrenie nevyhnutné v demokratickej spoločnosti pre bezpečnosť štátu, ochranu verejného poriadku, mravnosti alebo práv a slobôd iných. Podmienky ustanoví zákon.
+
+Článok 20 zaručuje vlastnícke právo a určuje podmienky jeho obmedzenia.
+
+Odsek 1 obsahuje štyri vety. Každý má právo vlastniť majetok – právo patrí fyzickým aj právnickým osobám. Vlastnícke právo všetkých vlastníkov má rovnaký zákonný obsah a ochranu; ústava teda nepripúšťa rozlišovanie medzi formami vlastníctva (štátne, súkromné, obecné) z hľadiska obsahu a ochrany. Majetok nadobudnutý v rozpore s právnym poriadkom ochranu nepožíva – ochrana sa vzťahuje len na legálne nadobudnutý majetok. Napokon sa zaručuje dedenie.
+
+Odsek 2 umožňuje zákonu ustanoviť, ktorý ďalší majetok okrem majetku uvedeného v čl. 4 môže byť iba vo vlastníctve štátu, obce, určených právnických alebo fyzických osôb, ak je nevyhnutný na zabezpečovanie potrieb spoločnosti, potravinovej bezpečnosti štátu, rozvoja národného hospodárstva a verejného záujmu. Zákon tiež môže ustanoviť, že určité veci môžu byť iba vo vlastníctve občanov alebo právnických osôb so sídlom v Slovenskej republike.
+
+Odsek 3 vyjadruje sociálnu funkciu vlastníctva: vlastníctvo zaväzuje. Nemožno ho zneužiť na ujmu práv iných alebo v rozpore so všeobecnými záujmami chránenými zákonom a jeho výkon nesmie poškodzovať zdravie, prírodu, kultúrne pamiatky a životné prostredie nad mieru ustanovenú zákonom (porov. čl. 44 ods. 3).
+
+Odsek 4 upravuje **vyvlastnenie a nútené obmedzenie vlastníckeho práva**. Musia byť splnené štyri kumulatívne podmienky: nevyhnutná miera, verejný záujem, zákonný základ a primeraná náhrada. Chýbanie ktorejkoľvek z nich spôsobuje protiústavnosť zásahu.
+
+Odsek 5 pripúšťa **iné zásahy** do vlastníckeho práva len pri majetku nadobudnutom nezákonným spôsobom alebo z nelegálnych príjmov, ak ide o opatrenie nevyhnutné v demokratickej spoločnosti pre bezpečnosť štátu, ochranu verejného poriadku, mravnosti alebo práv a slobôd iných; podmienky ustanoví zákon. Ide o ústavný základ pre konfiškáciu nelegálne nadobudnutého majetku, ktorá nie je vyvlastnením, a preto sa za ňu neposkytuje náhrada.
+
+Príklad: Štát potrebuje pozemok na stavbu diaľnice. Pozemok možno vyvlastniť len vtedy, ak inak verejný záujem nemožno uspokojiť (napr. dohodou s vlastníkom), len v rozsahu potrebnom pre stavbu, na základe zákona a za primeranú náhradu.
+
+### Čl. 21
+
+**Znenie predpisu:**
+
+> (1) Obydlie je nedotknuteľné. Nie je dovolené doň vstúpiť bez súhlasu toho, kto v ňom býva.
+>
+> (2) Domová prehliadka je prípustná len v súvislosti s trestným konaním, a to na písomný a odôvodnený príkaz sudcu. Spôsob vykonania domovej prehliadky ustanoví zákon.
+>
+> (3) Iné zásahy do nedotknuteľnosti obydlia možno zákonom dovoliť iba vtedy, keď je to v demokratickej spoločnosti nevyhnutné na ochranu života, zdravia alebo majetku osôb, na ochranu práv a slobôd iných alebo na odvrátenie závažného ohrozenia verejného poriadku. Ak sa obydlie používa aj na podnikanie alebo vykonávanie inej hospodárskej činnosti, takéto zásahy môžu byť zákonom dovolené aj vtedy, keď je to nevyhnutné na plnenie úloh verejnej správy.
+
+Článok 21 zaručuje nedotknuteľnosť obydlia ako priestorovú zložku súkromia.
+
+Odsek 1 vyhlasuje obydlie za nedotknuteľné a zakazuje doň vstúpiť bez súhlasu toho, kto v ňom býva. Rozhodujúci je súhlas osoby, ktorá v obydlí býva, nie vlastníka; aj nájomca je teda chránený proti vstupu vlastníka bez jeho súhlasu.
+
+Odsek 2 upravuje **domovú prehliadku**. Je prípustná len v súvislosti s trestným konaním a na písomný a odôvodnený príkaz sudcu. Iný orgán než sudca ju nariadiť nemôže a príkaz musí byť odôvodnený – musí z neho vyplývať, prečo je prehliadka potrebná. Spôsob vykonania ustanoví zákon.
+
+Odsek 3 pripúšťa **iné zásahy** do nedotknuteľnosti obydlia (napr. vstup polície na záchranu života), ale len ak ich zákon dovoľuje a sú v demokratickej spoločnosti nevyhnutné na ochranu života, zdravia alebo majetku osôb, práv a slobôd iných alebo na odvrátenie závažného ohrozenia verejného poriadku. Druhá veta rozširuje možnosti zásahu, ak sa obydlie používa aj na podnikanie alebo inú hospodársku činnosť: vtedy možno zásah dovoliť aj na plnenie úloh verejnej správy (napr. kontrolu dodržiavania podnikateľských povinností).
+
+Odlišuje sa teda prehliadka (trestné konanie, súdny príkaz) od iných zásahov (zákon, nevyhnutnosť, legitímny cieľ). Zákon nemôže pod označením „iný zásah“ zaviesť faktickú prehliadku obydlia mimo trestného konania bez súdneho príkazu.
+
+Príklad: Daňový úrad potrebuje skontrolovať sklad tovaru, ktorý podnikateľ prevádzkuje v časti svojho rodinného domu. Ak to zákon upravuje, je takýto vstup prípustný podľa odseku 3 druhej vety, pretože obydlie sa používa aj na podnikanie; na obytnú časť domu bez súvislosti s podnikaním by sa však táto výnimka nevzťahovala.
+
+### Čl. 22
+
+**Znenie predpisu:**
+
+> (1) Listové tajomstvo, tajomstvo dopravovaných správ a iných písomností a ochrana osobných údajov sa zaručujú.
+>
+> (2) Nikto nesmie porušiť listové tajomstvo ani tajomstvo iných písomností a záznamov, či už uchovávaných v súkromí, alebo zasielaných poštou, alebo iným spôsobom; výnimkou sú prípady, ktoré ustanoví zákon. Rovnako sa zaručuje tajomstvo správ podávaných telefónom, telegrafom alebo iným podobným zariadením.
+
+Článok 22 chráni tajomstvo komunikácie a osobné údaje.
+
+Odsek 1 zaručuje listové tajomstvo, tajomstvo dopravovaných správ a iných písomností a ochranu osobných údajov. Ochrana osobných údajov sa tak v ústave objavuje dvakrát – v čl. 19 ods. 3 (ochrana pred zneužitím údajov) a tu ako samostatná záruka.
+
+Odsek 2 konkretizuje zákaz: nikto nesmie porušiť listové tajomstvo ani tajomstvo iných písomností a záznamov, či už uchovávaných v súkromí, alebo zasielaných poštou alebo iným spôsobom. Ochrana sa teda vzťahuje nielen na zasielané správy, ale aj na uchovávané písomnosti a záznamy. Výnimky môže ustanoviť len zákon. Druhá veta rozširuje ochranu na správy podávané telefónom, telegrafom alebo iným podobným zariadením; formulácia „iné podobné zariadenie“ umožňuje vzťahovať ochranu aj na moderné formy elektronickej komunikácie.
+
+Zákaz je adresovaný komukoľvek („nikto“), teda štátu aj súkromným osobám. Zákonné výnimky (napr. odpočúvanie v trestnom konaní) musia spĺňať požiadavky čl. 13 ods. 2 až 4, najmä podmienku nevyhnutnosti a sledovania ustanoveného cieľa.
+
+Príklad: Zamestnávateľ, ktorý bez právneho základu otvára súkromnú poštu doručenú zamestnancovi na adresu pracoviska, porušuje tajomstvo písomností podľa čl. 22 ods. 2, aj keď ide o zásielku doručenú do jeho prevádzky.
+
+### Čl. 23
+
+**Znenie predpisu:**
+
+> (1) Sloboda pohybu a pobytu sa zaručuje.
+>
+> (2) Každý, kto sa oprávnene zdržiava na území Slovenskej republiky, má právo toto územie slobodne opustiť.
+>
+> (3) Slobody podľa odsekov 1 a 2 môžu byť obmedzené zákonom, ak je to nevyhnutné pre bezpečnosť štátu, udržanie verejného poriadku, ochranu zdravia alebo ochranu práv a slobôd iných a na vymedzených územiach aj v záujme ochrany prírody.
+>
+> (4) Každý občan má právo na slobodný vstup na územie Slovenskej republiky. Občana nemožno nútiť, aby opustil vlasť, a nemožno ho vyhostiť.
+>
+> (5) Cudzinca možno vyhostiť iba v prípadoch ustanovených zákonom.
+
+Článok 23 zaručuje slobodu pohybu a pobytu a upravuje vzťah štátu k vstupu a vyhosteniu osôb.
+
+Odsek 1 zaručuje slobodu pohybu a pobytu na území štátu. Odsek 2 zaručuje každému, kto sa oprávnene zdržiava na území Slovenskej republiky, právo územie slobodne opustiť; právo sa vzťahuje na občanov aj cudzincov s oprávneným pobytom.
+
+Odsek 3 pripúšťa obmedzenie slobôd podľa odsekov 1 a 2 zákonom, ak je to nevyhnutné pre bezpečnosť štátu, udržanie verejného poriadku, ochranu zdravia alebo ochranu práv a slobôd iných a na vymedzených územiach aj v záujme ochrany prírody. Výpočet cieľov je uzavretý.
+
+Odsek 4 priznáva **občanovi** právo na slobodný vstup na územie Slovenskej republiky a zakazuje ho nútiť opustiť vlasť alebo ho vyhostiť. Tieto záruky sa nedajú obmedziť podľa odseku 3, ktorý sa vzťahuje len na odseky 1 a 2. Podľa čl. 156 nadobudol čl. 23 ods. 4 v časti týkajúcej sa vyhostenia alebo vydania občana inému štátu účinnosť až so zmenou ústavných pomerov vtedajšej federácie.
+
+Odsek 5 pripúšťa vyhostenie **cudzinca** iba v prípadoch ustanovených zákonom. Ide o výhradu zákona, nie o zákaz vyhostenia; zákon musí rešpektovať ostatné ustanovenia ústavy (napr. čl. 16 ods. 2, ak by cudzincovi po vyhostení hrozilo mučenie).
+
+Príklad: Opatrenie, ktorým by sa na základe zákona z dôvodu ochrany verejného zdravia dočasne obmedzil pohyb osôb v určitom okrese, je podľa odseku 3 prípustné, ak je nevyhnutné a primerané; občan, ktorý sa vracia zo zahraničia, však nemôže byť zbavený práva vstúpiť na územie štátu (odsek 4).
+
+### Čl. 24
+
+**Znenie predpisu:**
+
+> (1) Sloboda myslenia, svedomia, náboženského vyznania a viery sa zaručujú. Toto právo zahŕňa aj možnosť zmeniť náboženské vyznanie alebo vieru. Každý má právo byť bez náboženského vyznania. Každý má právo verejne prejavovať svoje zmýšľanie.
+>
+> (2) Každý má právo slobodne prejavovať svoje náboženstvo alebo vieru buď sám, buď spoločne s inými, súkromne alebo verejne, bohoslužbou, náboženskými úkonmi, zachovávaním obradov alebo zúčastňovať sa na jeho vyučovaní.
+>
+> (3) Cirkvi a náboženské spoločnosti spravujú svoje záležitosti samy, najmä zriaďujú svoje orgány, ustanovujú svojich duchovných, zabezpečujú vyučovanie náboženstva a zakladajú rehoľné a iné cirkevné inštitúcie nezávisle od štátnych orgánov.
+>
+> (4) Podmienky výkonu práv podľa odsekov 1 až 3 možno obmedziť iba zákonom, ak ide o opatrenie nevyhnutné v demokratickej spoločnosti na ochranu verejného poriadku, zdravia a mravnosti alebo práv a slobôd iných.
+
+Článok 24 zaručuje slobodu myslenia, svedomia, náboženského vyznania a viery a postavenie cirkví.
+
+Odsek 1 zaručuje slobodu myslenia, svedomia, náboženského vyznania a viery. Zahŕňa aj možnosť zmeniť vyznanie alebo vieru a právo byť bez náboženského vyznania (negatívna náboženská sloboda). Posledná veta priznáva každému právo verejne prejavovať svoje zmýšľanie; ide o väzbu na slobodu prejavu v čl. 26. Vnútorná zložka slobody myslenia a svedomia (forum internum) je absolútna – štát nesmie ovplyvňovať, čo si človek myslí.
+
+Odsek 2 chráni vonkajšie prejavy náboženstva: každý ho môže prejavovať sám alebo spoločne s inými, súkromne alebo verejne, bohoslužbou, náboženskými úkonmi, zachovávaním obradov alebo účasťou na vyučovaní.
+
+Odsek 3 zakotvuje autonómiu cirkví a náboženských spoločností. Spravujú svoje záležitosti samy – najmä zriaďujú orgány, ustanovujú duchovných, zabezpečujú vyučovanie náboženstva a zakladajú rehoľné a iné cirkevné inštitúcie – nezávisle od štátnych orgánov. Štát teda nesmie zasahovať do vnútornej organizácie cirkví ani do výberu duchovných. To korešponduje s čl. 1 ods. 1, podľa ktorého sa štát neviaže na žiadne náboženstvo.
+
+Odsek 4 pripúšťa obmedzenie podmienok výkonu práv podľa odsekov 1 až 3 iba zákonom a len ak ide o opatrenie nevyhnutné v demokratickej spoločnosti na ochranu verejného poriadku, zdravia a mravnosti alebo práv a slobôd iných.
+
+Systematicky s čl. 24 súvisí čl. 25 ods. 2 (odopretie vojenskej služby z dôvodu svedomia alebo vyznania) a čl. 12 ods. 2 (zákaz diskriminácie z dôvodu viery a náboženstva).
+
+Príklad: Ak by štátny orgán podmieňoval registráciu duchovného konkrétnej cirkvi svojím súhlasom s jeho osobou, zasahoval by do autonómie cirkvi podľa čl. 24 ods. 3.
+
+### Čl. 25
+
+**Znenie predpisu:**
+
+> (1) Obrana Slovenskej republiky je povinnosťou a vecou cti občanov. Zákon ustanoví rozsah brannej povinnosti.
+>
+> (2) Nikoho nemožno nútiť, aby vykonával vojenskú službu, ak je to v rozpore s jeho svedomím alebo náboženským vyznaním. Podrobnosti ustanoví zákon.
+
+Článok 25 upravuje obranu štátu a výhradu svedomia.
+
+Odsek 1 vyhlasuje obranu Slovenskej republiky za povinnosť a vec cti občanov. Ide o jednu z mála ústavných povinností jednotlivca. Konkrétny rozsah brannej povinnosti však ustanoví zákon; ústava sama nezakladá povinnosť vojenskej služby v konkrétnom rozsahu. Povinnosť je viazaná na štátne občianstvo (pojem „občan“ v zmysle čl. 52 ods. 1).
+
+Odsek 2 zakotvuje výhradu svedomia: nikoho nemožno nútiť, aby vykonával vojenskú službu, ak je to v rozpore s jeho svedomím alebo náboženským vyznaním. Ustanovenie nadväzuje na slobodu svedomia a náboženského vyznania podľa čl. 24 ods. 1. Podrobnosti (napr. spôsob uplatnenia výhrady, náhradné formy služby) ustanoví zákon; zákon však nemôže výhradu svedomia vyprázdniť.
+
+V súvislosti s čl. 18 ods. 2 písm. b) treba poznamenať, že vojenská služba ani náhradná služba nie sú zakázanou nútenou prácou. Čl. 25 ods. 2 však vylučuje, aby bol niekto nútený do vojenskej služby proti svojmu svedomiu; náhradná služba podľa zákona je ústavne prípustnou alternatívou.
+
+Príklad: Občan, ktorý je povolaný na výkon vojenskej služby a vyhlási, že jej výkon je v rozpore s jeho náboženským presvedčením, nemôže byť do jej výkonu nútený; zákon však môže od neho požadovať výkon inej služby namiesto vojenskej.
+
+#### Tretí oddiel — POLITICKÉ PRÁVA
+
+### Čl. 26
+
+**Znenie predpisu:**
+
+> (1) Sloboda prejavu a právo na informácie sú zaručené.
+>
+> (2) Každý má právo vyjadrovať svoje názory slovom, písmom, tlačou, obrazom alebo iným spôsobom, ako aj slobodne vyhľadávať, prijímať a rozširovať idey a informácie bez ohľadu na hranice štátu. Vydávanie tlače nepodlieha povoľovaciemu konaniu. Podnikanie v odbore rozhlasu a televízie sa môže viazať na povolenie štátu. Podmienky ustanoví zákon.
+>
+> (3) Cenzúra sa zakazuje.
+>
+> (4) Slobodu prejavu a právo vyhľadávať a šíriť informácie možno obmedziť zákonom, ak ide o opatrenia v demokratickej spoločnosti nevyhnutné na ochranu práv a slobôd iných, bezpečnosť štátu, verejného poriadku, ochranu verejného zdravia a mravnosti.
+>
+> (5) Orgány verejnej moci majú povinnosť primeraným spôsobom poskytovať informácie o svojej činnosti v štátnom jazyku. Podmienky a spôsob vykonania ustanoví zákon.
+
+Článok 26 zaručuje slobodu prejavu a právo na informácie a otvára tretí oddiel o politických právach. Sloboda prejavu je základom demokratickej spoločnosti a súčasne predpokladom výkonu ďalších politických práv.
+
+Odsek 1 zaručuje slobodu prejavu a právo na informácie ako dve samostatné, ale prepojené práva. Odsek 2 konkretizuje obsah: každý môže vyjadrovať názory slovom, písmom, tlačou, obrazom alebo iným spôsobom a slobodne vyhľadávať, prijímať a rozširovať idey a informácie bez ohľadu na hranice štátu. Vydávanie tlače nepodlieha povoľovaciemu konaniu; podnikanie v odbore rozhlasu a televízie sa však môže viazať na povolenie štátu (licenciu), keďže ide o obmedzený zdroj vysielacích kapacít. Podmienky ustanoví zákon.
+
+Odsek 3 bezvýnimočne zakazuje cenzúru. Cenzúrou sa rozumie predbežná kontrola obsahu prejavu štátom pred jeho zverejnením. Zákaz cenzúry nevylučuje následnú zodpovednosť za obsah prejavu.
+
+Odsek 4 pripúšťa obmedzenie slobody prejavu a práva vyhľadávať a šíriť informácie zákonom, ak ide o opatrenia v demokratickej spoločnosti nevyhnutné na ochranu práv a slobôd iných, bezpečnosť štátu, verejného poriadku, ochranu verejného zdravia a mravnosti. Typickou kolíziou je kolízia s ochranou cti a povesti podľa čl. 19 ods. 1.
+
+Odsek 5 ukladá orgánom verejnej moci povinnosť primeraným spôsobom poskytovať informácie o svojej činnosti v štátnom jazyku (porov. čl. 6 ods. 1). Ide o ústavný základ práva na prístup k informáciám o činnosti verejnej moci; podmienky a spôsob ustanoví zákon.
+
+Príklad: Ak by zákon ukladal vydavateľovi novín povinnosť predložiť pred vydaním každé číslo na schválenie štátnemu úradu, išlo by o zakázanú cenzúru podľa odseku 3; naproti tomu zodpovednosť vydavateľa za zverejnenie nepravdivého tvrdenia, ktoré poškodilo povesť inej osoby, je ústavne prípustná podľa odseku 4.
+
+### Čl. 27
+
+**Znenie predpisu:**
+
+> (1) Petičné právo sa zaručuje. Každý má právo sám alebo s inými obracať sa vo veciach verejného alebo iného spoločného záujmu na štátne orgány a orgány územnej samosprávy so žiadosťami, návrhmi a sťažnosťami.
+>
+> (2) Petíciou nemožno vyzývať na porušovanie základných práv a slobôd.
+>
+> (3) Petíciou nemožno zasahovať do nezávislosti súdu.
+
+Článok 27 zaručuje petičné právo, teda právo obracať sa na verejnú moc so žiadosťami, návrhmi a sťažnosťami.
+
+Odsek 1 priznáva petičné právo „každému“, nie iba občanom. Petíciu možno podať sám alebo spolu s inými. Predmetom petície sú veci verejného alebo iného spoločného záujmu – petícia sa teda netýka individuálnych záležitostí, na ktoré slúžia iné prostriedky (napr. opravné prostriedky v správnom konaní). Adresátom sú štátne orgány a orgány územnej samosprávy. Petičné právo zakladá nárok na prijatie a vybavenie petície, nie však nárok na to, aby orgán petícii vyhovel.
+
+Odsek 2 zakazuje petíciou vyzývať na porušovanie základných práv a slobôd. Odsek 3 zakazuje petíciou zasahovať do nezávislosti súdu; petícia nemôže smerovať k ovplyvneniu rozhodovania súdu v konkrétnej veci, čo nadväzuje na čl. 141 ods. 1 a čl. 144 ods. 1.
+
+Podľa čl. 54 môže zákon obmedziť petičné právo príslušníkom ozbrojených síl a ozbrojených zborov, ak súvisí s výkonom služby. Petícia je zároveň odlišná od návrhu na vyhlásenie referenda podľa čl. 95 ods. 1, ktorý má formu petície, ale podlieha osobitným ústavným náležitostiam.
+
+Príklad: Obyvatelia mesta zbierajú podpisy pod výzvu mestskému zastupiteľstvu, aby neschválilo výstavbu skládky. Ide o petíciu vo veci verejného záujmu, ktorú mesto musí prijať a vybaviť, nie je však povinné jej vyhovieť.
+
+### Čl. 28
+
+**Znenie predpisu:**
+
+> (1) Právo pokojne sa zhromažďovať sa zaručuje.
+>
+> (2) Podmienky výkonu tohto práva ustanoví zákon v prípadoch zhromažďovania na verejných miestach, ak ide o opatrenia v demokratickej spoločnosti nevyhnutné na ochranu práv a slobôd iných, ochranu verejného poriadku, zdravia a mravnosti, majetku alebo pre bezpečnosť štátu. Zhromaždenie sa nesmie podmieňovať povolením orgánu verejnej správy.
+
+Článok 28 zaručuje právo pokojne sa zhromažďovať.
+
+Odsek 1 zaručuje právo pokojne sa zhromažďovať. Ochrana sa vzťahuje len na pokojné zhromaždenia; zhromaždenie, ktoré smeruje k násiliu, ústavnú ochranu nepožíva.
+
+Odsek 2 umožňuje zákonu ustanoviť podmienky výkonu práva pri zhromažďovaní na verejných miestach, ak ide o opatrenia v demokratickej spoločnosti nevyhnutné na ochranu práv a slobôd iných, verejného poriadku, zdravia a mravnosti, majetku alebo pre bezpečnosť štátu. Zhromaždenia v súkromných priestoroch zákon takto upravovať nemôže. Kľúčová je posledná veta: zhromaždenie sa nesmie podmieňovať povolením orgánu verejnej správy. Ústava teda vylučuje povoľovací režim; prípustný je najviac oznamovací režim, pri ktorom orgán môže zhromaždenie zakázať alebo rozpustiť len zo zákonných dôvodov.
+
+Podľa čl. 54 môže zákon obmedziť právo zhromažďovania príslušníkom ozbrojených síl a ozbrojených zborov, ak súvisí s výkonom služby.
+
+Príklad: Ak by obec vo všeobecne záväznom nariadení ustanovila, že každé zhromaždenie na námestí vyžaduje predchádzajúci súhlas primátora, bolo by to v rozpore s čl. 28 ods. 2 poslednou vetou. Ústavne prípustná je iba povinnosť zhromaždenie vopred oznámiť, ak ju ustanoví zákon.
+
+### Čl. 29
+
+**Znenie predpisu:**
+
+> (1) Právo slobodne sa združovať sa zaručuje. Každý má právo spolu s inými sa združovať v spolkoch, spoločnostiach alebo iných združeniach.
+>
+> (2) Občania majú právo zakladať politické strany a politické hnutia a združovať sa v nich.
+>
+> (3) Výkon práv podľa odsekov 1 a 2 možno obmedziť len v prípadoch ustanovených zákonom, ak je to v demokratickej spoločnosti nevyhnuté pre bezpečnosť štátu, na ochranu verejného poriadku, predchádzanie trestným činom alebo na ochranu práv a slobôd iných.
+>
+> (4) Politické strany a politické hnutia, ako aj spolky, spoločnosti alebo iné združenia sú oddelené od štátu.
+
+Článok 29 zaručuje slobodu združovania vrátane práva zakladať politické strany.
+
+Odsek 1 zaručuje každému právo slobodne sa združovať a spolu s inými sa združovať v spolkoch, spoločnostiach alebo iných združeniach. Sloboda združovania zahŕňa aj negatívnu zložku – nikoho nemožno nútiť, aby sa združoval. Osobitnú úpravu združovania na ochranu hospodárskych a sociálnych záujmov (odbory) obsahuje čl. 37.
+
+Odsek 2 priznáva **občanom** právo zakladať politické strany a hnutia a združovať sa v nich. Ide o právo vyhradené štátnym občanom (čl. 52 ods. 1). Podľa čl. 54 môže zákon toto právo obmedziť sudcom a prokurátorom.
+
+Odsek 3 pripúšťa obmedzenie výkonu práv podľa odsekov 1 a 2 len v prípadoch ustanovených zákonom, ak je to v demokratickej spoločnosti nevyhnutné pre bezpečnosť štátu, na ochranu verejného poriadku, predchádzanie trestným činom alebo na ochranu práv a slobôd iných.
+
+Odsek 4 ustanovuje oddelenie politických strán, hnutí, spolkov, spoločností a iných združení od štátu. Štát nesmie tieto subjekty riadiť a nesmú sa stať jeho súčasťou; zároveň z toho vyplýva, že strany a združenia nesmú vykonávať štátnu moc. Ustanovenie nadväzuje na čl. 1 ods. 1 (štát sa neviaže na ideológiu) a čl. 31 (slobodná súťaž politických síl). O rozpustení alebo pozastavení činnosti politickej strany alebo hnutia rozhoduje Najvyšší správny súd (čl. 142 ods. 2 písm. b)); o tom, či je také rozhodnutie v zhode s ústavnými zákonmi a inými zákonmi, rozhoduje Ústavný súd (čl. 129 ods. 4).
+
+Príklad: Ak by zákon umožnil ministerstvu bez súdneho prieskumu zrušiť registráciu politickej strany len pre jej kritiku vlády, porušil by čl. 29 ods. 3 aj čl. 31.
+
+### Čl. 30
+
+**Znenie predpisu:**
+
+> (1) Občania majú právo zúčastňovať sa na správe verejných vecí priamo alebo slobodnou voľbou svojich zástupcov. Cudzinci s trvalým pobytom na území Slovenskej republiky majú právo voliť a byť volení do orgánov samosprávy obcí a do orgánov samosprávy vyšších územných celkov.
+>
+> (2) Voľby sa musia konať v lehotách nepresahujúcich pravidelné volebné obdobie ustanovené zákonom.
+>
+> (3) Volebné právo je všeobecné, rovné a priame a vykonáva sa tajným hlasovaním. Podmienky výkonu volebného práva ustanoví zákon.
+>
+> (4) Občania majú za rovnakých podmienok prístup k voleným a iným verejným funkciám.
+
+Článok 30 zaručuje právo podieľať sa na správe verejných vecí a volebné právo.
+
+Odsek 1 priznáva občanom právo zúčastňovať sa na správe verejných vecí priamo (napr. v referende podľa čl. 93 a nasl.) alebo slobodnou voľbou svojich zástupcov. Druhá veta rozširuje volebné právo pre voľby do orgánov samosprávy obcí a vyšších územných celkov aj na cudzincov s trvalým pobytom na území Slovenskej republiky – aktívne aj pasívne. Do Národnej rady Slovenskej republiky a pri voľbe prezidenta je volebné právo vyhradené občanom (čl. 74 a 101).
+
+Odsek 2 vyžaduje periodicitu volieb: voľby sa musia konať v lehotách nepresahujúcich pravidelné volebné obdobie ustanovené zákonom. Ústava tak bráni predlžovaniu mandátu volených orgánov bez volieb; ako výkladová otázka sa objavuje, nakoľko je ústavne prípustné, aby obyčajný zákon menil dĺžku volebného obdobia už zvoleného orgánu územnej samosprávy.
+
+Odsek 3 určuje princípy volebného práva: **všeobecnosť** (právo voliť majú všetci, ktorí spĺňajú zákonné podmienky, bez diskriminačných cenzov), **rovnosť** (každý hlas má rovnakú váhu), **priamosť** (voliči volia zástupcov priamo, nie prostredníctvom voliteľov) a **tajnosť hlasovania**. Podmienky výkonu ustanoví zákon.
+
+Odsek 4 zaručuje občanom rovnaký prístup k voleným a iným verejným funkciám. Zákon môže ustanoviť predpoklady na výkon funkcie (napr. vek, bezúhonnosť), musia však byť rovnaké pre všetkých a odôvodnené povahou funkcie.
+
+Príklad: Cudzinec s trvalým pobytom v obci môže kandidovať za poslanca obecného zastupiteľstva, nemôže však voliť ani byť volený do Národnej rady Slovenskej republiky.
+
+### Čl. 31
+
+**Znenie predpisu:**
+
+> Zákonná úprava všetkých politických práv a slobôd a jej výklad a používanie musia umožňovať a ochraňovať slobodnú súťaž politických síl v demokratickej spoločnosti.
+
+Článok 31 obsahuje interpretačné a legislatívne pravidlo pre všetky politické práva: zákonná úprava politických práv a slobôd, jej výklad a používanie musia umožňovať a ochraňovať slobodnú súťaž politických síl v demokratickej spoločnosti.
+
+Ustanovenie sa obracia na tri adresáty: zákonodarcu (zákonná úprava), orgány aplikujúce právo (výklad a používanie) a nepriamo aj Ústavný súd, ktorý môže tento princíp použiť pri kontrole ústavnosti zákonov podľa čl. 125. Slobodná súťaž politických síl je jedným z pilierov demokratického štátu podľa čl. 1 ods. 1 a nadväzuje na čl. 29 ods. 2 a 4 (politické strany oddelené od štátu) a čl. 30 ods. 3 (rovnosť volebného práva).
+
+Prakticky to znamená, že pri viacerých možných výkladoch volebných alebo straníckych predpisov treba voliť ten, ktorý zachováva rovnosť šancí politických subjektov a neznevýhodňuje opozíciu alebo nové strany. Pravidlá, ktoré by neprimerane sťažovali vznik nových politických strán alebo zvýhodňovali vládnuce strany (napr. pri prístupe k médiám alebo financovaní), môžu byť v rozpore s čl. 31.
+
+Príklad: Ak by zákon umožnil vysielať predvolebné relácie vo verejnoprávnom vysielaní len stranám zastúpeným v parlamente, vznikla by otázka súladu s čl. 31, pretože by sa obmedzovala súťaž nových politických síl.
+
+### Čl. 32
+
+**Znenie predpisu:**
+
+> Občania majú právo postaviť sa na odpor proti každému, kto by odstraňoval demokratický poriadok základných ľudských práv a slobôd uvedených v tejto ústave, ak činnosť ústavných orgánov a účinné použitie zákonných prostriedkov sú znemožnené.
+
+Článok 32 zakotvuje právo na odpor, ktoré je posledným prostriedkom ochrany demokratického poriadku.
+
+Právo patrí **občanom** (čl. 52 ods. 1) a smeruje proti každému, kto by odstraňoval demokratický poriadok základných ľudských práv a slobôd uvedených v ústave. Adresátom odporu môže byť ktokoľvek – nielen súkromné osoby alebo skupiny, ale aj orgány verejnej moci, ktoré by sa pokúšali demokratický poriadok odstrániť.
+
+Ústava viaže výkon práva na odpor na prísnu podmienku subsidiarity: možno ho uplatniť len vtedy, ak činnosť ústavných orgánov a účinné použitie zákonných prostriedkov sú znemožnené. Pokiaľ fungujú súdy, Ústavný súd, parlament a iné ústavné orgány, právo na odpor sa neuplatní a občania sú odkázaní na zákonné prostriedky ochrany (čl. 46, čl. 127, petičné právo podľa čl. 27, zhromažďovacie právo podľa čl. 28).
+
+Ústava neurčuje formy odporu. Z povahy ustanovenia a z jeho účelu – ochrany demokratického poriadku – vyplýva, že odpor musí byť primeraný ohrozeniu a smerovať k obnoveniu ústavného poriadku. Právo na odpor nemožno vykladať ako oprávnenie neposlúchať zákony, s ktorými občan nesúhlasí, ani ako ospravedlnenie konania, ktoré samo smeruje proti právam iných.
+
+Systematicky ide o záverečné ustanovenie tretieho oddielu, ktoré dopĺňa čl. 31: kým čl. 31 chráni súťaž politických síl v rámci demokratického poriadku, čl. 32 chráni samotnú existenciu tohto poriadku.
