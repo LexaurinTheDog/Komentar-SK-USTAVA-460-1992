@@ -403,7 +403,7 @@ Príklad: Ak by sudca Ústavného súdu hlasoval za zrušenie zákona a niekto b
 
 Odsek 1 ukladá vymenovanému sudcovi, ktorý je členom politickej strany alebo hnutia, povinnosť vzdať sa členstva ešte pred zložením sľubu. Sudca Ústavného súdu teda nesmie byť členom politickej strany.
 
-Odsek 2 ustanovuje, že sudcovia vykonávajú funkciu ako svoje povolanie, a vymenúva nezlučiteľné činnosti: funkcia v inom orgáne verejnej moci, štátnozamestnanecký pomer, pracovný pomer alebo obdobný vzťah, podnikanie, členstvo v riadiacom alebo kontrolnom orgáne podnikajúcej právnickej osoby a iná hospodárska alebo zárobková činnosť. Výnimkou je správa vlastného majetku a vedecká, pedagogická, literárna alebo umelecká činnosť.
+Odsek 2 ustanovuje, že sudcovia vykonávajú funkciu ako svoje povolanie, a vymenúva nezlučiteľné činnosti: funkcia v inom orgáne verejnej moci, štátnozamestnanecký pomer, pracovný pomer alebo obdobný vzťah, podnikanie, členstvo v riadiacom alebo kontrolnom orgáne podnikajúcej právnickej osoby a iná hospodárska alebo zárobková činnosť. Dovolené zostávajú len správa vlastného majetku a činnosť vedecká, pedagogická, literárna alebo umelecká; na rozdiel od sudcov všeobecných súdov (čl. 145a ods. 2) ústava pri sudcoch Ústavného súdu nespomína ako výnimku členstvo v Súdnej rade.
 
 Odsek 3 ustanovuje, že dňom ujatia sa funkcie zaniká poslanecký mandát a členstvo vo vláde. Na rozdiel od čl. 77 ods. 2 tu mandát nezostáva „spiaci“, ale zaniká.
 

@@ -252,7 +252,7 @@ Vláda je kolektívnym orgánom, ktorý o najdôležitejších veciach rozhoduje
 
 Odsek 1 ustanovuje, že vláda sa skladá z predsedu, podpredsedov a ministrov. Ústava neurčuje počet podpredsedov ani ministrov; počet ministerstiev určuje zákon (čl. 86 písm. e)).
 
-Odsek 2 upravuje nezlučiteľnosť: funkcia člena vlády je nezlučiteľná s výkonom poslaneckého mandátu, s funkciou v inom orgáne verejnej moci, so štátnozamestnaneckým pomerom, s pracovným pomerom alebo obdobným vzťahom, s podnikaním, s členstvom v riadiacom alebo kontrolnom orgáne podnikajúcej právnickej osoby a s inou hospodárskou alebo zárobkovou činnosťou. Výnimkou je správa vlastného majetku a vedecká, pedagogická, literárna alebo umelecká činnosť.
+Odsek 2 upravuje nezlučiteľnosť: funkcia člena vlády je nezlučiteľná s výkonom poslaneckého mandátu, s funkciou v inom orgáne verejnej moci, so štátnozamestnaneckým pomerom, s pracovným pomerom alebo obdobným vzťahom, s podnikaním, s členstvom v riadiacom alebo kontrolnom orgáne podnikajúcej právnickej osoby a s inou hospodárskou alebo zárobkovou činnosťou. Člen vlády si však môže ponechať správu vlastného majetku a popri funkcii vyvíjať vedeckú, pedagogickú, literárnu alebo umeleckú činnosť, pretože tieto činnosti nezakladajú závislosť od iných subjektov.
 
 Nezlučiteľnosť s poslaneckým mandátom sa rieši čl. 77 ods. 2 – mandát poslanca, ktorý sa stane členom vlády, nezaniká, ale sa neuplatňuje. Úprava nezlučiteľnosti je obdobná ako pri vedení Najvyššieho kontrolného úradu (čl. 61 ods. 4) a sudcoch Ústavného súdu (čl. 137 ods. 2).
 
