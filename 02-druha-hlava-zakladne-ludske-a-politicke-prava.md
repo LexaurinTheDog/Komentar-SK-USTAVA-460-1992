@@ -28,6 +28,11 @@ Odsek 4 zakazuje spôsobiť komukoľvek ujmu na právach pre to, že uplatňuje 
 
 Príklad: Zamestnávateľ preradí zamestnanca na horšie platenú pozíciu po tom, čo sa zúčastnil na pokojnom zhromaždení. Takýto postih by bol v rozpore s čl. 12 ods. 4 v spojení s čl. 28.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/93/2023](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-93-2023.md)
+  > „Ústavný súd jasne uviedol, že kritériá odlišovania uvedené v článku 12 ods. 2 ústavy sú charakteristikami, ktoré sú dané a ktoré jednotlivec nevie ovplyvniť, avšak doby poistenia takýmto typickým kritériom nie sú. Naopak, doba poistenia je štandardným kritériom pre vznik nároku na dôchodok a rozumným dôvodom rozlišovania.“
+
 ### Čl. 13
 
 **Znenie predpisu:**
@@ -57,6 +62,13 @@ Odsek 3 vyžaduje všeobecnosť obmedzenia: zákonné obmedzenia musia platiť r
 Odsek 4 obsahuje dve materiálne podmienky. Pri obmedzovaní treba dbať na **podstatu a zmysel** základného práva – obmedzenie nesmie právo vyprázdniť. Obmedzenie možno použiť len na **ustanovený cieľ** – nesmie sa zneužiť na iný účel, než na ktorý bolo zavedené. Z týchto požiadaviek sa v ústavnej praxi odvodzuje test proporcionality (vhodnosť, nevyhnutnosť a primeranosť v užšom zmysle).
 
 Príklad: Zákon umožní orgánu dozoru obmedziť prevádzku podniku z dôvodu ochrany verejného zdravia. Ak by orgán tento nástroj použil na vymáhanie nezaplatených poplatkov, porušil by čl. 13 ods. 4, pretože obmedzenie by sa použilo na iný než ustanovený cieľ.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžik/3/2018](https://obcan.justice.sk/content/public/item/f6c994c7-a6f9-47fa-8b51-bd4f4d136624) — 30. 4. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžik-3-2018.md)
+  > „Obmedziť základné práva a slobody v zmysle čl. 13 ods. 2 Ústavy Slovenskej republiky teda možno iba na základe podmienok ustanovených ústavou. Tieto podmienky, resp. dôvody môžu byť buď všeobecné (čl. 13 ods. 2, 3 a 4 Ústavy Slovenskej republiky), ktoré sa vzťahujú na obmedzovanie všetkých základných práv a slobôd, alebo osobitné (špeciálne), ktoré sa vzťahujú len na jednotlivé (konkrétne) základné práva a slobody. Otázku prípustnosti zásahu do základného práva je nutné posudzovať z hľadiska účelu, ktorý tento zásah sleduje, teda či zásah možno odôvodniť ústavne relevantným spôsobom“
+  >
+  > „Ako už bolo vyššie uvedené, znenie § 11 ods. 1 písm. d/ zákona č. 211/2000 Z.z. je potrebné vykladať v kontexte s účelom tohto zákona a čl. 13 ods. 4 Ústavy Slovenskej republiky, podľa ktorého pri obmedzovaní základných práv a slobôd sa musí dbať na ich podstatu a zmysel.“
 
 #### Druhý oddiel — ZÁKLADNÉ ĽUDSKÉ PRÁVA A SLOBODY
 
@@ -152,6 +164,17 @@ Lehoty v odsekoch 3, 4 a 6 sú ústavné, preto ich zákon nemôže predĺžiť.
 
 Príklad: Polícia zadrží podozrivého z krádeže v pondelok o 10.00 hod. Ak ho do stredy do 10.00 hod. neodovzdá súdu ani neprepustí, porušuje čl. 17 ods. 3, keďže nejde o trestný čin terorizmu, pri ktorom by platila 96-hodinová lehota.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Tdo/14/2020](https://www.nsud.sk/data/att/e29/513054.59fc36.pdf) — 21. 5. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Tdo-14-2020.md)
+  > „Rozhodovanie o väzbe nie je rozhodovaním o vine či nevine obvineného, preto existencia dôvodného podozrenia zo spáchania činu je v uvedenom smere nielen dostačujúca, ale priamo určujúca a limitujúca (rozhodnutím o väzbe nemožno vysloviť vinu).“
+  >
+  > „Z čl. 17 ods. 2 Ústavy vyplýva neodmysliteľná súvislosť medzi väzobným dôvodom uvedeným v zákone a rozhodnutím sudcu alebo súdu, a to nielen pri rozhodnutiach o vzatí do väzby, ale aj počas ďalšieho trvania väzby.“
+- *NSS SR* [1Szak/4/2024](https://obcan.justice.sk/content/public/item/2df6e789-ca98-4464-879d-db0998c63d7b) — 19. 12. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Szak-4-2024.md)
+  > „Z článku 5 ods. 1 písm. f) Dohovoru a tiež z článku 17 ods. 2 Ústavy Slovenskej republiky vyplýva, že k pozbaveniu osobnej slobody fyzickej osoby môže dôjsť iba na základe zákona, t. j. z dôvodov ustanovených zákonom a spôsobom, ktorý ustanoví zákon, resp. v súlade s konaním ustanoveným zákonom,“
+  >
+  > „Ak má byť pozbavenie osobnej slobody (vo všeobecnosti) oprávnené, rozhodnutie musí byť vydané zákonom stanoveným postupom a musí byť účelné a efektívne, pričom všetky podmienky musia byť splnené súčasne“
+
 ### Čl. 18
 
 **Znenie predpisu:**
@@ -207,6 +230,15 @@ Všetky tri odseky zaväzujú nielen štát, ale svojím vyžarovacím účinkom
 
 Príklad: Ak súkromná firma bez právneho základu zverejní na internete zoznam svojich dlžníkov s ich rodnými číslami a adresami, ide o zásah do práva podľa čl. 19 ods. 3, proti ktorému musí štát poskytnúť dotknutým osobám účinnú ochranu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/127/2024](https://obcan.justice.sk/content/public/item/3d3d95c3-7f6f-4303-8e5c-3ffe8d36d431) — 28. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-127-2024.md)
+  > „Dôvodom takéhoto obmedzenia môže byť aj „ochrana práv a slobôd iných“, teda okrem iného aj záruky vyplývajúce zo základného práva na ochranu osobnosti v rozsahu garantovanom v čl. 19 ústavy a konkretizovanom najmä v ustanovení § 11 a nasl. Občianskeho zákonníka. Vo veciach ochrany osobnosti musí byť vždy zohľadnená ochrana slobody prejavu, a to v rozsahu jej ústavných záruk, ako i záruk v zmysle dohovoru. Uvedené ustanovenia Občianskeho zákonníka preto nemožno aplikovať izolovane, ale je nutné ich vykladať a aplikovať v súlade s ústavou a dohovorom.“
+- *NS SR* [10Sžk/29/2018](https://obcan.justice.sk/content/public/item/6165cbf9-fca9-4c10-a792-2f353780b32c) — 30. 1. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sžk-29-2018.md)
+  > „Pri posudzovaní možnosti ukrátenia na práve na ochranu pred neoprávneným zasahovaním do súkromného, rodinného života upraveného v čl. 19 ods. 2 Ústavy SR a čl. 8 ods. 1 Európskeho dohovoru o ochrane ľudských práv a základných slobôd treba vychádzať z už uvedeného charakteru rozhodnutia o umiestnení stavby, ktoré nezakladá bezprostredné porušenie ani tohto práva,“
+  >
+  > „Pritom čl. 19 ods. 2 Ústavy SR nezaručuje ochranu súkromného a rodinného života pred akýmkoľvek zasahovaním. Zaručuje ochranu len pred takým zasahovaním, ktoré je neoprávnené.“
+
 ### Čl. 20
 
 **Znenie predpisu:**
@@ -234,6 +266,15 @@ Odsek 4 upravuje **vyvlastnenie a nútené obmedzenie vlastníckeho práva**. Mu
 Odsek 5 pripúšťa **iné zásahy** do vlastníckeho práva len pri majetku nadobudnutom nezákonným spôsobom alebo z nelegálnych príjmov, ak ide o opatrenie nevyhnutné v demokratickej spoločnosti pre bezpečnosť štátu, ochranu verejného poriadku, mravnosti alebo práv a slobôd iných; podmienky ustanoví zákon. Ide o ústavný základ pre konfiškáciu nelegálne nadobudnutého majetku, ktorá nie je vyvlastnením, a preto sa za ňu neposkytuje náhrada.
 
 Príklad: Štát potrebuje pozemok na stavbu diaľnice. Pozemok možno vyvlastniť len vtedy, ak inak verejný záujem nemožno uspokojiť (napr. dohodou s vlastníkom), len v rozsahu potrebnom pre stavbu, na základe zákona a za primeranú náhradu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/91/2024](https://obcan.justice.sk/content/public/item/25961fa8-4e56-464d-ad2e-1c7ba70832bf) — 19. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-91-2024.md)
+  > „Pokiaľ k vzniku zákonného vecného bremena došlo pred nadobudnutím účinnosti Listiny základných práv a slobôd na základe platného právneho predpisu, možno náhradu poskytnúť len za podmienok stanovených právnymi predpismi účinnými ku dňu obmedzenia, ak osobitný právny predpis neustanoví inak.“
+  >
+  > „dovolací súd uvádza, že posúdenie súladu ústavnosti je v kompetencii ústavného súdu (čl. 152 ústavy). Pokiaľ ústavný súd nerozhodol o nesúlade inštitútu primeranej jednorazovej náhrady za podmienok vyplývajúcich z Elektrizačného zákona, platí prezumpcia jeho ústavnosti, teda súlad s ústavou a tým aj s dohovorom (§ 193 CSP).“
+- *NSS SR* [3Svk/55/2022](https://obcan.justice.sk/content/public/item/1171dc77-6096-4bce-8338-f296294b7358) — 27. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-55-2022.md)
+  > „kasačný súd zastáva názor, že nastavovanie limitov a usmernení pre umiestňovanie reklamných stavieb v regulatívoch Územného plánu mesta Nitra nedosahuje intenzitu potrebnú pre jeho vnímanie ako núteného obmedzenia vlastníckeho práva (teda de facto vyvlastnenie). Ide tu o nastavenie podmienok výkonu vlastníckeho práva k pozemkom s ohľadom na limity vychádzajúce zo všeobecných záujmov vyplývajúcich z funkcií určitého územia v obci, ktoré sú chránené zákonom a obec má na nich zákonné splnomocnenie. Kasačný súd preto zastáva názor, že regulatívy obsiahnuté v Územnom pláne mesta Nitra sú úpravou spadajúcou pod čl. 20 ods. 3 Ústavy“
 
 ### Čl. 21
 
@@ -372,6 +413,17 @@ Odsek 4 pripúšťa obmedzenie slobody prejavu a práva vyhľadávať a šíriť
 Odsek 5 ukladá orgánom verejnej moci povinnosť primeraným spôsobom poskytovať informácie o svojej činnosti v štátnom jazyku (porov. čl. 6 ods. 1). Ide o ústavný základ práva na prístup k informáciám o činnosti verejnej moci; podmienky a spôsob ustanoví zákon.
 
 Príklad: Ak by zákon ukladal vydavateľovi novín povinnosť predložiť pred vydaním každé číslo na schválenie štátnemu úradu, išlo by o zakázanú cenzúru podľa odseku 3; naproti tomu zodpovednosť vydavateľa za zverejnenie nepravdivého tvrdenia, ktoré poškodilo povesť inej osoby, je ústavne prípustná podľa odseku 4.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Svk/42/2025](https://obcan.justice.sk/content/public/item/cae3298e-f1bf-494f-b945-e440692bb8b4) — 23. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Svk-42-2025.md)
+  > „Či povinná osoba bola oprávnená aplikovať toto ustanovenie v individuálnom prípade, preto treba vnímať aj cez prizmu článku 26 ods. 4 Ústavy SR, t. j. cez prizmu skúmania dotknutého verejného záujmu a proporcionality zásahu do práva na informácie (rozsudok Najvyššieho správneho súdu sp. zn. 1Sžik/4/2021 zo dňa 26. októbra 2022), reflektujúc požiadavku reštriktívneho výkladu obmedzení práva na prístup k informáciám.“
+- *NS SR* [1Cdo/127/2024](https://obcan.justice.sk/content/public/item/3d3d95c3-7f6f-4303-8e5c-3ffe8d36d431) — 28. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-127-2024.md)
+  > „Článok 26 ods. 4 ústavy a článok 10 ods. 2 dohovoru explicitne uvádzajú dôvody obmedzenia slobody prejavu, pričom ide o obmedzenia, ktoré musia zodpovedať vždy demokratickému charakteru spoločnosti („opatrenia v demokratickej spoločnosti nevyhnutné“).“
+  >
+  > „Vo veciach ochrany osobnosti musí byť vždy zohľadnená ochrana slobody prejavu, a to v rozsahu jej ústavných záruk, ako i záruk v zmysle dohovoru.“
+  >
+  > „Rozhodujúcou otázkou pre posúdenie jeho akceptovateľnosti v konkrétnom prípade je preto otázka jeho primeranosti, teda či obmedzenie práva na slobodu prejavu zodpovedá zásade proporcionality.“
 
 ### Čl. 27
 

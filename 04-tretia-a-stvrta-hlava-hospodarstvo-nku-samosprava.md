@@ -102,6 +102,20 @@ Podľa čl. 93 ods. 3 dane nemôžu byť predmetom referenda.
 
 Príklad: Ak zákon umožňuje obci zaviesť daň za psa a určuje rozpätie sadzby, obec môže daň zaviesť všeobecne záväzným nariadením a určiť sadzbu v tomto rozpätí. Ak by však obec zaviedla poplatok, ktorý žiadny zákon nepredpokladá, porušila by čl. 59 ods. 2.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sfk/37/2025](https://obcan.justice.sk/content/public/item/0e40db46-1e1d-4ea6-875f-8e4ec79a32d3) — 25. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sfk-37-2025.md)
+  > „Kasačný súd nespochybňuje, že zásah do práva vlastniť majetok je možný len vtedy, ak je primeraný. Rovnako tak nespochybňuje, že čl. 59 Ústavy v kontexte jeho ľudskoprávneho presahu jednak v zmysle čl. 11 ods. 5 Listiny Listina základných práv a slobôd v účinnom znení, ale aj čl. 1 Protokolu č. 1 k Dohovoru je potrebné interpretovať tak, že záujmy hospodárstva štátu musia byť spravodlivo vyvažované so záujmami osôb povinných z platenia, pretože majú právo vlastniť a pokojne užívať svoj majetok.“
+- *NS SR* [2Obdo/7/2025](https://obcan.justice.sk/content/public/item/dd234ab4-bd4e-4aa3-9568-114e03218e4c) — 25. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-7-2025.md)
+  > „Zo základných zásad právneho štátu podľa čl. 1 ods. 1 Ústavy Slovenskej republiky taktiež požiadavka, že daňová a poplatková povinnosť má byť vymedzená jasne a určito (porovnaj I. ÚS 464/2010).“
+  >
+  > „je nevyhnutné v pochybnostiach o tom, či takáto povinnosť bola daná, zohľadniť, že výklad zákonov ukladajúcich fyzickým a právnickým osobám daňové a poplatkové povinnosti musí byť z povahy veci vždy reštriktívny a v pochybnostiach má prednosť taká interpretácia, ktoré je z pohľadu daňou, či poplatkom zaťaženého subjektu výhodnejšia (II. ÚS 362/2019, I. ÚS 688/2016).“
+- *NS SR* [2Sžf/46/2016](https://obcan.justice.sk/content/public/item/4508f3cf-1948-4eca-abf0-477234b12bae) — 13. 6. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžf-46-2016.md)
+  > „Zásada zákonnosti daňového konania je zakotvená v § 2 zákona č. 511/1992 Zb. a vyplýva z ústavného princípu zákonnosti ukladania daní, ktorý je vyjadrený v čl. 59 ods.2 Ústavy Slovenskej republiky.“
+  >
+  > „To znamená, že zásada zákonnosti daňového konania predstavuje významnú garanciu právnej istoty daňových subjektov. Tomuto princípu nezodpovedá taký stav, ktorý by orgánu štátu umožňoval konať podľa vlastnej úvahy a z vlastného rozhodnutia aj nad rámec zákona a tiež iným ako zákonom ustanoveným postupom.“
+  *Poznámka:* Rozhodnutie vychádza zo zákona č. 511/1992 Zb. o správe daní a poplatkov, ktorý bol nahradený Daňovým poriadkom (zákon č. 563/2009 Z. z.).
+
 #### Druhý oddiel — NAJVYŠŠÍ KONTROLNÝ ÚRAD SLOVENSKEJ REPUBLIKY
 
 ### Čl. 60

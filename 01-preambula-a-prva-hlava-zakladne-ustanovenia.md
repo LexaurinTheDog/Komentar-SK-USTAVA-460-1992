@@ -34,6 +34,15 @@ Odsek 2 vyjadruje otvorenosť ústavného poriadku voči medzinárodnému právu
 
 Princíp právneho štátu podľa odseku 1 slúži v praxi aj ako samostatné referenčné kritérium pri posudzovaní súladu právnych predpisov s ústavou podľa čl. 125, napríklad pri posudzovaní spätnej účinnosti predpisov alebo neurčitosti zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžrk/2/2020](https://obcan.justice.sk/content/public/item/04e9a249-df31-4ae3-9816-74eb324ea58a) — 30. 6. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžrk-2-2020.md)
+  > „Kasačný súd predovšetkým upriamuje pozornosť na to, že správne súdnictvo v Slovenskej republike vychádza z materiálneho chápania právneho štátu v zmysle čl. 1 ods. 1 ústavy vyžadujúceho, aby verejná správa bola pod kontrolou súdnej moci. Je založené jednak na kontrole verejnej správy, či táto (ne)prekračuje jej zverené právomoci a jednak poskytuje ochranu subjektívnym právam osôb, do ktorých bolo zasiahnuté alebo zasahované v rozpore so zákonom.“
+  >
+  > „Dodržiavanie zákonnosti v oblasti výkonnej moci a dôsledná ochrana jednotlivca je jednou z najdôležitejších čŕt právneho štátu, ktorého koncepcia práva stojí aj na dodržiavaní práva štátnymi orgánmi.“
+- *NS SR* [7Sžrk/2/2018](https://obcan.justice.sk/content/public/item/7205386d-b65d-4738-85d6-ee3452e31c34) — 29. 5. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžrk-2-2018.md)
+  > „Vo vzťahu k uvedenej námietke sťažovateľa kasačný súd konštatuje, že rozsudok Krajského súdu v Bratislave č. k. 1S 85/2014 z 03.07.2014 zaväzuje iba účastníkov daného konania v predmetnej veci a nie je pre účastníkov v tomto konaní záväzný s pripustením skutočnosti, že nie je možné v súvislosti so zásadou právnej istoty ho opomínať, najmä pokiaľ sa jedná o analogickú, resp. totožnú skutkovú situáciu. Judikatúra Ústavného súdu Slovenskej republiky ako aj judikatúra Najvyššieho súdu Slovenskej republiky nie je absolútna.“
+
 ### Čl. 2
 
 **Znenie predpisu:**
@@ -53,6 +62,11 @@ Odsek 2 vyjadruje zásadu enumeratívnosti verejnoprávnych pôsobností (tzv. �
 Odsek 3 je zrkadlovým pravidlom pre jednotlivca: každý môže konať, čo nie je zákonom zakázané, a nikoho nemožno nútiť, aby konal niečo, čo zákon neukladá. Vzťahuje sa na fyzické aj právnické osoby. Povinnosti možno ukladať len formami uvedenými v čl. 13 ods. 1 (zákonom alebo na základe zákona, medzinárodnou zmluvou podľa čl. 7 ods. 4 alebo nariadením vlády podľa čl. 120 ods. 2).
 
 Príklad: Obecný úrad vyzve podnikateľa, aby predložil doklad, ktorý žiadny zákon nevyžaduje, a pri nepredložení mu odmietne vydať potvrdenie. Takýto postup porušuje čl. 2 ods. 2 (orgán koná bez zákonného základu) aj čl. 2 ods. 3 (jednotlivcovi sa ukladá povinnosť, ktorú zákon neukladá).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Sžk/15/2019](https://obcan.justice.sk/content/public/item/3cda79cb-fd6c-42fe-aa65-f4a19b01d563) — 27. 10. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžk-15-2019.md)
+  > „Práve tu je ťažisko činnosti správneho súdnictva, pretože dikcia zákona nemôže byť interpretovaná izolovane, mimo zmyslu a účelu zákona, cieľa právnej regulácie, ktorý zákon sleduje. Orgány štátu realizujúc svoju rozhodovaciu právomoc sú pri výkone svojej moci povinné postupovať v zmysle čl. 2 ods. 2 ústavy, s prihliadnutím na to, že súčasne sú viazané aj právnou úpravou obsiahnutou v medzinárodných zmluvách, ktorými je Slovenská republika viazaná (čl. 7 Ústavy SR) a po vstupe Slovenskej republiky do Európskeho spoločenstva, Európskej únie postupovať tiež v súlade s právne záväznými predpismi Európskeho spoločenstva, Európskej únie.“
 
 ### Čl. 3
 
@@ -147,6 +161,11 @@ Príklad: Obyvateľ obce, v ktorej žije početná národnostná menšina, podá
 **Odseky 6 a 7** zavádzajú pojem národnej identity. Slovenská republika si zachováva zvrchovanosť „predovšetkým“ vo veciach národnej identity, ktorú tvoria „najmä“ základné kultúrno-etické otázky týkajúce sa ochrany života a ľudskej dôstojnosti, súkromného a rodinného života, manželstva, rodičovstva a rodiny, verejnej morálky, osobného stavu, kultúry a jazyka, ako aj rozhodovania o súvisiacich veciach v oblasti zdravotníctva, vedy, výchovy, vzdelávania, osobného stavu a dedenia. Výpočet je demonštratívny. Odsek 7 je výkladovým pravidlom: nič v ústave a ústavných zákonoch nemožno vykladať ako súhlas s prenosom výkonu časti práv vo veciach tvoriacich národnú identitu. Ide teda o ústavné ohraničenie integračnej klauzuly podľa odseku 2. Ako sa toto ohraničenie premietne do vzťahu k prednosti aktov Európskej únie podľa odseku 2 druhej vety, je výkladovou otázkou, ktorú text ústavy sám výslovne nerieši; ústava len vymedzuje, na čo sa súhlas s prenosom výkonu práv nevzťahuje.
 
 Príklad: Vláda dojedná dvojstrannú zmluvu, ktorá priznáva občanom zmluvných štátov priamo nárok na určitú sociálnu dávku. Ide o zmluvu priamo zakladajúcu práva fyzických osôb (odsek 4), preto pred ratifikáciou potrebuje súhlas Národnej rady; po ratifikácii a vyhlásení má podľa odseku 5 prednosť pred zákonmi.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžsk/122/2019](https://obcan.justice.sk/content/public/item/a52aa105-e580-4171-bc35-9dd0e63fb92c) — 25. 11. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžsk-122-2019.md)
+  > „V právnej praxi preto môže v činnosti orgánov aplikujúcich právo dochádzať k situácii, že prameň práva, ktorý je vo formálnom súlade s ústavou nie je interpretovaný ústavne konformným spôsobom, pričom orgány štátu realizujúc svoju rozhodovaciu právomoc sú pri výkone svojej právomoci povinné postupovať v zmysle čl. 2 ods. 2 ústavy, s prihliadnutím na to, že súčasne sú viazané aj právnou úpravou obsiahnutou v medzinárodných zmluvách, ktorými je Slovenská republika viazaná (čl. 7 Ústavy SR) a po vstupe Slovenskej republiky do Európskeho spoločenstva, Európskej únie postupovať tiež v súlade s právne záväznými predpismi Európskeho spoločenstva a Európskej únie.“
 
 ### Čl. 7a
 

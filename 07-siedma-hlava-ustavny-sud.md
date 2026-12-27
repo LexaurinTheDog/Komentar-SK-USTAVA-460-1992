@@ -62,6 +62,15 @@ Návrh môžu podať subjekty podľa čl. 130 ods. 1. O veciach podľa písm. a)
 
 Príklad: Ak Ústavný súd vysloví, že ustanovenie zákona je v rozpore s ústavou, ustanovenie stratí účinnosť dňom vyhlásenia rozhodnutia. Ak Národná rada do šiestich mesiacov zákon nezmení, ustanovenie stratí aj platnosť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/153/2024](https://obcan.justice.sk/content/public/item/076c4528-508a-4ae8-a984-477579da6437) — 25. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-153-2024.md)
+  > „Z čl. 125 ods. 1 Ústavy SR totiž explicitne vyplýva možnosť prerušenia konania (na všeobecnom súde) a začatia konania o súlade právnych predpisov na Ústavnom súde len v prípade, ak sa namieta súlad ustanovenia zákona (právneho predpisu) s Ústavou SR, a nie nesúlad medzi ustanoveniami zákona (jedného zákona s druhým zákonom) navzájom“
+- *NSS SR* [3Svk/26/2021](https://obcan.justice.sk/content/public/item/30877ee7-dc10-4704-b256-c62ad4d7945d) — 25. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-26-2021.md)
+  > „Ústavný súd v tejto súvislosti zdôraznil, že právne účinky derogačného nálezu ústavného súdu v konaní podľa čl. 125 ods. 1 ústavy sú orientované (v zásade) pro futuro (ex nunc). Vyplýva to z čl. 125 ods. 3 a 6 ústavy, ktorého zákonným odrazom je § 91 ods. 1 zákona č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky.“
+- *NSS SR* [10Sžak/11/2019](https://www.nssud.sk/rozhodovacia-cinnost/) — 23. 6. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžak-11-2019.md)
+  > „Ústava v čl. 125 ods. 3 prikazuje zákonodarcovi t. j. orgánu, ktorý vydal taký právny predpis nesúladný s ústavou, uviesť ho do šiestich mesiacov od vyhlásenia rozhodnutia ústavného súdu do súladu s ústavou, ak ide o „podzákonné právne predpisy“ [čl. 125 ods. 1 písm. b) a c) ústavy] aj s inými zákonmi a ak ide o predpisy uvedené v čl. 125 ods. 1 písm. d) ústavy, aj s nariadeniami vlády a so všeobecne záväznými právnymi predpismi ministerstiev a ostatných ústredných orgánov štátnej správy. „Sankciou“ za nesplnenie tejto povinnosti je strata platnosti takého právneho predpisu, jeho časti alebo jednotlivého ustanovenia po márnom uplynutí šiestich mesiacoch legislatívnej pasivity zákonodarcu (normotvorcu) od vyhlásenia nálezu v zbierke zákonov.“
+
 ### Čl. 125a
 
 **Znenie predpisu:**

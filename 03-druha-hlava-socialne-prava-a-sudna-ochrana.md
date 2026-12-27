@@ -72,6 +72,15 @@ Podľa čl. 51 ods. 1 sa práv podľa čl. 35 možno domáhať len v medziach z�
 
 Príklad: Zákon môže podmieniť výkon advokácie odbornou skúškou a praxou, pretože ide o podmienku výkonu určitého povolania podľa odseku 2; nemôže však bez legitímneho dôvodu úplne vylúčiť určitú skupinu osôb z prístupu k povolaniu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Sžsk/109/2020](https://obcan.justice.sk/content/public/item/fc9fb6f8-c7b1-4d3f-a9f1-47a610945cb1) — 28. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9Sžsk-109-2020.md)
+  > „Kasačný súd k tejto námietke uvádza, že podľa jeho názoru právo na slobodnú voľbu povolania, ako aj právo podnikať a uskutočňovať inú zárobkovú činnosť, zakotvené v čl. 35 ods. 1 Ústavy Slovenskej republiky, neboli výkladom ust. § 54 ods. 1 zákona o sociálnom poistení, ktorý poskytol správny súd a žalovaná, porušené.“
+  >
+  > „Právo na slobodnú voľbu povolania, a teda aj zamestnávateľa, môže byť ovplyvnené rozličnými faktormi, či už právneho alebo iného charakteru.“
+- *NS SR* [5Sžo/42/2012](https://www.nsud.sk/data/att/c90/633992.1451fc.pdf) — 29. 4. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-42-2012.md)
+  > „Najvyšší súd k námietke žalobcu, že prepustením zo služobného pomeru došlo k porušeniu práva na prácu garantovaného v článku 35 Ústavy Slovenskej republiky uvádza, že postupom žalovaného nedošlo k zásahu do základného ľudského práva a to práva na prácu, pretože podľa čl. 51 Ústavy Slovenskej republiky domáhať sa práva na prácu uvedeného v čl. 35 Ústavy Slovenskej republiky možno len v medziach zákonov, pretože právo na prácu nie je absolútne, ale toto právo sa vykonáva v medziach zákona,“
+
 ### Čl. 36
 
 **Znenie predpisu:**
@@ -191,6 +200,16 @@ Odsek 6 priznáva **každému**, kto je v hmotnej núdzi, právo na pomoc nevyhn
 Odsek 7 odkazuje podrobnosti na zákon a podľa čl. 51 ods. 1 sa práv z čl. 39 možno domáhať len v medziach vykonávacích zákonov.
 
 Príklad: Matka, ktorá päť rokov nepracovala z dôvodu starostlivosti o malé deti, nesmie mať podľa odseku 4 nižší starobný dôchodok len preto, že v tomto období nemala príjem zo zárobkovej činnosti, ak ide o zákonom ustanovenú dobu starostlivosti.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/29/2025](https://obcan.justice.sk/content/public/item/fe2e13a5-15ee-4e25-9c6a-f813696cb520) — 30. 6. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-29-2025.md)
+  > „K žalobcom namietanému porušeniu článku 39 ods. 1 a 6 Ústavy Slovenskej republiky najvyšší správny súd uvádza, že z hľadiska ústavného možno subsumovať danú problematiku pod kategóriu základných práv a slobôd druhej generácie,“
+  >
+  > „V porovnaní s prvou generáciou ľudských práv konkrétna podoba a podmienky uplatnenia práv druhej generácie podliehajú podstatne širšej miere uváženia zákonodarcu v závislosti od ekonomickej situácie štátu, či aktuálnej hospodárskej, sociálnej alebo kultúrnej politiky. Uvedené sa potom zásadne prejavuje v obsahu a v rozsahu týchto práv.“
+- *NSS SR* [7Ssk/3/2024](https://obcan.justice.sk/content/public/item/2b61f7e5-bb9d-4d2d-b449-c3a7366ee111) — 27. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-3-2024.md)
+  > „Z uvedeného je zrejmé, že obsahom povinnosti štátu zabezpečiť právo na pomoc v hmotnej núdzi (článok 39 ods. 4 ústavy) je zaistiť subjektom práv istý minimálny sociálny štandard, a nie adekvátny životný štandard v súlade s ich požiadavkami, ako je to týmito subjektmi niekedy mylne vnímané a požadované. Každý, kto je v hmotnej núdzi, teda má právo na takú pomoc, ktorá je nevyhnutná na zabezpečenie jeho základných (minimálnych) životných podmienok.“
+  *Poznámka:* Rozhodnutie označuje právo na pomoc v hmotnej núdzi ako čl. 39 ods. 4; po neskoršej novele ústavy je toto právo upravené v čl. 39 ods. 6.
 
 ### Čl. 39a
 
@@ -390,6 +409,17 @@ Odsek 4 odkazuje podmienky a podrobnosti na zákon. Podľa čl. 51 ods. 1 sa pr�
 
 Príklad: Osoba, ktorej daňový úrad nezákonne zablokoval účet a spôsobil jej tým ušlý zisk, sa môže domáhať náhrady škody od štátu na základe čl. 46 ods. 3 a vykonávacieho zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Sfk/28/2026](https://obcan.justice.sk/content/public/item/d77e9207-3021-46ed-a32e-7f0e3a65e192) — 30. 6. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-28-2026.md)
+  > „Vo vzťahu k právnemu inštitútu odkladu vykonateľnosti podľa § 250c ods. 1 OSP a jeho zmyslu kasačný súd konštatuje, že podľa čl. 46 ods. 1 a 2 Ústavy má každý právo na spravodlivý proces, ktorého súčasťou je aj právo na súdny prieskum rozhodnutí orgánov verejnej správy zasahujúcich do základných práv a slobôd fyzických a právnických osôb. V súvislosti so súdnou ochranou je pritom relevantný aj časový aspekt. Totiž akékoľvek súdne konanie a jeho vedenie si vyžaduje určitý časový náklad, zároveň však platí, že ak je celková dĺžka súdneho konania extrémna, ide vo svojej podstate o odňatie spravodlivosti (denegatio iustitae).“
+- *NSS SR* [6Ssk/76/2025](https://obcan.justice.sk/content/public/item/8df24188-940f-428c-a940-7933bc4fdf4b) — 25. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-76-2025.md)
+  > „V tejto súvislosti kasačný súd poukazuje, že zo zákonnej úpravy vyplýva, že vymenovanie do stálej štátnej služby je výsledkom správneho uváženia služobného úradu, ktorý posudzuje splnenie zákonných predpokladov s potrebami a služobnými záujmami ozbrojených síl. Samotné splnenie formálnych podmienok ani podanie žiadosti preto nezakladá právny nárok na vymenovanie, ale len právo na zákonné a riadne posúdenie podanej žiadosti. Samotná okolnosť, že žalobkyňa nebola vymenovaná do stálej štátnej služby, spravidla nepredstavuje rozhodnutie ,,týkajúce sa základných práv a slobôd“ len preto, že má dopady na služobnú kariéru.“
+- *NS SR* [1Cdo/154/2025](https://obcan.justice.sk/content/public/item/0bf373ce-e430-49cd-ba37-1d45f722e565) — 25. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-154-2025.md)
+  > „Judikatúrou konkretizovaný obsah práva na spravodlivý proces podľa čl. 46 ods. 1 Ústavy Slovenskej republiky a čl. 6 ods. 1 Dohovoru o ochrane ľudských práv a základných slobôd (ďalej len „dohovor“) je veľmi pestrý. Procesné elementy tohto práva zdôrazňujú „stanovený postup“, teda dodržanie procesných pravidiel v konaní ako celku pred všeobecným súdom.“
+  >
+  > „Jedným z takýchto princípov, predstavujúcim súčasť práva na riadny proces, vylučujúcim svojvôľu pri rozhodovaní, je i povinnosť súdu svoje rozhodnutie odôvodniť spôsobom zakotveným v ustanovení § 220 ods. 2 a 3 CSP. Z odôvodnenia musí vyplývať vzťah medzi skutkovými zisteniami a úvahami pri hodnotení dôkazov na strane jednej a právnymi závermi na strane druhej.“
+
 ### Čl. 47
 
 **Znenie predpisu:**
@@ -416,6 +446,14 @@ Odsek 4 priznáva právo na tlmočníka tomu, kto vyhlási, že neovláda jazyk,
 
 Príklad: Svedok v občianskoprávnom spore môže odmietnuť odpovedať na otázku, ktorou by priznal, že jeho brat spáchal trestný čin; ide o výkon práva podľa čl. 47 ods. 1.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Asan/7/2021](https://obcan.justice.sk/content/public/item/ce2b3594-c6cb-4cf0-a930-1e48f0f3a1d8) — 22. 6. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Asan-7-2021.md)
+  > „Inými slovami, pokiaľ účastník konania od začiatku rozumie (napr. prostredníctvom tlmočníka) predmetu konania a celkovo mu je známy jeho priebeh, účel ako aj výsledok, v takom prípade správny orgán už nemusí rozhodnutie, ktoré je výsledkom takého konania, prekladať do jazyka, ktorému účastník konania rozumie.“
+- *NS SR* [7Sžk/44/2017](https://obcan.justice.sk/content/public/item/26e8aa02-0e54-4fdf-9b0f-ef174b928482) — 23. 1. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžk-44-2017.md)
+  > „Najvyšší súd poukazuje na závery rozsudku Najvyššieho súdu SR sp.zn. 1Sža/24/2008 zo dňa 21.10.008, podľa ktorého z Ústavy SR ani O.s.p. nemožno bez ďalšieho vyvodiť povinnosť súdov, aby zabezpečovali preklad písomností, ktoré sú výsledkom ich konania, do jazyka účastníka konania, ktorý neovláda jazyk, v ktorom sa konanie vedie, pokiaľ v priebehu konania súd konal s účastníkom konania v prítomnosti tlmočníka, resp. pokiaľ je účastníkovi zrejmý účel, ale aj výsledok konania.“
+  *Poznámka:* Rozhodnutie vychádza z Občianskeho súdneho poriadku, ktorý bol od 1. júla 2016 nahradený novými procesnými kódexmi.
+
 ### Čl. 48
 
 **Znenie predpisu:**
@@ -435,6 +473,13 @@ Právo na prerokovanie veci **bez zbytočných prieťahov** má v praxi veľký 
 Právo vyjadriť sa ku všetkým vykonávaným dôkazom je súčasťou kontradiktórnosti konania a zásady rovnosti zbraní (čl. 47 ods. 3).
 
 Príklad: Ak predseda súdu mimo rozvrhu práce pridelí konkrétnu vec vybranému sudcovi, aby zabezpečil určitý výsledok, porušuje čl. 48 ods. 1.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Asan/28/2020](https://www.nssud.sk/rozhodovacia-cinnost/) — 31. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Asan-28-2020.md)
+  > „Následným rozsudkom krajského súdu, ktorý sa po náleze ústavného súdu márne snažil situáciu zvrátiť postúpením veci späť najvyššiemu súdu, teda bolo porušené minimálne ústavne garantované právo sťažovateľa na zákonného sudcu v zmysle článku 48 ods. 1 Ústavy SR, pretože tento súd nebol na preskúmanie zákonnosti rozhodnutia žalovaného vecne príslušný. Pri uplatnení ústavne konformného výkladu § 440 ods. 1 písm. e/ SSP kasačný súd uzatvára, že tento kasačný dôvod bol sťažovateľom uplatnený opodstatnene, keďže vo veci rozhodol nesprávne obsadený súd, za ktorý sa považuje i vecne nepríslušný súd.“
+- *NS SR* [2Cdo/135/2018](https://www.nsud.sk/data/att/499/517140.fd5ace.pdf) — 19. 12. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-135-2018.md)
+  > „Na podporu uvedeného dovolací súd poukazuje aj na judikatúru ústavného súdu - viď PLz. ÚS 2/2015 pod č. 48/2015 Zb. nálezov a uznesení - z hľadiska podstaty a obsahu základného práva na zákonného sudcu garantovaného čl. 48 ods. 1 ústavy je akceptovateľné a udržateľné iba také prerozdelenie už pridelenej veci, t. j. veci už skôr pridelenej tak sudcovi spravodajcovi a súčasne aj ostatným členom senátu všeobecného súdu ako zákonným sudcom, podľa ktorého bude vec pridelená novému senátu toho istého všeobecného súdu, ktorého členom je sudca, ktorému vec bola pôvodne pridelená ako sudcovi spravodajcovi, avšak ostatní členovia nového senátu sa zmenili v súlade s rozvrhom práce príslušného všeobecného súdu.“
 
 ### Čl. 49
 
@@ -482,6 +527,15 @@ Odsek 6 upravuje časovú pôsobnosť: trestnosť činu sa posudzuje a trest ukl
 
 Príklad: Ak sa po spáchaní krádeže zmierni horná hranica trestnej sadzby, súd uloží trest podľa nového, priaznivejšieho zákona (odsek 6 druhá veta); ak by sa sadzba sprísnila, uplatní sa zákon účinný v čase spáchania činu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sfk/42/2024](https://obcan.justice.sk/content/public/item/b053cb02-33d1-40b7-a708-97ace1475426) — 22. 5. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sfk-42-2024.md)
+  > „Z uvedeného vyplýva, že čl. 50 ods. 6 Ústavy vyjadruje síce trestnoprávnu zásadu, ktorá je však univerzálne aplikovateľná aj pri správnom trestaní. Táto zásada navyše nie je len vyabstrahovanou z obsahu tohto ustanovenia, ale je navyše explicitnou súčasťou normatívneho textu Ústavy.“
+  >
+  > „Kasačný súd tejto argumentácii žalovaného rozumie, avšak s ohľadom na uvedené v bode 10 tohto rozsudku, bol žalovaný, napriek zneniu intertemporálneho ustanovenia, povinný aplikovať neskoršiu právnu úpravu pre žalobcu priaznivejšiu práve s prihliadnutím na čl. 50 ods. 6 Ústavy,“
+- *NSS SR* [8Sžhk/2/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 28. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Sžhk-2-2021.md)
+  > „V rámci správneho trestania tieto úvahy nadobúdajú osobitný charakter v kontexte zásady ne bis in idem (§ 2 ods. 8 Trestného poriadku a čl. 50 ods. 5 Ústavy), ktorú je v plnom rozsahu potrebné aplikovať aj na konania vo veci správneho trestania (§ 195 písm. c) SSP). Táto zásada predstavuje požiadavku, aby v prípade právoplatného hmotnoprávneho posúdenia a rozhodnutia o skutku, ktorý mal byť správnym deliktom, tento skutok už nebol znovu posudzovaný (s výnimkou použitia mimoriadnych opravných prostriedkov). Z hľadiska uplatnenia predmetnej zásady pritom nie je relevantná forma rozhodnutia - či ide o meritórne rozhodnutie (uznanie za vinného a uloženie sankcie v rámci správneho trestania) alebo procesné rozhodnutie (zastavenie konania), ale dôležitý je dôvod ukončenia konania a otázka, či a ako bol sporný skutok posúdený.“
+
 #### Ôsmy oddiel — SPOLOČNÉ USTANOVENIA K PRVEJ A DRUHEJ HLAVE
 
 ### Čl. 51
@@ -499,6 +553,11 @@ Odsek 1 ustanovuje, že práv uvedených v čl. 35, 36, 37 ods. 4, čl. 38 až 4
 Odsek 2 ustanovuje, že podmienky a rozsah obmedzenia základných práv a slobôd a rozsah povinností v čase vojny, vojnového stavu, výnimočného stavu a núdzového stavu ustanoví ústavný zákon. Obmedzenia v mimoriadnych situáciách teda vyžadujú zvýšenú legitimitu ústavného zákona (čl. 84 ods. 4). Ani ústavný zákon však nemôže zasiahnuť do práv, ktoré sú svojou povahou absolútne (napr. zákaz mučenia podľa čl. 16 ods. 2 alebo zákaz trestu smrti podľa čl. 15 ods. 3).
 
 Príklad: Občan nemôže na súde žalovať štát o konkrétnu výšku dôchodku priamo na základe čl. 39 ods. 1; môže sa domáhať len nároku vyplývajúceho z vykonávacieho zákona. Ak by však zákon zabezpečenie v starobe úplne zrušil, bol by protiústavný.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/84/2021](https://obcan.justice.sk/content/public/item/0934109b-cc2d-456b-9764-f57c6237fa8c) — 23. 3. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-84-2021.md)
+  > „Na tomto mieste je tiež treba zdôrazniť, že zákon, ktorý na základe tohto odkazu ústavy bol prijatý, (zákon č. 580/2004 Z.z.) musel materiálne zabezpečiť, aby sa subjekty práv podľa čl. 40 ústavy mohli aj v skutočnosti reálne dostať k svojim právam a tieto využívať. V tomto ohľade sa teda zákonná povinnosť fyzickej osoby byť verejne zdravotne poistený a platiť poistné aspoň z minimálneho vymeriavacieho základu nejaví v rozpore s danými článkami ústavy.“
 
 ### Čl. 52
 

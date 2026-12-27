@@ -24,6 +24,13 @@ Odsek 4 obsahuje všeobecné výkladové pravidlo: výklad a uplatňovanie ústa
 
 Príklad: Súd aplikuje predpis, ktorý pripúšťa dva výklady, z ktorých jeden by neprimerane zasahoval do slobody prejavu. Podľa čl. 152 ods. 4 musí zvoliť výklad, ktorý je s čl. 26 v súlade.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sk/10/2019](https://obcan.justice.sk/content/public/item/434c32ce-e0e9-4569-aca1-582c9c880e42) — 21. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sk-10-2019.md)
+  > „Z citovanej právnej úpravy ústavy vyplýva, že výklad a uplatňovanie všeobecne záväzných právnych predpisov musí byť v súlade s ústavou. Pozitivistický právny prístup k aplikácii zákonov je preto v činnosti štátnych orgánov modifikovaný ústavne konformným výkladom, ktorý v závislosti od ústavou chránených hodnôt pôsobí reštriktívne alebo extenzívne na dikciu zákonných pojmov.“
+- *NS SR* [7Sžsk/122/2019](https://obcan.justice.sk/content/public/item/a52aa105-e580-4171-bc35-9dd0e63fb92c) — 25. 11. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžsk-122-2019.md)
+  > „Z uvedeného článku ústavy vyplýva, že výklad a uplatňovanie všeobecne záväzných právnych predpisov musí byť v súlade s ústavou. V právnej praxi preto môže v činnosti orgánov aplikujúcich právo dochádzať k situácii, že prameň práva, ktorý je vo formálnom súlade s ústavou nie je interpretovaný ústavne konformným spôsobom, pričom orgány štátu realizujúc svoju rozhodovaciu právomoc sú pri výkone svojej právomoci povinné postupovať v zmysle čl. 2 ods. 2 ústavy, s prihliadnutím na to, že súčasne sú viazané aj právnou úpravou obsiahnutou v medzinárodných zmluvách, ktorými je Slovenská republika viazaná (čl. 7 Ústavy SR) a po vstupe Slovenskej republiky do Európskeho spoločenstva, Európskej únie postupovať tiež v súlade s právne záväznými predpismi Európskeho spoločenstva a Európskej únie.“
+
 ### Čl. 153
 
 **Znenie predpisu:**
@@ -105,6 +112,13 @@ Odsek 2 ustanovuje, že iné medzinárodné zmluvy ratifikované a vyhlásené p
 Ustanovenie je dôležité pre posúdenie postavenia starších zmlúv: pre zmluvy ratifikované po účinnosti novej úpravy platí čl. 7 ods. 5 (prednosť bez podmienky väčšieho rozsahu práv), pre staršie zmluvy čl. 154c. Pri aplikácii treba vždy zistiť dátum ratifikácie a vyhlásenia zmluvy.
 
 Príklad: Ak staršia zmluva o ľudských právach poskytuje jednotlivcovi širšiu ochranu než zákon, má podľa odseku 1 prednosť; ak by poskytovala užšiu ochranu, prednosť by nemala.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Sk/31/2019](https://obcan.justice.sk/content/public/item/25632b6d-38f3-4166-8088-9f37e8e9f09a) — 25. 11. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9Sk-31-2019.md)
+  > „Článok 154c ods. 1 ústavy, na ktorý sťažovateľ poukazoval, sa vzťahuje len na prípady medzinárodných zmlúv o ľudských právach a základných slobodách,“
+  >
+  > „Dohovor č. 128 nie je medzinárodnou zmluvou o ľudských právach a slobodách, a preto na daný prípad nemožno čl. 154c ods. 1 aplikovať, tak ako sa toho sťažovateľ domáhal. Dohovor č. 128 je preto medzinárodnou zmluvou, ktorou je Slovenská republika podľa čl. 2 ods. 1 Ústavy Slovenskej republiky viazaná.“
 
 ### Čl. 154d
 
@@ -201,6 +215,11 @@ Ustanovenie predstavuje ústavnú výnimku zo zásady, že právne účinky raz 
 Účelom odsekov 9 až 11 je zabrániť tomu, aby sa celé zloženie Ústavného súdu obmieňalo naraz; namiesto toho sa obmieňa po skupinách, čo zabezpečuje kontinuitu rozhodovania.
 
 Príklad: Sudca Ústavného súdu vymenovaný ako jeden z prvých štyroch po 1. januári 2021 bude vo funkcii do 30. októbra 2037, ak jeho funkcia nezanikne skôr z dôvodov podľa čl. 138.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Sžfk/67/2020](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 6. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Sžfk-67-2020.md)
+  > „Keďže odo dňa 1. augusta 2021 došlo k prechodu kompetencií zo správneho kolégia NS SR na Najvyšší správny súd Slovenskej republiky (čl. 154g ods. 4, 5 a 6 Ústavy v spojení s § 101e ods. 1 a 2 a § 8a ods. 1 zákona č. 757/ 2004 Z. z. o súdoch a o zmene a doplnení niektorých zákonov v znení neskorších predpisov), vychádzajúc z účelu zabezpečenia kontinuity rozhodovacej činnosti, z právnej istoty a ochrany legitímnych očakávaní založených aj na ustálenej rozhodovacej činnosti najvyšších súdnych autorít (§ 5 ods. 1 SSP v spojení s čl. 2 ods. 1 až 3 zákona č. 160/2015 Z. z. Civilný sporový poriadok v znení neskorších predpisov) sa kasačný súd naďalej považuje za viazaný doterajšou rozhodovacou činnosťou správneho kolégia NS SR, vrátane jeho veľkého senátu.“
 
 ### Čl. 154h
 

@@ -22,9 +22,13 @@ Prehľad kapitol podľa systematiky ústavy je v [INDEX.md](INDEX.md). Podrobný
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné od 1. 11. 2025) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu ústavy. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady v komentári sú fiktívne.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné od 1. 11. 2025) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu ústavy. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára. Príklady v komentári sú fiktívne.
 
 Konsolidované znenie na Slov-Lexe neobsahuje čl. 11 a čl. 132; v čl. 154d obsahuje len odseky 4 a 5. Komentár tieto ustanovenia preto nevykladá.
+
+## Judikatúra
+
+Ku komentovaným ustanoveniam je doplnený výber judikatúry z miestnych zdrojov (rozhodnutia Najvyššieho súdu SR a Najvyššieho správneho súdu SR): spisová značka, dátum, odkaz na plný text a doslovná citácia z odôvodnenia. Prehľad všetkých citovaných rozhodnutí: [judikatura/README.md](judikatura/README.md). Právne zásady a judikatúrne tézy podľa ustanovení: [ZASADY.md](ZASADY.md).
 
 ## Licencia
 

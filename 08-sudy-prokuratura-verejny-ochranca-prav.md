@@ -140,6 +140,19 @@ Odsek 4 ustanovuje, že rozsudky sa vyhlasujú v mene Slovenskej republiky a vž
 
 Príklad: Aj v konaní, v ktorom bola verejnosť vylúčená z dôvodu ochrany súkromia maloletého, musí byť rozsudok vyhlásený verejne.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Sžk/11/2019](https://obcan.justice.sk/content/public/item/09b8a6d7-49a3-4e0a-9297-b0ca36d02b9b) — 15. 10. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžk-11-2019.md)
+  > „Právomoc preskúmavať zákonnosť opatrení alebo iných zásahov akýchkoľvek orgánov verejnej moci, nie je originálne ústavná, ale vyžaduje si výslovné zákonné ustanovenie, ktoré takúto právomoc súdom zverí. Ustanovenie čl. 46 ods. 2 ústavy výslovne zaručuje len právo na prieskum zákonnosti „rozhodnutí“, čím sa zreteľne odlišuje od čl. 142 ods. 1 ústavy.“
+  *Poznámka:* Pasáž je citáciou z uznesenia Ústavného súdu SR sp. zn. PL. ÚS 37/2015, na ktoré kasačný súd poukazuje a z ktorého vychádza.
+- *NS SR* [2Oboer/2/2019](https://www.nsud.sk/data/att/6e1/517540.b29bc0.pdf) — 10. 12. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Oboer-2-2019.md)
+  > „V zmysle článku 142 ods. 2 Ústavy Slovenskej republiky je proti rozhodnutiu zamestnanca súdu povereného sudcom prípustný opravný prostriedok, o ktorom rozhoduje vždy sudca. Ústava v uvedenom článku určuje, že proti rozhodnutiu zamestnanca súdu povereného sudcom je vždy prípustný opravný prostriedok; z tohto pravidla neumožňuje nijakú výnimku. O opravnom prostriedku vždy musí rozhodnúť sudca; ani v tomto prípade základný zákon výnimku neumožňuje.“
+  *Poznámka:* Rozhodnutie cituje čl. 142 ods. 2 v znení pred novelou účinnou od 1. januára 2021; pravidlo o opravnom prostriedku proti rozhodnutiu zamestnanca súdu je teraz v čl. 142 ods. 3.
+- *NSS SR* [31D/3/2022](https://obcan.justice.sk/content/public/item/a53f77a7-7c68-40ab-b251-b6275f73654d) — 10. 10. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-3-2022.md)
+  > „Ustanovenie § 219 ods. 1 C. s. p. je samo verným odzrkadlením ustanovenia čl. 142 ods. 4 Ústavy Slovenskej republiky v znení účinnom od 1. januára 2021, podľa ktorého sa rozsudky vyhlasujú v mene Slovenskej republiky a vždy verejne. Táto požiadavka je ústavný princíp a konkretizuje sa ňou právo na informácie a tomu zodpovedajúca povinnosť orgánov verejnej moci poskytovať informácie o svojej činnosti vo vzťahu k výkonu súdnej moci,“
+  >
+  > „Cieľom a účelom tejto ústavnej požiadavky na verejné vyhlásenie rozsudku je transparentný výkon spravodlivosti a jeho verejná kontrola, a preto jej zodpovedá právo kohokoľvek byť prítomný pri tomto vyhlásení“
+
 ### Čl. 143
 
 **Znenie predpisu:**
@@ -175,6 +188,19 @@ Odsek 2 upravuje konkrétnu kontrolu noriem: ak sa súd domnieva, že iný všeo
 Súd teda nemôže sám vyhlásiť zákon za protiústavný a odmietnuť ho aplikovať – takéto rozhodnutie je vyhradené Ústavnému súdu. Môže však a musí iniciovať jeho prieskum.
 
 Príklad: Sudca pri rozhodovaní o žalobe zistí, že ustanovenie zákona, ktoré má aplikovať, podľa jeho názoru porušuje vlastnícke právo podľa čl. 20. Konanie preruší a podá návrh Ústavnému súdu; po jeho rozhodnutí bude pokračovať v súlade s jeho právnym názorom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/1/2021](https://obcan.justice.sk/content/public/item/7eaa5968-69e1-4ac2-bff5-33e506f2adce) — 29. 3. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-31D-1-2021.md)
+  > „Títo sudcovia sú tak podľa čl. 144 ods. 1 a 2 ústavy viazaní ústavou, ústavnými zákonmi, medzinárodnými zmluvami podľa čl. 7 ods. 5 a zákonmi; v prípade, že zistia, že medzi týmito predpismi, ktoré sa majú v prerokúvanej veci použiť, je nesúlad, môžu podať návrh ústavnému súdu.“
+  >
+  > „Najvyšší správny súd tak musí akceptovať, že ustanovenie § 19 zákona č. 385/2000 Z. z. v znení účinnom od 15. októbra 2019 sa stalo a zostalo súčasťou právneho poriadku Slovenskej republiky a že ním podľa čl. 144 ods. 1 ústavy je viazaný a musí z neho pri svojom rozhodovaní vychádzať.“
+- *NSS SR* [33Dz/9/2022](https://obcan.justice.sk/content/public/item/43b09469-d633-40c4-a7f4-800cbdf729fa) — 27. 4. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-33Dz-9-2022.md)
+  > „Práve osobitný vzťah sudcu k štátu musí sudcovi umožniť konať a rozhodovať nezávisle a nezaujato vo všetkých veciach, teda aj vo veciach podliehajúcich súdnemu prieskumu. K tomuto postoju čl. 144 Ústavy Slovenskej republiky výslovne sudcovi priznáva nezávislosť pri výkone jeho funkcie.“
+  >
+  > „Sudcu možno vylúčiť z prejednávania a rozhodovania pridelenej veci len celkom výnimočne a zo skutočne závažných dôvodov, ktoré mu zjavne bránia rozhodnúť v súlade so zákonom objektívne, nezaujato a spravodlivo.“
+- *NS SR* [2TdoV/7/2016](https://www.nsud.sk/data/att/f71/577238.857fa5.pdf) — 5. 4. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2TdoV-7-2016.md)
+  > „Okrem toho je potrebné zdôrazniť, že ústavný príkaz, podľa ktorého sú sudcovia pri rozhodovaní viazaní aj zákonom (čl. 144 ods. 1 ústavy), sa nepochybne vzťahuje i na dodržiavanie § 391 ods. 1 Tr. por. Z tohto pohľadu potom záväzným právnym názorom najvyššieho súdu ako súdu dovolacieho je v tej istej veci viazaný nielen orgán, ktorému bola vec prikázaná, ale i sám dovolací súd, pokiaľ sa táto vec znovu stane predmetom dovolacieho konania.“
 
 ### Čl. 145
 
