@@ -20,6 +20,16 @@ Odsek 2 ukladá štátu chrániť a podporovať hospodársku súťaž. Podrobnos
 
 Príklad: Ak by zákon priznal jedinému podniku výlučné právo na poskytovanie určitej služby bez akéhokoľvek verejného záujmu, ktorý by to odôvodňoval, vznikla by otázka jeho súladu s povinnosťou chrániť hospodársku súťaž podľa čl. 55 ods. 2.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžhpu/1/2009](https://obcan.justice.sk/content/public/item/e99ef955-ca39-415e-afe3-1c7b4f3eb883) — 30. 12. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžhpu-1-2009.md)
+  > „Nie všetky praktiky takýchto subjektov však podporujú riadne pôsobenie trhového mechanizmu. Z pohľadu vnútroštátneho práva v tomto smere najviac vyhraňuje, resp. limituje charakter jednotlivých praktík subjektov čl. 55 ústavy, pričom predmetom regulácie (čl. 55 ods. 2 ústavy) sú potom iba tie, ktoré môžu na hospodárstvo Slovenskej republiky z hľadiska znakov trhovej ekonomiky (vrátane aspektov sociálnych a ekologických) negatívne pôsobiť.“
+- *NSS SR* [8Shk/1/2023](https://www.nssud.sk/rozhodovacia-cinnost/) — 23. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Shk-1-2023.md)
+  > „Ochrana hospodárskej súťaže je osobitným ústavným princípom výslovne zaručeným v čl. 55 ods. 2 ústavy. Z dosiaľ uvedeného ústavný súd vyvodzuje čiastkový záver o tom, že niet ústavnoprávneho dôvodu pre subsumpciu ochrany hospodárskej súťaže do kategórie kvázi trestného práva.“
+  >
+  > „Z uvedeného tak vyplýva, že Ústavný súd Slovenskej republiky nevidí priestor na uplatňovanie zásad trestného konania v správnych konaniach týkajúcich sa ochrany hospodárskej súťaže.“
+  *Poznámka:* Prvá pasáž je citátom z nálezu ÚS SR sp. zn. I. ÚS 505/2015, z ktorého kasačný súd vychádza.
+
 ### Čl. 55a
 
 **Znenie predpisu:**
@@ -311,6 +321,13 @@ Pri nariadeniach podľa čl. 68 nie je potrebné osobitné zákonné splnomocnen
 
 Príklad: Obec môže všeobecne záväzným nariadením upraviť pravidlá udržiavania čistoty na verejných priestranstvách, pretože ide o vec územnej samosprávy; nemôže však týmto nariadením zakázať konanie, ktoré zákon výslovne dovoľuje.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžk/11/2017](https://www.nsud.sk/data/att/e4c/552819.37ce17.pdf) — 20. 2. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Sžk-11-2017.md)
+  > „Jedným zo základných oprávnení obce je jej normotvorná činnosť pri výkone samosprávy, pod ktorou sa rozumie činnosť obce spočívajúca v tvorbe právnych predpisov, v ich zdokonaľovaní, zmene a rušení. Toto normotvorné oprávnenie obce je zakotvené nielen všeobecne v čl. 68 ústavy ale je vykonané prostredníctvom zák. č. 369/1990 Z.z., ktorý v § 6 obsahuje zákonné pravidlá súvisiace s normotvorbou obcí, konkrétne jedného z dvoch druhov normatívnych právnych aktov obcí, a to všeobecne záväzných nariadení obcí. Ústava ako základnú limitu pre dodržanie hore uvedeného princípu samostatnosti samosprávy v prípade vydávania všeobecných záväzných nariadení určuje ich súlad s ústavou, ústavnými zákonmi, zákonmi a niektorými medzinárodnými zmluvami.“
+- *NSS SR* [3Svk/4/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 30. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-3Svk-4-2024.md)
+  > „Kasačný súd konštatuje, že predmetné rozhodnutia Ústavného súdu SR sa týkali posúdenia súladu namietaných VZN s čl. 68 Ústavy, t. j. s výkonom samosprávnej pôsobnosti obcí. Inými slovami, Ústavný súd SR neriešil, či v daných veciach išlo o výkon prenesenej štátnej správy, alebo o výkon samosprávnej pôsobnosti obce, ale posudzoval, či obce prijali dané VZN v súlade s normotvornou právomocou, ktorú im zveruje čl. 68 Ústavy SR.“
+
 ### Čl. 69
 
 **Znenie predpisu:**
@@ -378,3 +395,11 @@ Odsek 2 upravuje normotvorbu pri prenesenom výkone. Pri výkone štátnej sprá
 Pri prenesenom výkone teda obec vystupuje ako súčasť štátnej správy a podlieha riadeniu a kontrole vlády, čo je výnimka z ochrany pred zásahmi štátu podľa čl. 67 ods. 3. Rozlíšenie samosprávnej a prenesenej pôsobnosti má preto kľúčový význam: v samosprávnej pôsobnosti obec koná samostatne, v prenesenej pôsobnosti podlieha pokynom štátu.
 
 Príklad: Ak zákon prenesie na obce výkon stavebného konania ako úlohy miestnej štátnej správy, štát musí obciam poskytnúť finančné prostriedky na pokrytie nákladov tejto agendy a vláda je oprávnená riadiť a kontrolovať, ako obce túto agendu vykonávajú.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžo/80/2015](https://www.nsud.sk/data/att/c23/610946.926c5b.pdf) — 26. 10. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-80-2015.md)
+  > „Ustanovenie § 250zfa OSP vychádza z čl. 125 ods. 1 písm. c/ a d/ Ústavy Slovenskej republiky (ďalej aj „ústava“), zo znenia ktorého je zrejmé, že Ústava Slovenskej republiky pripúšťa možnosť, aby o súlade všeobecne záväzných nariadení orgánov územnej samosprávy so zákonmi vo veciach územnej samosprávy (čl. 68 ústavy) a so zákonmi, s nariadeniami vlády a so všeobecne záväznými právnymi predpismi ministerstiev a ostatných ústredných orgánov štátnej správy vo veciach prenesenej štátnej správy (čl. 71 ods. 2 ústavy) mohol rozhodovať okrem ústavného súdu aj iný, t.j. všeobecný súd.“
+  >
+  > „V zmysle citovaných zákonných ustanovení ako aj v zmysle článkov 68 a 71 ods. 1 ústavy, všeobecne záväzné nariadenie obce alebo vyššieho územného celku je normatívny právny akt prijímaný orgánom obce alebo vyššieho územného celku, ktorým sú riešené zásadné otázky týkajúce sa obce alebo vyššieho územného celku ako celku, alebo osobitne jej obyvateľov alebo upravujúce právne vzťahy vznikajúce a realizujúce sa na jej území, a to tak na úseku prenesenej štátnej správy ako i územnej samosprávy.“
+  *Poznámka:* Rozhodnutie vychádza z § 250zfa OSP; konanie o súlade VZN dnes upravuje Správny súdny poriadok (§ 357 a nasl.).

@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [460/1992 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1992/460/)
 
-Vyťažených bolo 44 judikatúrnych téz z 42 miestnych rozhodnutí.
+Vyťažených bolo 78 judikatúrnych téz z 75 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -72,6 +72,29 @@ Vyťažených bolo 44 judikatúrnych téz z 42 miestnych rozhodnutí.
 - *NSS SR* [3Svk/55/2022](judikatura/NSS-SR-3Svk-55-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/1171dc77-6096-4bce-8338-f296294b7358)) — 27. 6. 2024, rozsudok, citovaná pasáž
   > „kasačný súd zastáva názor, že nastavovanie limitov a usmernení pre umiestňovanie reklamných stavieb v regulatívoch Územného plánu mesta Nitra nedosahuje intenzitu potrebnú pre jeho vnímanie ako núteného obmedzenia vlastníckeho práva (teda de facto vyvlastnenie). Ide tu o nastavenie podmienok výkonu vlastníckeho práva k pozemkom s ohľadom na limity vychádzajúce zo všeobecných záujmov vyplývajúcich z funkcií určitého územia v obci, ktoré sú chránené zákonom a obec má na nich zákonné splnomocnenie. Kasačný súd preto zastáva názor, že regulatívy obsiahnuté v Územnom pláne mesta Nitra sú úpravou spadajúcou pod čl. 20 ods. 3 Ústavy“
 
+### [Čl. 21](02-druha-hlava-zakladne-ludske-a-politicke-prava.md)
+
+- *NSS SR* [2Stk/4/2023](judikatura/NSS-SR-2Stk-4-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/15014344-b01c-41f5-8ec6-79eb6d103f68)) — 30. 10. 2024, rozsudok, citovaná pasáž
+  > „Kasačný súd na tomto mieste predovšetkým uvádza, že prevádzkareň podnikateľského subjektu nemožno podriadiť pod pojem „obydlie“ tak, ako je definované v čl. 21 Ústavy Slovenskej republiky v účinnom znení (ďalej len „Ústava“), a nemožno na ňu vztiahnuť ochranu zaručenú čl. 21 Ústavy. Z čl. 21 ods. 3 Ústavy jasne vyplýva, že „obydlím“ sa podľa toho článku nerozumejú obchodné priestory podnikateľských subjektov. Obydlie je užší pojem ako súkromie.“
+- *NSS SR* [5Stk/4/2021](judikatura/NSS-SR-5Stk-4-2021.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 27. 4. 2023, rozsudok, citovaná pasáž
+  > „Pritom pojem obydlie podľa čl. 21 ods. 1 Ústavy SR je potrebné vykladať v zhode s judikatúrou Európskeho súdu pre ľudské práva vzťahujúcou sa na čl. 8 Dohovoru o ochrane ľudských práv a základných slobôd (uznesenie Ústavného súdu zo 7. augusta 2018 sp.zn. III. ÚS 291/2018, bod 41). Podľa tejto judikatúry sa vyžaduje dostatočné a trvajúce prepojenie s daným miestom (napr. vec Winterstein a ďalší v. Francúzsko, č. sťažnosti 27013/07, rozsudok zo 17.10.2013, bod 141 a tam citovaná judikatúra).“
+  >
+  > „Európsky súd pre ľudské práva vyslovene uviedol, že sa pojem obydlie nevzťahuje na majetok, ktorý slúži primárne na chov zvierat (vec Leveau a Fillon v. Francúzsko, č. sťažnosti 63512/00 a 63513/00, rozhodnutie zo 06.09.2005).“
+
+### [Čl. 22](02-druha-hlava-zakladne-ludske-a-politicke-prava.md)
+
+- *NS SR* [3Tdo/42/2019](judikatura/NS-SR-3Tdo-42-2019.md) ([plný text](https://www.nsud.sk/data/att/0d3/517191.1a8f7b.pdf)) — 18. 12. 2019, rozsudok, citovaná pasáž
+  > „Súčasťou základného práva na súkromie podľa čl. 22 Ústavy a čl. 13 Listiny je aj právo na ochranu informácií prenášaných prostredníctvom sietí rôznych telekomunikačných operátorov, pričom použitím gramatického (jazykového) výkladu týchto právnych noriem je táto skutočnosť nepochybná.“
+  >
+  > „Podľa názoru Najvyššieho súdu Slovenskej republiky teda samotná skutočnosť, že príkaz na odpočúvanie a záznam telekomunikačnej činnosti neobsahuje odôvodnenie, resp. jeho odôvodnenie je po obsahovej stránke nedostatočné, nemusí mať za každých okolností ten následok, že dôkaz získaný na základe takéhoto príkazu je po podaní obžaloby v súdnom konaní nepoužiteľný. Z nálezov Ústavného súdu Slovenskej republiky (napr. I. ÚS 274/2005, I. ÚS 117/2007, III. ÚS 80/2008, II. ÚS 28/2009, IV. ÚS 121/2009 a ďalšie) v podstate vyplýva, že ak príkaz na zaznamenávanie telekomunikačnej činnosti nie je dostatočne odôvodnený, spravidla pôjde o porušenie čl. 22 ods. 1, ods. 2 Ústavy Slovenskej republiky a čl. 8 ods. 2 Európskeho dohovoru o ľudských právach, avšak v prípade, že skutočnosti uvedené v obžalobe sú podporené aj inými zákonnými dôkazmi, takéto dôkazy získané na základe predmetných odposluchov je možné použiť ako usvedčujúci dôkaz.“
+
+### [Čl. 23](02-druha-hlava-zakladne-ludske-a-politicke-prava.md)
+
+- *NSS SR* [11Svp/22/2022](judikatura/NSS-SR-11Svp-22-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/6f617029-af10-4838-99eb-58f604647d75)) — 25. 1. 2023, rozsudok, citovaná pasáž
+  > „Úvodom Najvyšší správny súd Slovenskej republiky uvádza, že právo na slobodný výber miesta pobytu fyzickej osoby (sloboda pobytu) je ústavou zaručené základné právo (čl. 23 ods.1 ústavy). Obmedziť túto slobodu je možné iba zákonom, ak je to nevyhnutné pre bezpečnosť štátu, udržanie verejného poriadku, ochranu zdravia alebo ochranu práv a slobôd iných a na vymedzených územiach aj v záujme ochrany prírody ( čl. 23 ústavy).“
+  >
+  > „Avšak ani povinnosť občana mať formálne evidovaný svoj jeden trvalý pobyt a samotné hlásenie trvalého pobytu v určitom mieste nelimituje občana v slobodnom výbere miesta jeho zdržiavania sa a … pobytu. Ohlásenie trvalého pobytu má evidenčný charakter.“
+
 ### [Čl. 26](02-druha-hlava-zakladne-ludske-a-politicke-prava.md)
 
 - *NSS SR* [8Svk/42/2025](judikatura/NSS-SR-8Svk-42-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/cae3298e-f1bf-494f-b945-e440692bb8b4)) — 23. 4. 2026, rozsudok, citovaná pasáž
@@ -83,6 +106,17 @@ Vyťažených bolo 44 judikatúrnych téz z 42 miestnych rozhodnutí.
   >
   > „Rozhodujúcou otázkou pre posúdenie jeho akceptovateľnosti v konkrétnom prípade je preto otázka jeho primeranosti, teda či obmedzenie práva na slobodu prejavu zodpovedá zásade proporcionality.“
 
+### [Čl. 30](02-druha-hlava-zakladne-ludske-a-politicke-prava.md)
+
+- *NSS SR* [12Svp/5/2022](judikatura/NSS-SR-12Svp-5-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/5d22b0c9-bc5f-4c0d-903b-e418025d07f7)) — 19. 12. 2022, uznesenie, citovaná pasáž
+  > „Podstatou ochrany ústavnosti vo volebných veciach je ochrana základných práv zaručených v čl. 30 Ústavy Slovenskej republiky (ďalej aj len „Ústava“), t. j. predovšetkým aktívneho a pasívneho volebného práva. Ústava garantuje všetkým oprávneným voličom právo voliť svojich zástupcov do voľbami kreovaných orgánov verejnej moci (aktívne volebné právo), t. j. rozhodovať o personálnom, resp. politickom zložení nimi volených orgánov verejnej moci (čl. 30 ods. 1 Ústavy), pričom garantuje tiež všeobecnosť, rovnosť a priamosť volebného práva, ako aj jeho vykonanie tajným hlasovaním (čl. 30 ods. 3 Ústavy).“
+- *NS SR* [4Sžk/7/2018](judikatura/NS-SR-4Sžk-7-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/1ebcb850-43ba-4f5e-918a-2c003b814962)) — 5. 11. 2018, uznesenie, citovaná pasáž
+  > „Kasačný súd sa v tejto súvislosti stotožňuje s tvrdením sťažovateľov, že právo vykonávať mandát zvoleného člena akademického senátu je verejným subjektívnym právom, ktoré je v rovine zákonnej garantované § 23 ods. 2 písm. f/ v spojení s § 26 ods. 2 zákona o vysokých školách a je vyústením všeobecného ústavne garantovaného práva zakotveného v článku 30 Ústavy SR, ktoré zabezpečuje občanom právo podieľať sa na verejnej správe výkonom aktívneho alebo pasívneho volebného práva.“
+- *NSS SR* [11Svp/18/2022](judikatura/NSS-SR-11Svp-18-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/292bd41b-d83e-4f26-965d-e5b2c6f099db)) — 25. 1. 2023, rozsudok, citovaná pasáž
+  > „Ústavné práva občanov plynúce z čl. 30 ods. 1, 3 ústavy a ústavne zakotvená koncepcia … plynúca z čl. 64a v spojení s čl. 67 a čl. 69 ods. 3 ústavy a následne aj z ustanovení ďalších zákonov zahŕňa požiadavku, aby personálne obsadenie orgánov obce bolo výsledkom vôle fyzických osôb, ktoré majú k obci ako jednotke územnej samosprávy právne relevantný vzťah spočívajúci v trvalom pobyte na jej území.“
+  >
+  > „Najvyšší správny súd ustálil záver, že povaha zisteného porušenia volebného práva neumožňuje v prejednávanej veci presne kvantifikovať jeho vplyv na výsledky volieb, pretože vzhľadom na čl. 30 ods. 3 ústavy (a teda tajnosť hlasovania) nemožno prihliadať na to, že voliči ktorí spoločne volili boli rodinní príslušníci a teda volili rovnako.“
+
 ### [Čl. 35](03-druha-hlava-socialne-prava-a-sudna-ochrana.md)
 
 - *NS SR* [9Sžsk/109/2020](judikatura/NS-SR-9Sžsk-109-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/fc9fb6f8-c7b1-4d3f-a9f1-47a610945cb1)) — 28. 4. 2021, rozsudok, citovaná pasáž
@@ -92,6 +126,11 @@ Vyťažených bolo 44 judikatúrnych téz z 42 miestnych rozhodnutí.
 - *NS SR* [5Sžo/42/2012](judikatura/NS-SR-5Sžo-42-2012.md) ([plný text](https://www.nsud.sk/data/att/c90/633992.1451fc.pdf)) — 29. 4. 2013, rozsudok, citovaná pasáž
   > „Najvyšší súd k námietke žalobcu, že prepustením zo služobného pomeru došlo k porušeniu práva na prácu garantovaného v článku 35 Ústavy Slovenskej republiky uvádza, že postupom žalovaného nedošlo k zásahu do základného ľudského práva a to práva na prácu, pretože podľa čl. 51 Ústavy Slovenskej republiky domáhať sa práva na prácu uvedeného v čl. 35 Ústavy Slovenskej republiky možno len v medziach zákonov, pretože právo na prácu nie je absolútne, ale toto právo sa vykonáva v medziach zákona,“
 
+### [Čl. 36](03-druha-hlava-socialne-prava-a-sudna-ochrana.md)
+
+- *NSS SR* [6Ssk/76/2025](judikatura/NSS-SR-6Ssk-76-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/8df24188-940f-428c-a940-7933bc4fdf4b)) — 25. 3. 2026, rozsudok, citovaná pasáž
+  > „Základné právo na ochranu pred svojvoľným prepúšťaním zo zamestnania, garantované čl. 36 písm. b) Ústavy Slovenskej republiky, nemožno vykladať ako garanciu nemennosti existujúceho pracovného alebo obdobného pracovnoprávneho vzťahu, ani ako absolútny zákaz jeho zmeny či skončenia. Uvedené právo znamená ochranu pred arbitrárnym, teda právne neodôvodneným a zákonom nepodloženým skončením pracovného pomeru. Nezakladá však nárok na zachovanie určitého statusu bez ohľadu na zákonné podmienky a limity, ktoré pre zamestnávateľa vyplývajú z ústavného a zákonného rámca.“
+
 ### [Čl. 39](03-druha-hlava-socialne-prava-a-sudna-ochrana.md)
 
 - *NSS SR* [6Ssk/29/2025](judikatura/NSS-SR-6Ssk-29-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/fe2e13a5-15ee-4e25-9c6a-f813696cb520)) — 30. 6. 2025, rozsudok, citovaná pasáž
@@ -100,6 +139,36 @@ Vyťažených bolo 44 judikatúrnych téz z 42 miestnych rozhodnutí.
   > „V porovnaní s prvou generáciou ľudských práv konkrétna podoba a podmienky uplatnenia práv druhej generácie podliehajú podstatne širšej miere uváženia zákonodarcu v závislosti od ekonomickej situácie štátu, či aktuálnej hospodárskej, sociálnej alebo kultúrnej politiky. Uvedené sa potom zásadne prejavuje v obsahu a v rozsahu týchto práv.“
 - *NSS SR* [7Ssk/3/2024](judikatura/NSS-SR-7Ssk-3-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/2b61f7e5-bb9d-4d2d-b449-c3a7366ee111)) — 27. 11. 2024, rozsudok, citovaná pasáž
   > „Z uvedeného je zrejmé, že obsahom povinnosti štátu zabezpečiť právo na pomoc v hmotnej núdzi (článok 39 ods. 4 ústavy) je zaistiť subjektom práv istý minimálny sociálny štandard, a nie adekvátny životný štandard v súlade s ich požiadavkami, ako je to týmito subjektmi niekedy mylne vnímané a požadované. Každý, kto je v hmotnej núdzi, teda má právo na takú pomoc, ktorá je nevyhnutná na zabezpečenie jeho základných (minimálnych) životných podmienok.“
+
+### [Čl. 40](03-druha-hlava-socialne-prava-a-sudna-ochrana.md)
+
+- *NSS SR* [7Svk/12/2025](judikatura/NSS-SR-7Svk-12-2025.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 25. 11. 2025, rozsudok, citovaná pasáž
+  > „Bez ohľadu na to, či je alebo nie je vykonávanie resocializácie podľa zákona o sociálnoprávnej ochrane detí činnosťou spadajúcou pod ochranu podľa článku 40 ústavy, právo na ochranu zdravia v zmysle článku 40 ústavy (či už ide o prvú alebo druhú vetu tohto článku) sa ako sociálne právo realizuje konkrétnymi všeobecne záväznými právnymi predpismi v zmysle článku 51 ods. 1 ústavy a je potrebné požadovať, aby ochrana tohto záujmu žalobcu vyplývala z konkrétneho právneho predpisu nižšej právnej sily. Samotné poukazovanie na článok 40 ústavy je nepostačujúce, keďže pri individuálnom uplatňovaní ochrany základných práv má svoju relevanciu článok 51 ods. 1 ústavy, ktorým sa realizuje pozitívny záväzok štátu prijať právnu úpravu realizujúcu konkrétne sociálne právo.“
+- *NS SR* [7Cdo/19/2024](judikatura/NS-SR-7Cdo-19-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/e10630f7-4c65-4b0d-bcbd-75773d04787b)) — 26. 2. 2025, rozsudok, citovaná pasáž
+  > „Pokiaľ žalobkyňa poukazovala na právo občana na bezplatnú zdravotnú starostlivosť odvolací súd správne uviedol, že toto právo je podmienené existenciou zdravotného poistenia, ktorého podmienky realizácie ustanovuje zákon. Realizácia tohto ústavného práva sa teda deje v zákonom upravenom režime verejného zdravotného poistenia, pričom z článku 40 Ústavy SR, ako sa to snaží celkom nesprávne a účelovo interpretovať žalobkyňa, nie je možné vyvodiť ničím neobmedzené právo občana na poskytnutie bezplatnej zdravotnej starostlivosti u ľubovoľného poskytovateľa zdravotnej starostlivosti, ani ničím neobmedzené právo poskytovateľa zdravotnej starostlivosti dostávať úhrady za poskytnutie zdravotnej starostlivosti mimo zákonného režimu verejného zdravotného poistenia. Článok 40 Ústavy SR sa priamo netýka poskytovateľa zdravotnej starostlivosti, ani z neho nevyplýva povinnosť poskytovateľa zdravotnej starostlivosti poskytovať pacientom, ktorí sú verejne zdravotne poistení, bezplatnú zdravotnú starostlivosť, bez splnenia iných zákonných podmienok.“
+  >
+  > „Poistenci zdravotných poisťovní nemajú teda právo na úhradu z verejného zdravotného poistenia takej zdravotnej starostlivosti, ktorá nebola neodkladná.“
+
+### [Čl. 41](03-druha-hlava-socialne-prava-a-sudna-ochrana.md)
+
+- *NS SR* [1CdoR/13/2024](judikatura/NS-SR-1CdoR-13-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/64b20f1b-1fa6-4855-9df7-13ac65df2eb0)) — 26. 3. 2025, uznesenie, citovaná pasáž
+  > „Sú to práve rodičia, ktorí majú rodičovskú zodpovednosť v plnom rozsahu, zodpovedajú za vývoj a výchovu dieťaťa a práve právo rodičov vykonávať starostlivosť o dieťa a vychovávať ho je ústavne chránené (čl. 32 ods. 4 Listiny základných práv a slobôd, čl. 41 ods. 1 Ústavy Slovenskej republiky). Rodičia sú teda oprávnení, ale zároveň aj povinní vytvárať dieťaťu zdravé výchovné prostredie, sami zodpovedajú za vhodnosť použitia výchovných metód ako aj to, s kým dieťa prichádza do styku a kto ho ovplyvňuje.“
+
+### [Čl. 44](03-druha-hlava-socialne-prava-a-sudna-ochrana.md)
+
+- *NSS SR* [7Svk/7/2021](judikatura/NSS-SR-7Svk-7-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/12742eae-e0bf-430d-8a00-979596e3eb36)) — 30. 6. 2023, uznesenie, citovaná pasáž
+  > „So žalobcami síce možno súhlasiť, že základné právo na priaznivé životné prostredie zaručené v čl. 44 ods. 1 ústavy patrí „každému“, no podľa čl. 51 ods. 1 ústavy sa tohto práva možno domáhať len v medziach zákonov, ktoré ho vykonávajú. Je tak vecou zákonodarcu, aby v konkrétnom prípade ustanovil procesné možnosti a formy, v akých môžu jednotlivci toto ústavné právo realizovať (tak už cit. uznesenie sp. zn. III. ÚS 201/07, ale v tomto zmysle aj uznesenie sp. zn. III. ÚS 505/2015). Z cit. čl. 44 ods. 1 ústavy okrem toho vyplýva pozitívny záväzok štátu chrániť životné prostredie, ktorý sa prejavuje napríklad priznaním procesných práv združeniam a subjektom chrániacim životné prostredie v prospech verejného záujmu“
+- *NSS SR* [2Sžk/22/2020](judikatura/NSS-SR-2Sžk-22-2020.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 27. 2. 2023, rozsudok, citovaná pasáž
+  > „K uvedenej námietke považuje Najvyšší správny súd SR za dôležité zdôrazniť, skutočnosťou zostáva, že životné prostredie je jednou z najvyšších hodnôt, ktorú je potrebné účinne chrániť nielen v záujme jednotlivcov, ale aj v záujme celého ľudstva.“
+  >
+  > „Ochrana životného prostredia je ústavným imperatívom zakotveným nielen v čl. 44 Ústavy, ale aj v jednotlivých zákonoch vykonávajúcich na základe čl. 51 ods. 1 Ústavy túto požiadavku v konkrétnych právnych odvetviach pre jednotlivcov a pre štátne orgány“
+  >
+  > „Najvyšší správny súd SR nevidel dôvod, aby sa odklonil od definícií pojmu životného prostredia tak, ako boli postupným vymedzovaním jeho obsahu vyprecizované judikatúrou Najvyššieho súdu SR“
+
+### [Čl. 45](03-druha-hlava-socialne-prava-a-sudna-ochrana.md)
+
+- *NS SR* [6Sžo/84/2014](judikatura/NS-SR-6Sžo-84-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/b0609f3f-fa57-4d7c-a18a-258f1470a01e)) — 29. 2. 2016, uznesenie, citovaná pasáž
+  > „Ako vyplýva z rozhodnutia Ústavného súdu SR PL. ÚS 26/01 ani zákon však nemôže vylúčiť preskúmanie rozhodnutí, ktoré sa týkajú základných práv a slobôd garantovaných ústavou alebo medzinárodnými zmluvami, ktorými je Slovenská republika viazaná a ktoré boli vyhlásené spôsobom ustanoveným zákonom (čl. 7 ústavy). Podľa názoru senátu odvolacieho súdu, rozhodnutie zo zisťovacieho konania sa dotýka základného ústavného práva na priaznivé životné prostredie podľa čl. 44 Ústavy SR, ako aj základného ústavného práva na včasné a úplné informácie o životnom prostredí podľa čl. 45 ústavy.“
 
 ### [Čl. 46](03-druha-hlava-socialne-prava-a-sudna-ochrana.md)
 
@@ -126,6 +195,13 @@ Vyťažených bolo 44 judikatúrnych téz z 42 miestnych rozhodnutí.
 - *NS SR* [2Cdo/135/2018](judikatura/NS-SR-2Cdo-135-2018.md) ([plný text](https://www.nsud.sk/data/att/499/517140.fd5ace.pdf)) — 19. 12. 2019, rozsudok, citovaná pasáž
   > „Na podporu uvedeného dovolací súd poukazuje aj na judikatúru ústavného súdu - viď PLz. ÚS 2/2015 pod č. 48/2015 Zb. nálezov a uznesení - z hľadiska podstaty a obsahu základného práva na zákonného sudcu garantovaného čl. 48 ods. 1 ústavy je akceptovateľné a udržateľné iba také prerozdelenie už pridelenej veci, t. j. veci už skôr pridelenej tak sudcovi spravodajcovi a súčasne aj ostatným členom senátu všeobecného súdu ako zákonným sudcom, podľa ktorého bude vec pridelená novému senátu toho istého všeobecného súdu, ktorého členom je sudca, ktorému vec bola pôvodne pridelená ako sudcovi spravodajcovi, avšak ostatní členovia nového senátu sa zmenili v súlade s rozvrhom práce príslušného všeobecného súdu.“
 
+### [Čl. 49](03-druha-hlava-socialne-prava-a-sudna-ochrana.md)
+
+- *NS SR* [6Asan/27/2019](judikatura/NS-SR-6Asan-27-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/9b2174c7-7d2c-4c63-b5c1-e20e684f340a)) — 20. 1. 2021, rozsudok, citovaná pasáž
+  > „Označený článok je ústavným princípom, ktorý umožňuje len zákonodarcovi, aby ustanovil, ktoré konanie je trestným činom a aký trest, prípadne ujmy na právach alebo majetku možno uložiť za jeho spáchanie. Z tohto princípu vyplýva subjektívne právo osoby, aby mohla byť trestne postihnutá spôsobom ustanoveným zákonodarcom len za konanie, ktoré ustanoví ako trestný čin iba zákonodarca.“
+- *NS SR* [7Sžo/1/2018](judikatura/NS-SR-7Sžo-1-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/5b2f5cbc-df0c-4790-9735-33373e48d4c8)) — 20. 2. 2019, rozsudok, citovaná pasáž
+  > „Z uvedených dôvodov odvolací súd v preskúmavanej veci, vychádzajúc z naznačených postupov a záverov z nich plynúcich, ktoré konštatoval Ústavný súd Slovenskej republiky v citovanom náleze, ustálil, že v danom prípade krajský súd náležite preskúmal žalobou napadnuté rozhodnutie žalovaného správneho orgánu a na základe skutkových okolností v súlade s právnou úpravou, ktorú citoval a po správnom uvážení dospel k správnemu záveru, keď konštatoval, že žalovaný vychádzal pri vydaní napadnutého rozhodnutia z nesprávneho právneho posúdenia veci, keďže v prejednávanej veci sa jedná o správny delikt, t.j. v zmysle ustálenej judikatúry správnych súdov vec trestného charakteru a v zmysle čl. 49 Ústavy SR len zákonodarcovi prislúcha, aby definoval znaky konania, za ktoré bude možné uložiť sankciu, či už v trestnom alebo administratívnom konaní, a preto orgánom verejnej správy, a teda ani žalovanému vlastným výkladom alebo praxou neprináleží dopĺňať ktorýkoľvek zo znakov skutkovej podstaty, pričom takýto postup je potrebné považovať za rozporný s čl. 2 ods. 2 Ústavy SR.“
+
 ### [Čl. 50](03-druha-hlava-socialne-prava-a-sudna-ochrana.md)
 
 - *NSS SR* [2Sfk/42/2024](judikatura/NSS-SR-2Sfk-42-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/b053cb02-33d1-40b7-a708-97ace1475426)) — 22. 5. 2025, rozsudok, citovaná pasáž
@@ -140,6 +216,15 @@ Vyťažených bolo 44 judikatúrnych téz z 42 miestnych rozhodnutí.
 - *NSS SR* [7Ssk/84/2021](judikatura/NSS-SR-7Ssk-84-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/0934109b-cc2d-456b-9764-f57c6237fa8c)) — 23. 3. 2023, rozsudok, citovaná pasáž
   > „Na tomto mieste je tiež treba zdôrazniť, že zákon, ktorý na základe tohto odkazu ústavy bol prijatý, (zákon č. 580/2004 Z.z.) musel materiálne zabezpečiť, aby sa subjekty práv podľa čl. 40 ústavy mohli aj v skutočnosti reálne dostať k svojim právam a tieto využívať. V tomto ohľade sa teda zákonná povinnosť fyzickej osoby byť verejne zdravotne poistený a platiť poistné aspoň z minimálneho vymeriavacieho základu nejaví v rozpore s danými článkami ústavy.“
 
+### [Čl. 55](04-tretia-a-stvrta-hlava-hospodarstvo-nku-samosprava.md)
+
+- *NS SR* [1Sžhpu/1/2009](judikatura/NS-SR-1Sžhpu-1-2009.md) ([plný text](https://obcan.justice.sk/content/public/item/e99ef955-ca39-415e-afe3-1c7b4f3eb883)) — 30. 12. 2013, rozsudok, citovaná pasáž
+  > „Nie všetky praktiky takýchto subjektov však podporujú riadne pôsobenie trhového mechanizmu. Z pohľadu vnútroštátneho práva v tomto smere najviac vyhraňuje, resp. limituje charakter jednotlivých praktík subjektov čl. 55 ústavy, pričom predmetom regulácie (čl. 55 ods. 2 ústavy) sú potom iba tie, ktoré môžu na hospodárstvo Slovenskej republiky z hľadiska znakov trhovej ekonomiky (vrátane aspektov sociálnych a ekologických) negatívne pôsobiť.“
+- *NSS SR* [8Shk/1/2023](judikatura/NSS-SR-8Shk-1-2023.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 23. 4. 2026, rozsudok, citovaná pasáž
+  > „Ochrana hospodárskej súťaže je osobitným ústavným princípom výslovne zaručeným v čl. 55 ods. 2 ústavy. Z dosiaľ uvedeného ústavný súd vyvodzuje čiastkový záver o tom, že niet ústavnoprávneho dôvodu pre subsumpciu ochrany hospodárskej súťaže do kategórie kvázi trestného práva.“
+  >
+  > „Z uvedeného tak vyplýva, že Ústavný súd Slovenskej republiky nevidí priestor na uplatňovanie zásad trestného konania v správnych konaniach týkajúcich sa ochrany hospodárskej súťaže.“
+
 ### [Čl. 59](04-tretia-a-stvrta-hlava-hospodarstvo-nku-samosprava.md)
 
 - *NSS SR* [2Sfk/37/2025](judikatura/NSS-SR-2Sfk-37-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/0e40db46-1e1d-4ea6-875f-8e4ec79a32d3)) — 25. 5. 2026, rozsudok, citovaná pasáž
@@ -153,6 +238,36 @@ Vyťažených bolo 44 judikatúrnych téz z 42 miestnych rozhodnutí.
   >
   > „To znamená, že zásada zákonnosti daňového konania predstavuje významnú garanciu právnej istoty daňových subjektov. Tomuto princípu nezodpovedá taký stav, ktorý by orgánu štátu umožňoval konať podľa vlastnej úvahy a z vlastného rozhodnutia aj nad rámec zákona a tiež iným ako zákonom ustanoveným postupom.“
 
+### [Čl. 68](04-tretia-a-stvrta-hlava-hospodarstvo-nku-samosprava.md)
+
+- *NS SR* [1Sžk/11/2017](judikatura/NS-SR-1Sžk-11-2017.md) ([plný text](https://www.nsud.sk/data/att/e4c/552819.37ce17.pdf)) — 20. 2. 2018, uznesenie, citovaná pasáž
+  > „Jedným zo základných oprávnení obce je jej normotvorná činnosť pri výkone samosprávy, pod ktorou sa rozumie činnosť obce spočívajúca v tvorbe právnych predpisov, v ich zdokonaľovaní, zmene a rušení. Toto normotvorné oprávnenie obce je zakotvené nielen všeobecne v čl. 68 ústavy ale je vykonané prostredníctvom zák. č. 369/1990 Z.z., ktorý v § 6 obsahuje zákonné pravidlá súvisiace s normotvorbou obcí, konkrétne jedného z dvoch druhov normatívnych právnych aktov obcí, a to všeobecne záväzných nariadení obcí. Ústava ako základnú limitu pre dodržanie hore uvedeného princípu samostatnosti samosprávy v prípade vydávania všeobecných záväzných nariadení určuje ich súlad s ústavou, ústavnými zákonmi, zákonmi a niektorými medzinárodnými zmluvami.“
+- *NSS SR* [3Svk/4/2024](judikatura/NSS-SR-3Svk-4-2024.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 30. 9. 2025, uznesenie, citovaná pasáž
+  > „Kasačný súd konštatuje, že predmetné rozhodnutia Ústavného súdu SR sa týkali posúdenia súladu namietaných VZN s čl. 68 Ústavy, t. j. s výkonom samosprávnej pôsobnosti obcí. Inými slovami, Ústavný súd SR neriešil, či v daných veciach išlo o výkon prenesenej štátnej správy, alebo o výkon samosprávnej pôsobnosti obce, ale posudzoval, či obce prijali dané VZN v súlade s normotvornou právomocou, ktorú im zveruje čl. 68 Ústavy SR.“
+
+### [Čl. 71](04-tretia-a-stvrta-hlava-hospodarstvo-nku-samosprava.md)
+
+- *NS SR* [5Sžo/80/2015](judikatura/NS-SR-5Sžo-80-2015.md) ([plný text](https://www.nsud.sk/data/att/c23/610946.926c5b.pdf)) — 26. 10. 2015, rozsudok, citovaná pasáž
+  > „Ustanovenie § 250zfa OSP vychádza z čl. 125 ods. 1 písm. c/ a d/ Ústavy Slovenskej republiky (ďalej aj „ústava“), zo znenia ktorého je zrejmé, že Ústava Slovenskej republiky pripúšťa možnosť, aby o súlade všeobecne záväzných nariadení orgánov územnej samosprávy so zákonmi vo veciach územnej samosprávy (čl. 68 ústavy) a so zákonmi, s nariadeniami vlády a so všeobecne záväznými právnymi predpismi ministerstiev a ostatných ústredných orgánov štátnej správy vo veciach prenesenej štátnej správy (čl. 71 ods. 2 ústavy) mohol rozhodovať okrem ústavného súdu aj iný, t.j. všeobecný súd.“
+  >
+  > „V zmysle citovaných zákonných ustanovení ako aj v zmysle článkov 68 a 71 ods. 1 ústavy, všeobecne záväzné nariadenie obce alebo vyššieho územného celku je normatívny právny akt prijímaný orgánom obce alebo vyššieho územného celku, ktorým sú riešené zásadné otázky týkajúce sa obce alebo vyššieho územného celku ako celku, alebo osobitne jej obyvateľov alebo upravujúce právne vzťahy vznikajúce a realizujúce sa na jej území, a to tak na úseku prenesenej štátnej správy ako i územnej samosprávy.“
+
+### [Čl. 123](06-siesta-hlava-vykonna-moc.md)
+
+- *NS SR* [6Sžo/23/2014](judikatura/NS-SR-6Sžo-23-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/32e9cc3b-91e5-4b0f-9b03-e162b0188036)) — 25. 2. 2015, rozsudok, citovaná pasáž
+  > „Z toho, že právny predpis neupravuje možnosť upraviť podrobnosti týkajúce sa účasti vo výberovom konaní, nemožno bez všetkého určiť vôľu zákonodarcu, aby žalovaný upravoval podmienky výberového konania vlastnou normatívnou činnosťou.“
+  >
+  > „Je potrebné mať na zreteli aj čl. 123 Ústavy SR a priznávať orgánom verejnej moci toto oprávnenie len na základe výslovného zákonného zmocnenia. Opačný postup nemožno považovať, v záujme zachovania podmienok právneho štátu a právnej istoty adresátov takýchto podzákonných noriem, a nakoniec aj orgánov verejnej moci, za žiaduci.“
+- *NSS SR* [1Stk/2/2025](judikatura/NSS-SR-1Stk-2-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/119dfa01-2e43-4e0c-89fd-171e96ab0243)) — 23. 10. 2025, rozsudok, citovaná pasáž
+  > „Pokiaľ Slovenská republika je právnym štátom, je zásadne povinnosťou každého dodržiavať povinnosti stanovené v zmysle čl. 13 ods. 1 Ústavy, teda aj povinnosti, ktoré vyplývajú z podzákonného právneho predpisu vydaného na základe zákona.“
+  >
+  > „Je preto dôležité, aby pri vydávaní podzákonných právnych predpisov vždy existovalo zákonné splnomocnenie (porov. už citovaný čl. 123 Ústavy), pričom pri vyššie uvedených vyhláškach to bol, už uvedený, § 48 ods. 4 zákona o ochrane verejného zdravia.“
+
+### [Čl. 124](07-siedma-hlava-ustavny-sud.md)
+
+- *NS SR* [10Sžr/19/2017](judikatura/NS-SR-10Sžr-19-2017.md) ([plný text](https://www.nsud.sk/data/att/507/646438.82122c.pdf)) — 24. 1. 2018, rozsudok, citovaná pasáž
+  > „Odvolací súd poukazuje na to, že pokiaľ ide o limity zásahu ústavného súdu do výkonu právomocí všeobecných súdov, ústavný súd netvorí súčasť systému všeobecných súdov, ale je nezávislým súdnym orgánom ochrany ústavnosti (čl. 124 ústavy). Jeho úlohou nie je zastupovať všeobecné súdy, ktorým predovšetkým prislúcha interpretácia a aplikácia zákonov. Ústavný súd nie je zásadne oprávnený preskúmavať a posudzovať právne názory všeobecného súdu, ktoré ho pri výklade a uplatňovaní zákonov viedli k rozhodnutiu, ani preskúmavať, či v konaní pred všeobecnými súdmi bol náležite zistený skutkový stav a aké skutkové a právne závery zo skutkového stavu všeobecný súd vyvodil.“
+
 ### [Čl. 125](07-siedma-hlava-ustavny-sud.md)
 
 - *NS SR* [8Cdo/153/2024](judikatura/NS-SR-8Cdo-153-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/076c4528-508a-4ae8-a984-477579da6437)) — 25. 6. 2025, uznesenie, citovaná pasáž
@@ -161,6 +276,22 @@ Vyťažených bolo 44 judikatúrnych téz z 42 miestnych rozhodnutí.
   > „Ústavný súd v tejto súvislosti zdôraznil, že právne účinky derogačného nálezu ústavného súdu v konaní podľa čl. 125 ods. 1 ústavy sú orientované (v zásade) pro futuro (ex nunc). Vyplýva to z čl. 125 ods. 3 a 6 ústavy, ktorého zákonným odrazom je § 91 ods. 1 zákona č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky.“
 - *NSS SR* [10Sžak/11/2019](judikatura/NSS-SR-10Sžak-11-2019.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 23. 6. 2023, rozsudok, citovaná pasáž
   > „Ústava v čl. 125 ods. 3 prikazuje zákonodarcovi t. j. orgánu, ktorý vydal taký právny predpis nesúladný s ústavou, uviesť ho do šiestich mesiacov od vyhlásenia rozhodnutia ústavného súdu do súladu s ústavou, ak ide o „podzákonné právne predpisy“ [čl. 125 ods. 1 písm. b) a c) ústavy] aj s inými zákonmi a ak ide o predpisy uvedené v čl. 125 ods. 1 písm. d) ústavy, aj s nariadeniami vlády a so všeobecne záväznými právnymi predpismi ministerstiev a ostatných ústredných orgánov štátnej správy. „Sankciou“ za nesplnenie tejto povinnosti je strata platnosti takého právneho predpisu, jeho časti alebo jednotlivého ustanovenia po márnom uplynutí šiestich mesiacoch legislatívnej pasivity zákonodarcu (normotvorcu) od vyhlásenia nálezu v zbierke zákonov.“
+
+### [Čl. 129](07-siedma-hlava-ustavny-sud.md)
+
+- *NSS SR* [7Svk/44/2022](judikatura/NSS-SR-7Svk-44-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/9e8d999f-e603-4abf-aa81-25cc991ed58d)) — 19. 12. 2022, uznesenie, citovaná pasáž
+  > „V prípade uznesení vlády vydaných na základe čl. 5 ods. 2 ústavného zákona č. 227/2002 Z.z. o bezpečnosti štátu, môže ich preskúmať iba ústavný súd v konaní o tom, či rozhodnutie o vyhlásení výnimočného stavu alebo núdzového stavu a na toto rozhodnutie nadväzujúce ďalšie rozhodnutia boli vydané v súlade s ústavou alebo s ústavným zákonom (čl. 129 ods. 6 ústavy).“
+  >
+  > „Pre úplnosť kasačný súd dodáva, že v prípade uznesení vlády SR napadnutých sťažovateľkou, vydaných na základe čl. 5 ods. 2 ústavného zákona č. 227/2002 Z.z. o bezpečnosti štátu, v konaní podľa čl. 129 ods. 6 ústavy súd nie je procesne legitimovaným subjektom na podanie návrhu na začatie konania (§ 189 zákona č. 314/2018 Z.z.).“
+- *NSS SR* [13Svp/22/2022](judikatura/NSS-SR-13Svp-22-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/5e12343e-1a47-4de6-8519-c60b08531282)) — 7. 2. 2023, uznesenie, citovaná pasáž
+  > „Z judikatúry ústavného súdu (PL. ÚS 118/07, PL. ÚS 11/2011, PL. ÚS 17/2015) ďalej vyplýva, že na to, aby ústavný súd vyhovel návrhu vo volebnej veci (podľa čl. 129 ods. 2 ústavy), musia byť splnené tri základné predpoklady: a) zistenie protizákonnosti volieb, t. j. porušenie zákonov upravujúcich organizáciu a priebeh volieb, prípadne zákonov bezprostredne s nimi súvisiacich, b) príčinná súvislosť medzi zistenou protizákonnosťou volieb a navrhovateľom namietanou neplatnosťou volieb a c) intenzita protizákonnosti volieb, ktorá už spochybňuje výsledky volieb a ktorá odôvodnene vyvoláva pochybnosť o tom, či voľby a ich výsledky sú (boli) prejavom skutočnej vôle voličov.“
+
+### [Čl. 141](08-sudy-prokuratura-verejny-ochranca-prav.md)
+
+- *NS SR* [1Sžnz/5/2015](judikatura/NS-SR-1Sžnz-5-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/410dfd1b-9858-42d9-baf3-5636b369d074)) — 28. 6. 2016, rozsudok, citovaná pasáž
+  > „Takisto ústavná zásada delenia štátnej moci medzi jej troch autonómnych vykonávateľov (systematika ústavy v spojení s čl. 2 ods. 1 a 2, čl. 51 ods. 1 a „a contrario“ čl. 141 ods. 2 ústavy) neumožňuje správnym súdom zakaždým, ale iba na zákonnom podklade (najmä Piata časť Občianskeho súdneho poriadku) a veľmi výnimočne (čl. 142 ods. 1 časť vety za bodkočiarkou ústavy) zasahovať do neprávoplatne ukončených konaní pred orgánom verejnej správy; inak by suspendovali subsidiárny účinok súdnej ochrany vyplývajúci z čl. 141 ods. 2 ústavy.“
+- *NSS SR* [32D/3/2025](judikatura/NSS-SR-32D-3-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/a4444a0c-a080-4596-bc86-e8eb2eed7691)) — 28. 11. 2025, rozhodnutie, citovaná pasáž
+  > „Práve sudca je však osobou, u ktorej sa dôsledná znalosť a dodržiavanie ústavy a zákonov predpokladá, keďže je predstaviteľom súdnej moci, ktorá jediná v Slovenskej republike vykonáva súdnictvo (viď čl. 141 ods. 1 ústavy). Súdy majú pritom ústavou deklarovaný (a požadovaný) normatív - kvalitu nezávislosti a nestrannosti (tamtiež). Aplikujúc túto optiku možno potom spochybňovanie nezávislosti a nestrannosti sudcu hodnotiť ako najväčšie reputačné riziko, keďže sa prirodzene asociuje s predpokladom spreneverenia sa sudcu svojmu „najsvätejšiemu“ poslaniu, rozhodovať veci nestranne.“
 
 ### [Čl. 142](08-sudy-prokuratura-verejny-ochranca-prav.md)
 
@@ -185,6 +316,32 @@ Vyťažených bolo 44 judikatúrnych téz z 42 miestnych rozhodnutí.
   > „Sudcu možno vylúčiť z prejednávania a rozhodovania pridelenej veci len celkom výnimočne a zo skutočne závažných dôvodov, ktoré mu zjavne bránia rozhodnúť v súlade so zákonom objektívne, nezaujato a spravodlivo.“
 - *NS SR* [2TdoV/7/2016](judikatura/NS-SR-2TdoV-7-2016.md) ([plný text](https://www.nsud.sk/data/att/f71/577238.857fa5.pdf)) — 5. 4. 2017, uznesenie, citovaná pasáž
   > „Okrem toho je potrebné zdôrazniť, že ústavný príkaz, podľa ktorého sú sudcovia pri rozhodovaní viazaní aj zákonom (čl. 144 ods. 1 ústavy), sa nepochybne vzťahuje i na dodržiavanie § 391 ods. 1 Tr. por. Z tohto pohľadu potom záväzným právnym názorom najvyššieho súdu ako súdu dovolacieho je v tej istej veci viazaný nielen orgán, ktorému bola vec prikázaná, ale i sám dovolací súd, pokiaľ sa táto vec znovu stane predmetom dovolacieho konania.“
+
+### [Čl. 145](08-sudy-prokuratura-verejny-ochranca-prav.md)
+
+- *NSS SR* [31D/4/2021](judikatura/NSS-SR-31D-4-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/34b5930c-e1d3-422d-91fb-233e388cb19f)) — 26. 4. 2022, rozhodnutie, citovaná pasáž
+  > „Najvyšší správny súd tu predovšetkým pripomína, že na rozdiel od disciplinárnych senátov zriadených podľa § 119 zákona č. 385/2000 Z. z. je riadnym súdom v zmysle čl. 141 Ústavy Slovenskej republiky a jeho sudcovia sú riadnymi sudcami Slovenskej republiky ustanovení do funkcie podľa čl. 145 ústavy. Títo sudcovia sú tak podľa čl. 144 ods. 1 a 2 ústavy viazaní ústavou, ústavnými zákonmi, medzinárodnými zmluvami podľa čl. 7 ods. 5 a zákonmi; v prípade, že zistia, že medzi týmito predpismi, ktoré sa majú v prerokúvanej veci použiť, je nesúlad, môžu podať návrh ústavnému súdu.“
+
+### [Čl. 146](08-sudy-prokuratura-verejny-ochranca-prav.md)
+
+- *NSS SR* [33D/2/2021](judikatura/NSS-SR-33D-2-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/c97ff472-92d9-4a22-8d2d-7801d0d5b2d0)) — 17. 7. 2024, uznesenie, citovaná pasáž
+  > „Len čo teda u disciplinárne obvineného sudcu, voči ktorému je prerušené disciplinárne stíhanie podľa § 27 DSP, nastane dôvod predpokladaný podľa čl. 146 ods. 2 ústavy, zanikne voči nemu právomoc tunajšieho súdu vymedzená v § 3 DSP rovnako, ako by zanikla voči každému inému sudcovi. To podľa skôr citovaného právneho názoru musí viesť k zastaveniu disciplinárneho konania, a to zásadne per analogiam k § 9 ods. 1 písm. b) Trestného poriadku v spojení s § 4 DSP, teda ako v prípade osoby, ktorá je vyňatá z pôsobnosti orgánov činných v trestnom konaní.“
+
+### [Čl. 148](08-sudy-prokuratura-verejny-ochranca-prav.md)
+
+- *NSS SR* [32D/13/2021](judikatura/NSS-SR-32D-13-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/0e13a2a7-28ec-4a15-b48c-8a44efda6161)) — 7. 11. 2022, rozhodnutie, citovaná pasáž
+  > „Najvyšší správny súd chcel týmto slovným spojením iba zdôrazniť skutočnosť, že svojvoľným rozhodnutím, ktoré je v rozpore s právom je na účely disciplinárneho konania iba rozhodnutie takej intenzity, ktorá prebije ústavou garantovanú ochranu právneho názoru sudcu (čl. 148 ods. 4 Ústavy SR). Chránenie právneho názoru sudcu nie je samoúčelné, nakoľko sa ním v konečnom dôsledku chránia práva a oprávnené záujmy účastníkov konania (strán sporu).“
+- *NSS SR* [31D/10/2024](judikatura/NSS-SR-31D-10-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/b8ab3bec-2771-4fb0-93f8-8413468562e9)) — 9. 12. 2024, uznesenie, citovaná pasáž
+  > „Citovaný čl. 148 ods. 2 Ústavy predstavuje ústavnú blanketu, ktorú zákonodarca využil a dôvody dočasného pozastavenia výkonu funkcie sudcu upravil okrem iného v § 22 ods. 1 zákona o sudoch.“
+  >
+  > „Na druhej strane, cit. čl. 148 ods. 2 Ústavy ako negatívnu materiálnu podmienku dočasného pozastavenia výslovne ustanovuje, že také pozastavenie nesmie zasahovať do nezávislého výkonu súdnictva. Najvyšší správny súd si je v tejto súvislosti vedomý existencie všeobecného rizika, že výkonná moc môže za určitých okolností zneužiť svoje postavenie začatím trestných stíhaní účelovo, s cieľom dosiahnuť dočasné pozastavenie výkonu funkcie u konkrétnych sudcov. V súlade s právnym záverom uvedeným v náleze Ústavného súdu úlohou Najvyššieho správneho súdu pri rozhodovaní o dočasnom pozastavení je teda posúdiť, či samotné trestné stíhanie nie je vedené s cieľom, ktorým by bolo zamedzenie vykonávania funkcie sudcu, a tiež, či postup orgánov činných v trestnom konaní, premietajúci sa do dĺžky trestného stíhania, nie je účelový s cieľom zabrániť sudcovi vo vykonávaní funkcie.“
+
+### [Čl. 149](08-sudy-prokuratura-verejny-ochranca-prav.md)
+
+- *NS SR* [8Sžk/22/2017](judikatura/NS-SR-8Sžk-22-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/8ee5887a-a1af-452a-bce2-db31c2758243)) — 31. 5. 2018, rozsudok, citovaná pasáž
+  > „Skutočnosť, že Ústava Slovenskej republiky zaradila štátny orgán - prokuratúru do samostatnej ôsmej hlavy, nasvedčuje tomu, že tento orgán nie je orgánom verejnej správy. Predtým platný zákon o prokuratúre (zákon č. 314/1996 Zb.), ani v súčasnosti platný zákon č. 153/2001 Z. z. o prokuratúre nezveruje prokurátorom právomoc rozhodovať o právach a povinnostiach fyzických a právnických osôb v oblasti verejnej správy. Z uvedeného potom jednoznačne vyplýva, že prokuratúru nemožno považovať za orgán verejnej správy v zmysle legálnej definície obsiahnutej v Správnom poriadku, a že rozhodnutia prokurátora sú preto vylúčené z právomoci súdov v správnom súdnictve.“
+- *NS SR* [10Sžk/12/2018](judikatura/NS-SR-10Sžk-12-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/0ca95287-c5c0-4f2c-abd9-7187b1db52b5)) — 21. 8. 2019, uznesenie, citovaná pasáž
+  > „Na účely posúdenia prejednávanej veci možno v rámci širšieho ponímania štátu a verejnej správy prokuratúru spolu s ochrancom práv zaradiť v istom smere do moci súdnej, a to v zmysle výkonu prieskumnej právomoci. Podľa čl. 149 Ústavy SR ako aj § 2 zákona č. 153/2001 Z.z. je prokuratúra štátnym orgánom s osobitným postavením a jej úlohou je chrániť práva a zákonom chránené záujmy fyzických a právnických osôb a štátu.“
 
 ### [Čl. 152](09-deviata-hlava-prechodne-a-zaverecne-ustanovenia.md)
 

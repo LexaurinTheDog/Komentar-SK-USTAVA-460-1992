@@ -20,6 +20,14 @@ Odsek 2 ustanovuje, že súdnictvo sa vykonáva na všetkých stupňoch oddelene
 
 Príklad: Ak by zákon umožnil ministerstvu vydávať súdom záväzné pokyny, ako rozhodovať určitý typ sporov, porušil by čl. 141 aj čl. 144 ods. 1.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžnz/5/2015](https://obcan.justice.sk/content/public/item/410dfd1b-9858-42d9-baf3-5636b369d074) — 28. 6. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžnz-5-2015.md)
+  > „Takisto ústavná zásada delenia štátnej moci medzi jej troch autonómnych vykonávateľov (systematika ústavy v spojení s čl. 2 ods. 1 a 2, čl. 51 ods. 1 a „a contrario“ čl. 141 ods. 2 ústavy) neumožňuje správnym súdom zakaždým, ale iba na zákonnom podklade (najmä Piata časť Občianskeho súdneho poriadku) a veľmi výnimočne (čl. 142 ods. 1 časť vety za bodkočiarkou ústavy) zasahovať do neprávoplatne ukončených konaní pred orgánom verejnej správy; inak by suspendovali subsidiárny účinok súdnej ochrany vyplývajúci z čl. 141 ods. 2 ústavy.“
+  *Poznámka:* Rozhodnutie vychádza z Občianskeho súdneho poriadku; správne súdnictvo dnes upravuje Správny súdny poriadok.
+- *NSS SR* [32D/3/2025](https://obcan.justice.sk/content/public/item/a4444a0c-a080-4596-bc86-e8eb2eed7691) — 28. 11. 2025, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-3-2025.md)
+  > „Práve sudca je však osobou, u ktorej sa dôsledná znalosť a dodržiavanie ústavy a zákonov predpokladá, keďže je predstaviteľom súdnej moci, ktorá jediná v Slovenskej republike vykonáva súdnictvo (viď čl. 141 ods. 1 ústavy). Súdy majú pritom ústavou deklarovaný (a požadovaný) normatív - kvalitu nezávislosti a nestrannosti (tamtiež). Aplikujúc túto optiku možno potom spochybňovanie nezávislosti a nestrannosti sudcu hodnotiť ako najväčšie reputačné riziko, keďže sa prirodzene asociuje s predpokladom spreneverenia sa sudcu svojmu „najsvätejšiemu“ poslaniu, rozhodovať veci nestranne.“
+
 ### Čl. 141a — Súdna rada Slovenskej republiky
 
 **Znenie predpisu:**
@@ -228,6 +236,11 @@ Odseky 4 a 5 upravujú sľub sudcu do rúk prezidenta a ujatie sa funkcie jeho z
 
 Príklad: Absolvent práva vo veku 28 rokov nemôže byť vymenovaný za sudcu, aj keď spĺňa ostatné podmienky; musí dosiahnuť vek 30 rokov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/4/2021](https://obcan.justice.sk/content/public/item/34b5930c-e1d3-422d-91fb-233e388cb19f) — 26. 4. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-4-2021.md)
+  > „Najvyšší správny súd tu predovšetkým pripomína, že na rozdiel od disciplinárnych senátov zriadených podľa § 119 zákona č. 385/2000 Z. z. je riadnym súdom v zmysle čl. 141 Ústavy Slovenskej republiky a jeho sudcovia sú riadnymi sudcami Slovenskej republiky ustanovení do funkcie podľa čl. 145 ústavy. Títo sudcovia sú tak podľa čl. 144 ods. 1 a 2 ústavy viazaní ústavou, ústavnými zákonmi, medzinárodnými zmluvami podľa čl. 7 ods. 5 a zákonmi; v prípade, že zistia, že medzi týmito predpismi, ktoré sa majú v prerokúvanej veci použiť, je nesúlad, môžu podať návrh ústavnému súdu.“
+
 ### Čl. 145a
 
 **Znenie predpisu:**
@@ -261,6 +274,11 @@ Odsek 1 umožňuje sudcovi vzdať sa funkcie písomným oznámením prezidentovi
 Odsek 2 ustanovuje, že funkcia sudcu zaniká posledný deň mesiaca, v ktorom sudca dosiahol vek 67 rokov. Ide o ústavnú vekovú hranicu, ktorá je nižšia ako pri sudcoch Ústavného súdu (72 rokov podľa čl. 138 ods. 3). Prechodnú úpravu pre sudcov, ktorí túto hranicu prekročili ku dňu jej zavedenia, obsahuje čl. 154g ods. 3.
 
 Ďalšie dôvody zániku funkcie – odvolanie – upravuje čl. 147.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [33D/2/2021](https://obcan.justice.sk/content/public/item/c97ff472-92d9-4a22-8d2d-7801d0d5b2d0) — 17. 7. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-33D-2-2021.md)
+  > „Len čo teda u disciplinárne obvineného sudcu, voči ktorému je prerušené disciplinárne stíhanie podľa § 27 DSP, nastane dôvod predpokladaný podľa čl. 146 ods. 2 ústavy, zanikne voči nemu právomoc tunajšieho súdu vymedzená v § 3 DSP rovnako, ako by zanikla voči každému inému sudcovi. To podľa skôr citovaného právneho názoru musí viesť k zastaveniu disciplinárneho konania, a to zásadne per analogiam k § 9 ods. 1 písm. b) Trestného poriadku v spojení s § 4 DSP, teda ako v prípade osoby, ktorá je vyňatá z pôsobnosti orgánov činných v trestnom konaní.“
 
 ### Čl. 147
 
@@ -325,6 +343,15 @@ Odsek 5 umožňuje sudcovi podať proti rozhodnutiu o začatí trestného stíha
 
 Príklad: Sudcu, ktorý v rozsudku zaujal právny názor odlišný od ustálenej praxe, nemožno za tento názor trestne stíhať; ak by však vedome rozhodol nezákonne za úplatok, ochrana podľa odseku 4 sa na neho nevzťahuje.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/13/2021](https://obcan.justice.sk/content/public/item/0e13a2a7-28ec-4a15-b48c-8a44efda6161) — 7. 11. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-13-2021.md)
+  > „Najvyšší správny súd chcel týmto slovným spojením iba zdôrazniť skutočnosť, že svojvoľným rozhodnutím, ktoré je v rozpore s právom je na účely disciplinárneho konania iba rozhodnutie takej intenzity, ktorá prebije ústavou garantovanú ochranu právneho názoru sudcu (čl. 148 ods. 4 Ústavy SR). Chránenie právneho názoru sudcu nie je samoúčelné, nakoľko sa ním v konečnom dôsledku chránia práva a oprávnené záujmy účastníkov konania (strán sporu).“
+- *NSS SR* [31D/10/2024](https://obcan.justice.sk/content/public/item/b8ab3bec-2771-4fb0-93f8-8413468562e9) — 9. 12. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-31D-10-2024.md)
+  > „Citovaný čl. 148 ods. 2 Ústavy predstavuje ústavnú blanketu, ktorú zákonodarca využil a dôvody dočasného pozastavenia výkonu funkcie sudcu upravil okrem iného v § 22 ods. 1 zákona o sudoch.“
+  >
+  > „Na druhej strane, cit. čl. 148 ods. 2 Ústavy ako negatívnu materiálnu podmienku dočasného pozastavenia výslovne ustanovuje, že také pozastavenie nesmie zasahovať do nezávislého výkonu súdnictva. Najvyšší správny súd si je v tejto súvislosti vedomý existencie všeobecného rizika, že výkonná moc môže za určitých okolností zneužiť svoje postavenie začatím trestných stíhaní účelovo, s cieľom dosiahnuť dočasné pozastavenie výkonu funkcie u konkrétnych sudcov. V súlade s právnym záverom uvedeným v náleze Ústavného súdu úlohou Najvyššieho správneho súdu pri rozhodovaní o dočasnom pozastavení je teda posúdiť, či samotné trestné stíhanie nie je vedené s cieľom, ktorým by bolo zamedzenie vykonávania funkcie sudcu, a tiež, či postup orgánov činných v trestnom konaní, premietajúci sa do dĺžky trestného stíhania, nie je účelový s cieľom zabrániť sudcovi vo vykonávaní funkcie.“
+
 #### ÔSMA HLAVA — PROKURATÚRA SLOVENSKEJ REPUBLIKY A VEREJNÝ OCHRANCA PRÁV
 
 #### Prvý oddiel — PROKURATÚRA SLOVENSKEJ REPUBLIKY
@@ -342,6 +369,13 @@ Príklad: Sudcu, ktorý v rozsudku zaujal právny názor odlišný od ustálenej
 Ochrana sa vzťahuje na fyzické osoby, právnické osoby aj štát; prokuratúra teda nie je len orgánom štátu na presadzovanie jeho záujmov, ale aj orgánom ochrany práv jednotlivcov.
 
 Prokurátori podliehajú osobitným obmedzeniam: nesmú štrajkovať (čl. 37 ods. 4), zákon im môže obmedziť právo podnikať a politicky sa združovať (čl. 54) a ich funkcia je nezlučiteľná s poslaneckým mandátom (čl. 77 ods. 1).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžk/22/2017](https://obcan.justice.sk/content/public/item/8ee5887a-a1af-452a-bce2-db31c2758243) — 31. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžk-22-2017.md)
+  > „Skutočnosť, že Ústava Slovenskej republiky zaradila štátny orgán - prokuratúru do samostatnej ôsmej hlavy, nasvedčuje tomu, že tento orgán nie je orgánom verejnej správy. Predtým platný zákon o prokuratúre (zákon č. 314/1996 Zb.), ani v súčasnosti platný zákon č. 153/2001 Z. z. o prokuratúre nezveruje prokurátorom právomoc rozhodovať o právach a povinnostiach fyzických a právnických osôb v oblasti verejnej správy. Z uvedeného potom jednoznačne vyplýva, že prokuratúru nemožno považovať za orgán verejnej správy v zmysle legálnej definície obsiahnutej v Správnom poriadku, a že rozhodnutia prokurátora sú preto vylúčené z právomoci súdov v správnom súdnictve.“
+- *NS SR* [10Sžk/12/2018](https://obcan.justice.sk/content/public/item/0ca95287-c5c0-4f2c-abd9-7187b1db52b5) — 21. 8. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-10Sžk-12-2018.md)
+  > „Na účely posúdenia prejednávanej veci možno v rámci širšieho ponímania štátu a verejnej správy prokuratúru spolu s ochrancom práv zaradiť v istom smere do moci súdnej, a to v zmysle výkonu prieskumnej právomoci. Podľa čl. 149 Ústavy SR ako aj § 2 zákona č. 153/2001 Z.z. je prokuratúra štátnym orgánom s osobitným postavením a jej úlohou je chrániť práva a zákonom chránené záujmy fyzických a právnických osôb a štátu.“
 
 ### Čl. 150
 

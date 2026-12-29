@@ -527,3 +527,15 @@ Ministerstvá a iné orgány štátnej správy môžu na základe zákonov a v i
 Ide o tzv. delegovanú normotvorbu. Ak ministerstvo vydá predpis bez zákonného splnomocnenia alebo prekročí jeho rámec, predpis je v rozpore s ústavou; o jeho súlade rozhoduje Ústavný súd (čl. 125 ods. 1 písm. b)).
 
 Príklad: Ak zákon splnomocní ministerstvo vydať vyhlášku o vzore tlačiva, ministerstvo nemôže v tejto vyhláške ustanoviť aj nové povinnosti pre žiadateľov, ktoré zákon nepredpokladá.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Sžo/23/2014](https://obcan.justice.sk/content/public/item/32e9cc3b-91e5-4b0f-9b03-e162b0188036) — 25. 2. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžo-23-2014.md)
+  > „Z toho, že právny predpis neupravuje možnosť upraviť podrobnosti týkajúce sa účasti vo výberovom konaní, nemožno bez všetkého určiť vôľu zákonodarcu, aby žalovaný upravoval podmienky výberového konania vlastnou normatívnou činnosťou.“
+  >
+  > „Je potrebné mať na zreteli aj čl. 123 Ústavy SR a priznávať orgánom verejnej moci toto oprávnenie len na základe výslovného zákonného zmocnenia. Opačný postup nemožno považovať, v záujme zachovania podmienok právneho štátu a právnej istoty adresátov takýchto podzákonných noriem, a nakoniec aj orgánov verejnej moci, za žiaduci.“
+- *NSS SR* [1Stk/2/2025](https://obcan.justice.sk/content/public/item/119dfa01-2e43-4e0c-89fd-171e96ab0243) — 23. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Stk-2-2025.md)
+  > „Pokiaľ Slovenská republika je právnym štátom, je zásadne povinnosťou každého dodržiavať povinnosti stanovené v zmysle čl. 13 ods. 1 Ústavy, teda aj povinnosti, ktoré vyplývajú z podzákonného právneho predpisu vydaného na základe zákona.“
+  >
+  > „Je preto dôležité, aby pri vydávaní podzákonných právnych predpisov vždy existovalo zákonné splnomocnenie (porov. už citovaný čl. 123 Ústavy), pričom pri vyššie uvedených vyhláškach to bol, už uvedený, § 48 ods. 4 zákona o ochrane verejného zdravia.“
+  *Poznámka:* Kasačný súd tu cituje svoje skoršie rozhodnutie sp. zn. 31D/7/2022.

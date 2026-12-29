@@ -298,6 +298,15 @@ Odlišuje sa teda prehliadka (trestné konanie, súdny príkaz) od iných zásah
 
 Príklad: Daňový úrad potrebuje skontrolovať sklad tovaru, ktorý podnikateľ prevádzkuje v časti svojho rodinného domu. Ak to zákon upravuje, je takýto vstup prípustný podľa odseku 3 druhej vety, pretože obydlie sa používa aj na podnikanie; na obytnú časť domu bez súvislosti s podnikaním by sa však táto výnimka nevzťahovala.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Stk/4/2023](https://obcan.justice.sk/content/public/item/15014344-b01c-41f5-8ec6-79eb6d103f68) — 30. 10. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Stk-4-2023.md)
+  > „Kasačný súd na tomto mieste predovšetkým uvádza, že prevádzkareň podnikateľského subjektu nemožno podriadiť pod pojem „obydlie“ tak, ako je definované v čl. 21 Ústavy Slovenskej republiky v účinnom znení (ďalej len „Ústava“), a nemožno na ňu vztiahnuť ochranu zaručenú čl. 21 Ústavy. Z čl. 21 ods. 3 Ústavy jasne vyplýva, že „obydlím“ sa podľa toho článku nerozumejú obchodné priestory podnikateľských subjektov. Obydlie je užší pojem ako súkromie.“
+- *NSS SR* [5Stk/4/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 4. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Stk-4-2021.md)
+  > „Pritom pojem obydlie podľa čl. 21 ods. 1 Ústavy SR je potrebné vykladať v zhode s judikatúrou Európskeho súdu pre ľudské práva vzťahujúcou sa na čl. 8 Dohovoru o ochrane ľudských práv a základných slobôd (uznesenie Ústavného súdu zo 7. augusta 2018 sp.zn. III. ÚS 291/2018, bod 41). Podľa tejto judikatúry sa vyžaduje dostatočné a trvajúce prepojenie s daným miestom (napr. vec Winterstein a ďalší v. Francúzsko, č. sťažnosti 27013/07, rozsudok zo 17.10.2013, bod 141 a tam citovaná judikatúra).“
+  >
+  > „Európsky súd pre ľudské práva vyslovene uviedol, že sa pojem obydlie nevzťahuje na majetok, ktorý slúži primárne na chov zvierat (vec Leveau a Fillon v. Francúzsko, č. sťažnosti 63512/00 a 63513/00, rozhodnutie zo 06.09.2005).“
+
 ### Čl. 22
 
 **Znenie predpisu:**
@@ -315,6 +324,13 @@ Odsek 2 konkretizuje zákaz: nikto nesmie porušiť listové tajomstvo ani tajom
 Zákaz je adresovaný komukoľvek („nikto“), teda štátu aj súkromným osobám. Zákonné výnimky (napr. odpočúvanie v trestnom konaní) musia spĺňať požiadavky čl. 13 ods. 2 až 4, najmä podmienku nevyhnutnosti a sledovania ustanoveného cieľa.
 
 Príklad: Zamestnávateľ, ktorý bez právneho základu otvára súkromnú poštu doručenú zamestnancovi na adresu pracoviska, porušuje tajomstvo písomností podľa čl. 22 ods. 2, aj keď ide o zásielku doručenú do jeho prevádzky.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Tdo/42/2019](https://www.nsud.sk/data/att/0d3/517191.1a8f7b.pdf) — 18. 12. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Tdo-42-2019.md)
+  > „Súčasťou základného práva na súkromie podľa čl. 22 Ústavy a čl. 13 Listiny je aj právo na ochranu informácií prenášaných prostredníctvom sietí rôznych telekomunikačných operátorov, pričom použitím gramatického (jazykového) výkladu týchto právnych noriem je táto skutočnosť nepochybná.“
+  >
+  > „Podľa názoru Najvyššieho súdu Slovenskej republiky teda samotná skutočnosť, že príkaz na odpočúvanie a záznam telekomunikačnej činnosti neobsahuje odôvodnenie, resp. jeho odôvodnenie je po obsahovej stránke nedostatočné, nemusí mať za každých okolností ten následok, že dôkaz získaný na základe takéhoto príkazu je po podaní obžaloby v súdnom konaní nepoužiteľný. Z nálezov Ústavného súdu Slovenskej republiky (napr. I. ÚS 274/2005, I. ÚS 117/2007, III. ÚS 80/2008, II. ÚS 28/2009, IV. ÚS 121/2009 a ďalšie) v podstate vyplýva, že ak príkaz na zaznamenávanie telekomunikačnej činnosti nie je dostatočne odôvodnený, spravidla pôjde o porušenie čl. 22 ods. 1, ods. 2 Ústavy Slovenskej republiky a čl. 8 ods. 2 Európskeho dohovoru o ľudských právach, avšak v prípade, že skutočnosti uvedené v obžalobe sú podporené aj inými zákonnými dôkazmi, takéto dôkazy získané na základe predmetných odposluchov je možné použiť ako usvedčujúci dôkaz.“
 
 ### Čl. 23
 
@@ -341,6 +357,13 @@ Odsek 4 priznáva **občanovi** právo na slobodný vstup na územie Slovenskej 
 Odsek 5 pripúšťa vyhostenie **cudzinca** iba v prípadoch ustanovených zákonom. Ide o výhradu zákona, nie o zákaz vyhostenia; zákon musí rešpektovať ostatné ustanovenia ústavy (napr. čl. 16 ods. 2, ak by cudzincovi po vyhostení hrozilo mučenie).
 
 Príklad: Opatrenie, ktorým by sa na základe zákona z dôvodu ochrany verejného zdravia dočasne obmedzil pohyb osôb v určitom okrese, je podľa odseku 3 prípustné, ak je nevyhnutné a primerané; občan, ktorý sa vracia zo zahraničia, však nemôže byť zbavený práva vstúpiť na územie štátu (odsek 4).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [11Svp/22/2022](https://obcan.justice.sk/content/public/item/6f617029-af10-4838-99eb-58f604647d75) — 25. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-11Svp-22-2022.md)
+  > „Úvodom Najvyšší správny súd Slovenskej republiky uvádza, že právo na slobodný výber miesta pobytu fyzickej osoby (sloboda pobytu) je ústavou zaručené základné právo (čl. 23 ods.1 ústavy). Obmedziť túto slobodu je možné iba zákonom, ak je to nevyhnutné pre bezpečnosť štátu, udržanie verejného poriadku, ochranu zdravia alebo ochranu práv a slobôd iných a na vymedzených územiach aj v záujme ochrany prírody ( čl. 23 ústavy).“
+  >
+  > „Avšak ani povinnosť občana mať formálne evidovaný svoj jeden trvalý pobyt a samotné hlásenie trvalého pobytu v určitom mieste nelimituje občana v slobodnom výbere miesta jeho zdržiavania sa a … pobytu. Ohlásenie trvalého pobytu má evidenčný charakter.“
 
 ### Čl. 24
 
@@ -510,6 +533,17 @@ Odsek 3 určuje princípy volebného práva: **všeobecnosť** (právo voliť ma
 Odsek 4 zaručuje občanom rovnaký prístup k voleným a iným verejným funkciám. Zákon môže ustanoviť predpoklady na výkon funkcie (napr. vek, bezúhonnosť), musia však byť rovnaké pre všetkých a odôvodnené povahou funkcie.
 
 Príklad: Cudzinec s trvalým pobytom v obci môže kandidovať za poslanca obecného zastupiteľstva, nemôže však voliť ani byť volený do Národnej rady Slovenskej republiky.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [12Svp/5/2022](https://obcan.justice.sk/content/public/item/5d22b0c9-bc5f-4c0d-903b-e418025d07f7) — 19. 12. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-12Svp-5-2022.md)
+  > „Podstatou ochrany ústavnosti vo volebných veciach je ochrana základných práv zaručených v čl. 30 Ústavy Slovenskej republiky (ďalej aj len „Ústava“), t. j. predovšetkým aktívneho a pasívneho volebného práva. Ústava garantuje všetkým oprávneným voličom právo voliť svojich zástupcov do voľbami kreovaných orgánov verejnej moci (aktívne volebné právo), t. j. rozhodovať o personálnom, resp. politickom zložení nimi volených orgánov verejnej moci (čl. 30 ods. 1 Ústavy), pričom garantuje tiež všeobecnosť, rovnosť a priamosť volebného práva, ako aj jeho vykonanie tajným hlasovaním (čl. 30 ods. 3 Ústavy).“
+- *NS SR* [4Sžk/7/2018](https://obcan.justice.sk/content/public/item/1ebcb850-43ba-4f5e-918a-2c003b814962) — 5. 11. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Sžk-7-2018.md)
+  > „Kasačný súd sa v tejto súvislosti stotožňuje s tvrdením sťažovateľov, že právo vykonávať mandát zvoleného člena akademického senátu je verejným subjektívnym právom, ktoré je v rovine zákonnej garantované § 23 ods. 2 písm. f/ v spojení s § 26 ods. 2 zákona o vysokých školách a je vyústením všeobecného ústavne garantovaného práva zakotveného v článku 30 Ústavy SR, ktoré zabezpečuje občanom právo podieľať sa na verejnej správe výkonom aktívneho alebo pasívneho volebného práva.“
+- *NSS SR* [11Svp/18/2022](https://obcan.justice.sk/content/public/item/292bd41b-d83e-4f26-965d-e5b2c6f099db) — 25. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-11Svp-18-2022.md)
+  > „Ústavné práva občanov plynúce z čl. 30 ods. 1, 3 ústavy a ústavne zakotvená koncepcia … plynúca z čl. 64a v spojení s čl. 67 a čl. 69 ods. 3 ústavy a následne aj z ustanovení ďalších zákonov zahŕňa požiadavku, aby personálne obsadenie orgánov obce bolo výsledkom vôle fyzických osôb, ktoré majú k obci ako jednotke územnej samosprávy právne relevantný vzťah spočívajúci v trvalom pobyte na jej území.“
+  >
+  > „Najvyšší správny súd ustálil záver, že povaha zisteného porušenia volebného práva neumožňuje v prejednávanej veci presne kvantifikovať jeho vplyv na výsledky volieb, pretože vzhľadom na čl. 30 ods. 3 ústavy (a teda tajnosť hlasovania) nemožno prihliadať na to, že voliči ktorí spoločne volili boli rodinní príslušníci a teda volili rovnako.“
 
 ### Čl. 31
 

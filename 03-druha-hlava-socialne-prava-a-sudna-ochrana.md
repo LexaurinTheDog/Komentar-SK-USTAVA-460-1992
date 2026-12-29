@@ -117,6 +117,11 @@ Podľa čl. 51 ods. 1 sa práv z čl. 36 možno domáhať len v medziach vykoná
 
 Príklad: Ak by zákon úplne zrušil inštitút platenej dovolenky, bol by v rozpore s čl. 36 ods. 1 písm. f), hoci samotnú výmeru dovolenky ústava neurčuje.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/76/2025](https://obcan.justice.sk/content/public/item/8df24188-940f-428c-a940-7933bc4fdf4b) — 25. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-76-2025.md)
+  > „Základné právo na ochranu pred svojvoľným prepúšťaním zo zamestnania, garantované čl. 36 písm. b) Ústavy Slovenskej republiky, nemožno vykladať ako garanciu nemennosti existujúceho pracovného alebo obdobného pracovnoprávneho vzťahu, ani ako absolútny zákaz jeho zmeny či skončenia. Uvedené právo znamená ochranu pred arbitrárnym, teda právne neodôvodneným a zákonom nepodloženým skončením pracovného pomeru. Nezakladá však nárok na zachovanie určitého statusu bez ohľadu na zákonné podmienky a limity, ktoré pre zamestnávateľa vyplývajú z ústavného a zákonného rámca.“
+
 ### Čl. 37
 
 **Znenie predpisu:**
@@ -249,6 +254,15 @@ Podľa čl. 51 ods. 1 sa práva z čl. 40 možno domáhať len v medziach vykon�
 
 Príklad: Ak zákon ustanoví, že určitý nadštandardný výkon (napr. kozmetický zákrok bez zdravotnej indikácie) sa z poistenia nehradí, nie je to v rozpore s čl. 40, keďže rozsah bezplatnej starostlivosti určuje zákon.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/12/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 25. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Svk-12-2025.md)
+  > „Bez ohľadu na to, či je alebo nie je vykonávanie resocializácie podľa zákona o sociálnoprávnej ochrane detí činnosťou spadajúcou pod ochranu podľa článku 40 ústavy, právo na ochranu zdravia v zmysle článku 40 ústavy (či už ide o prvú alebo druhú vetu tohto článku) sa ako sociálne právo realizuje konkrétnymi všeobecne záväznými právnymi predpismi v zmysle článku 51 ods. 1 ústavy a je potrebné požadovať, aby ochrana tohto záujmu žalobcu vyplývala z konkrétneho právneho predpisu nižšej právnej sily. Samotné poukazovanie na článok 40 ústavy je nepostačujúce, keďže pri individuálnom uplatňovaní ochrany základných práv má svoju relevanciu článok 51 ods. 1 ústavy, ktorým sa realizuje pozitívny záväzok štátu prijať právnu úpravu realizujúcu konkrétne sociálne právo.“
+- *NS SR* [7Cdo/19/2024](https://obcan.justice.sk/content/public/item/e10630f7-4c65-4b0d-bcbd-75773d04787b) — 26. 2. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-19-2024.md)
+  > „Pokiaľ žalobkyňa poukazovala na právo občana na bezplatnú zdravotnú starostlivosť odvolací súd správne uviedol, že toto právo je podmienené existenciou zdravotného poistenia, ktorého podmienky realizácie ustanovuje zákon. Realizácia tohto ústavného práva sa teda deje v zákonom upravenom režime verejného zdravotného poistenia, pričom z článku 40 Ústavy SR, ako sa to snaží celkom nesprávne a účelovo interpretovať žalobkyňa, nie je možné vyvodiť ničím neobmedzené právo občana na poskytnutie bezplatnej zdravotnej starostlivosti u ľubovoľného poskytovateľa zdravotnej starostlivosti, ani ničím neobmedzené právo poskytovateľa zdravotnej starostlivosti dostávať úhrady za poskytnutie zdravotnej starostlivosti mimo zákonného režimu verejného zdravotného poistenia. Článok 40 Ústavy SR sa priamo netýka poskytovateľa zdravotnej starostlivosti, ani z neho nevyplýva povinnosť poskytovateľa zdravotnej starostlivosti poskytovať pacientom, ktorí sú verejne zdravotne poistení, bezplatnú zdravotnú starostlivosť, bez splnenia iných zákonných podmienok.“
+  >
+  > „Poistenci zdravotných poisťovní nemajú teda právo na úhradu z verejného zdravotného poistenia takej zdravotnej starostlivosti, ktorá nebola neodkladná.“
+
 ### Čl. 41
 
 **Znenie predpisu:**
@@ -290,6 +304,12 @@ Odsek 7 viaže výchovu a vzdelávanie detí v oblasti formovania intímneho ži
 Odsek 8 priznáva rodičom, ktorí sa starajú o deti, právo na pomoc štátu. Odsek 9 odkazuje podrobnosti na zákon a podľa čl. 51 ods. 1 sa práv z čl. 41 možno domáhať len v medziach vykonávacích zákonov.
 
 Príklad: Orgán sociálnoprávnej ochrany nemôže sám, bez rozhodnutia súdu, odobrať dieťa rodičom proti ich vôli; takéto opatrenie môže podľa odseku 6 nariadiť iba súd na základe zákona.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1CdoR/13/2024](https://obcan.justice.sk/content/public/item/64b20f1b-1fa6-4855-9df7-13ac65df2eb0) — 26. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1CdoR-13-2024.md)
+  > „Sú to práve rodičia, ktorí majú rodičovskú zodpovednosť v plnom rozsahu, zodpovedajú za vývoj a výchovu dieťaťa a práve právo rodičov vykonávať starostlivosť o dieťa a vychovávať ho je ústavne chránené (čl. 32 ods. 4 Listiny základných práv a slobôd, čl. 41 ods. 1 Ústavy Slovenskej republiky). Rodičia sú teda oprávnení, ale zároveň aj povinní vytvárať dieťaťu zdravé výchovné prostredie, sami zodpovedajú za vhodnosť použitia výchovných metód ako aj to, s kým dieťa prichádza do styku a kto ho ovplyvňuje.“
+  *Poznámka:* Právo rodičov na starostlivosť o deti a ich výchovu výslovne upravuje v aktuálnom znení čl. 41 ods. 6 ústavy.
 
 ### Čl. 42
 
@@ -369,6 +389,18 @@ Odsek 6 odkazuje podrobnosti na zákon.
 
 Príklad: Ak zákon určí limit znečistenia vodného toku, prevádzkovateľ, ktorý tento limit prekročí, porušuje nielen zákon, ale aj ústavný zákaz podľa čl. 44 ods. 3.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/7/2021](https://obcan.justice.sk/content/public/item/12742eae-e0bf-430d-8a00-979596e3eb36) — 30. 6. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Svk-7-2021.md)
+  > „So žalobcami síce možno súhlasiť, že základné právo na priaznivé životné prostredie zaručené v čl. 44 ods. 1 ústavy patrí „každému“, no podľa čl. 51 ods. 1 ústavy sa tohto práva možno domáhať len v medziach zákonov, ktoré ho vykonávajú. Je tak vecou zákonodarcu, aby v konkrétnom prípade ustanovil procesné možnosti a formy, v akých môžu jednotlivci toto ústavné právo realizovať (tak už cit. uznesenie sp. zn. III. ÚS 201/07, ale v tomto zmysle aj uznesenie sp. zn. III. ÚS 505/2015). Z cit. čl. 44 ods. 1 ústavy okrem toho vyplýva pozitívny záväzok štátu chrániť životné prostredie, ktorý sa prejavuje napríklad priznaním procesných práv združeniam a subjektom chrániacim životné prostredie v prospech verejného záujmu“
+- *NSS SR* [2Sžk/22/2020](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sžk-22-2020.md)
+  > „K uvedenej námietke považuje Najvyšší správny súd SR za dôležité zdôrazniť, skutočnosťou zostáva, že životné prostredie je jednou z najvyšších hodnôt, ktorú je potrebné účinne chrániť nielen v záujme jednotlivcov, ale aj v záujme celého ľudstva.“
+  >
+  > „Ochrana životného prostredia je ústavným imperatívom zakotveným nielen v čl. 44 Ústavy, ale aj v jednotlivých zákonoch vykonávajúcich na základe čl. 51 ods. 1 Ústavy túto požiadavku v konkrétnych právnych odvetviach pre jednotlivcov a pre štátne orgány“
+  >
+  > „Najvyšší správny súd SR nevidel dôvod, aby sa odklonil od definícií pojmu životného prostredia tak, ako boli postupným vymedzovaním jeho obsahu vyprecizované judikatúrou Najvyššieho súdu SR“
+  *Poznámka:* Druhá pasáž je citátom z rozsudku NS SR sp. zn. 1Sžp/1/2010, ktorý si NSS SR osvojil.
+
 ### Čl. 45
 
 **Znenie predpisu:**
@@ -382,6 +414,11 @@ Ide o osobitné informačné právo, ktoré dopĺňa všeobecné právo na infor
 Podľa čl. 51 ods. 1 sa práva z čl. 45 možno domáhať len v medziach vykonávacích zákonov. Právo na environmentálne informácie je pritom predpokladom účinného výkonu práva na priaznivé životné prostredie (čl. 44 ods. 1) – bez informácií si jednotlivec nemôže svoje právo účinne chrániť.
 
 Príklad: Obyvatelia obce v blízkosti priemyselného podniku majú právo dozvedieť sa od príslušného orgánu výsledky meraní znečistenia ovzdušia v okolí podniku, a to bez zbytočného odkladu po ich získaní.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Sžo/84/2014](https://obcan.justice.sk/content/public/item/b0609f3f-fa57-4d7c-a18a-258f1470a01e) — 29. 2. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Sžo-84-2014.md)
+  > „Ako vyplýva z rozhodnutia Ústavného súdu SR PL. ÚS 26/01 ani zákon však nemôže vylúčiť preskúmanie rozhodnutí, ktoré sa týkajú základných práv a slobôd garantovaných ústavou alebo medzinárodnými zmluvami, ktorými je Slovenská republika viazaná a ktoré boli vyhlásené spôsobom ustanoveným zákonom (čl. 7 ústavy). Podľa názoru senátu odvolacieho súdu, rozhodnutie zo zisťovacieho konania sa dotýka základného ústavného práva na priaznivé životné prostredie podľa čl. 44 Ústavy SR, ako aj základného ústavného práva na včasné a úplné informácie o životnom prostredí podľa čl. 45 ústavy.“
 
 #### Siedmy oddiel — PRÁVO NA SÚDNU A INÚ PRÁVNU OCHRANU
 
@@ -494,6 +531,13 @@ Z ustanovenia vyplývajú viaceré požiadavky. Trestné činy a tresty môže u
 Ustanovenie úzko súvisí s čl. 50 ods. 6, ktorý upravuje časovú pôsobnosť trestných zákonov (zákaz retroaktivity v neprospech páchateľa), a s čl. 50 ods. 1, podľa ktorého o vine a treste rozhoduje len súd.
 
 Príklad: Ak by ministerstvo vyhláškou určilo, že určité konanie sa trestá odňatím slobody, išlo by o porušenie čl. 49, keďže trestné činy a tresty môže ustanoviť iba zákon.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Asan/27/2019](https://obcan.justice.sk/content/public/item/9b2174c7-7d2c-4c63-b5c1-e20e684f340a) — 20. 1. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Asan-27-2019.md)
+  > „Označený článok je ústavným princípom, ktorý umožňuje len zákonodarcovi, aby ustanovil, ktoré konanie je trestným činom a aký trest, prípadne ujmy na právach alebo majetku možno uložiť za jeho spáchanie. Z tohto princípu vyplýva subjektívne právo osoby, aby mohla byť trestne postihnutá spôsobom ustanoveným zákonodarcom len za konanie, ktoré ustanoví ako trestný čin iba zákonodarca.“
+- *NS SR* [7Sžo/1/2018](https://obcan.justice.sk/content/public/item/5b2f5cbc-df0c-4790-9735-33373e48d4c8) — 20. 2. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžo-1-2018.md)
+  > „Z uvedených dôvodov odvolací súd v preskúmavanej veci, vychádzajúc z naznačených postupov a záverov z nich plynúcich, ktoré konštatoval Ústavný súd Slovenskej republiky v citovanom náleze, ustálil, že v danom prípade krajský súd náležite preskúmal žalobou napadnuté rozhodnutie žalovaného správneho orgánu a na základe skutkových okolností v súlade s právnou úpravou, ktorú citoval a po správnom uvážení dospel k správnemu záveru, keď konštatoval, že žalovaný vychádzal pri vydaní napadnutého rozhodnutia z nesprávneho právneho posúdenia veci, keďže v prejednávanej veci sa jedná o správny delikt, t.j. v zmysle ustálenej judikatúry správnych súdov vec trestného charakteru a v zmysle čl. 49 Ústavy SR len zákonodarcovi prislúcha, aby definoval znaky konania, za ktoré bude možné uložiť sankciu, či už v trestnom alebo administratívnom konaní, a preto orgánom verejnej správy, a teda ani žalovanému vlastným výkladom alebo praxou neprináleží dopĺňať ktorýkoľvek zo znakov skutkovej podstaty, pričom takýto postup je potrebné považovať za rozporný s čl. 2 ods. 2 Ústavy SR.“
 
 ### Čl. 50
 

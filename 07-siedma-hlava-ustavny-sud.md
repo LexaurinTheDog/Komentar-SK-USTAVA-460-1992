@@ -16,6 +16,11 @@ Ustanovenie obsahuje tri charakteristiky. Ústavný súd je **súdnym orgánom**
 
 Ústavný súd stojí mimo sústavy všeobecných súdov a nie je im nadriadený v inštančnom zmysle. Do ich rozhodovania však zasahuje prostredníctvom sťažností podľa čl. 127, ktorými môže zrušiť ich rozhodnutia, ak porušujú základné práva. Jednotlivé právomoci Ústavného súdu upravujú čl. 125 až 129a.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Sžr/19/2017](https://www.nsud.sk/data/att/507/646438.82122c.pdf) — 24. 1. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sžr-19-2017.md)
+  > „Odvolací súd poukazuje na to, že pokiaľ ide o limity zásahu ústavného súdu do výkonu právomocí všeobecných súdov, ústavný súd netvorí súčasť systému všeobecných súdov, ale je nezávislým súdnym orgánom ochrany ústavnosti (čl. 124 ústavy). Jeho úlohou nie je zastupovať všeobecné súdy, ktorým predovšetkým prislúcha interpretácia a aplikácia zákonov. Ústavný súd nie je zásadne oprávnený preskúmavať a posudzovať právne názory všeobecného súdu, ktoré ho pri výklade a uplatňovaní zákonov viedli k rozhodnutiu, ani preskúmavať, či v konaní pred všeobecnými súdmi bol náležite zistený skutkový stav a aké skutkové a právne závery zo skutkového stavu všeobecný súd vyvodil.“
+
 ### Čl. 125
 
 **Znenie predpisu:**
@@ -232,6 +237,16 @@ Odsek 7 ustanovuje záväznosť rozhodnutí podľa odsekov 1 až 6 pre orgány v
 Kto môže návrh podať, ustanoví zákon (čl. 130 ods. 2). O veciach podľa odsekov 2 až 6 rozhoduje plénum (čl. 131 ods. 1).
 
 Príklad: Ak kandidát na prezidenta tvrdí, že vo voľbách došlo k hromadnému falšovaniu hlasov, môže podať návrh na Ústavný súd podľa čl. 129 ods. 2, ak mu to zákon umožňuje.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/44/2022](https://obcan.justice.sk/content/public/item/9e8d999f-e603-4abf-aa81-25cc991ed58d) — 19. 12. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Svk-44-2022.md)
+  > „V prípade uznesení vlády vydaných na základe čl. 5 ods. 2 ústavného zákona č. 227/2002 Z.z. o bezpečnosti štátu, môže ich preskúmať iba ústavný súd v konaní o tom, či rozhodnutie o vyhlásení výnimočného stavu alebo núdzového stavu a na toto rozhodnutie nadväzujúce ďalšie rozhodnutia boli vydané v súlade s ústavou alebo s ústavným zákonom (čl. 129 ods. 6 ústavy).“
+  >
+  > „Pre úplnosť kasačný súd dodáva, že v prípade uznesení vlády SR napadnutých sťažovateľkou, vydaných na základe čl. 5 ods. 2 ústavného zákona č. 227/2002 Z.z. o bezpečnosti štátu, v konaní podľa čl. 129 ods. 6 ústavy súd nie je procesne legitimovaným subjektom na podanie návrhu na začatie konania (§ 189 zákona č. 314/2018 Z.z.).“
+- *NSS SR* [13Svp/22/2022](https://obcan.justice.sk/content/public/item/5e12343e-1a47-4de6-8519-c60b08531282) — 7. 2. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-13Svp-22-2022.md)
+  > „Z judikatúry ústavného súdu (PL. ÚS 118/07, PL. ÚS 11/2011, PL. ÚS 17/2015) ďalej vyplýva, že na to, aby ústavný súd vyhovel návrhu vo volebnej veci (podľa čl. 129 ods. 2 ústavy), musia byť splnené tri základné predpoklady: a) zistenie protizákonnosti volieb, t. j. porušenie zákonov upravujúcich organizáciu a priebeh volieb, prípadne zákonov bezprostredne s nimi súvisiacich, b) príčinná súvislosť medzi zistenou protizákonnosťou volieb a navrhovateľom namietanou neplatnosťou volieb a c) intenzita protizákonnosti volieb, ktorá už spochybňuje výsledky volieb a ktorá odôvodnene vyvoláva pochybnosť o tom, či voľby a ich výsledky sú (boli) prejavom skutočnej vôle voličov.“
+  *Poznámka:* NSS SR tieto kritériá uplatňuje vo volebných veciach orgánov územnej samosprávy, ktoré od 1. 1. 2021 patria správnemu súdnictvu; čl. 129 ods. 2 sa dnes týka len volieb prezidenta, do NR SR a do Európskeho parlamentu.
 
 ### Čl. 129a
 
