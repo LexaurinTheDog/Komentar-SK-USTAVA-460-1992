@@ -65,6 +65,11 @@ Odsek 3 ponecháva predsedu Najvyššieho súdu a generálneho prokurátora vo f
 
 Ustanovenie dnes má historický význam. Zachováva však doklad o tom, že ústava nadviazala na existujúce orgány bez prerušenia ich činnosti, čo bolo podmienkou plynulého prechodu k samostatnej štátnosti.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [9Sk/27/2020](https://obcan.justice.sk/content/public/item/6343af12-8277-4a71-9bdf-412c87ce4316) — 30. 11. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-9Sk-27-2020.md)
+  > „Podobnú formuláciu používa napr. aj čl. 154 ods. 2 a 4 ústavy, podľa ktorých sa vláda a sudcovia ustanovení do funkcie podľa doterajších predpisov považujú za vládu a sudcov podľa ústavy. Nikdy pritom nebolo relevantných pochybností, že týmto ustanovením sa dovtedajšia vláda a dovtedajší sudcovia stali vládou a sudcami v zmysle ústavy, nielen sa za nich „považovali“.“
+
 ### Čl. 154a
 
 **Znenie predpisu:**

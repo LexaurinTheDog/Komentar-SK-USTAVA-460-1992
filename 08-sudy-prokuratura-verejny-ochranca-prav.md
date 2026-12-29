@@ -100,6 +100,14 @@ Príklad: Ak by zákon umožnil ministerstvu vydávať súdom záväzné pokyny,
 
 Príklad: Ak Súdna rada pri preverovaní kandidáta na sudcu zistí skutočnosti spochybňujúce jeho bezúhonnosť, prijme stanovisko, že nespĺňa predpoklady sudcovskej spôsobilosti, a nenavrhne ho prezidentovi na vymenovanie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31Dz/8/2022](https://obcan.justice.sk/content/public/item/19510657-e283-4dd9-ae66-0086358be627) — 31. 5. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-31Dz-8-2022.md)
+  > „V zmysle čl. 141a ods. 1 Ústavy Súdna rada je ústavným orgánom sudcovskej legitimity. Právomoc Súdnej rady, ktorú jej zveril ústavodarca v čl. 141a ods. 6 Ústavy nie je možné stotožňovať s oprávnením jej predsedu, ktorý tvorí len jednu osemnástinu jej celkového zloženia. Predseda Súdnej rady tak sám samostatne voči sudcom disciplinárneho súdu nemá žiadnu konkrétnu právomoc, okrem … právomoci podať disciplinárny návrh podľa § 15 písm. b) disciplinárneho súdneho poriadku.“
+- *NSS SR* [5Snz/1/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 23. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Snz-1-2024.md)
+  > „Súdna rada Slovenskej republiky je ústavný orgán sudcovskej legitimity (čl. 141a ods. 1 Ústavy SR). Pokiaľ členka súdnej rady, ktorá je sudkyňou vykonáva pôsobnosť v rámci súdnej rady nejde o výkon súdnictva, ale o nezávislý výkon pôsobnosti ústavného činiteľa.“
+  *Poznámka:* Ide o citát z uznesenia NS SR sp. zn. 8Nc/1/2024, s ktorým sa Najvyšší správny súd výslovne stotožnil.
+
 ### Čl. 141b
 
 **Znenie predpisu:**

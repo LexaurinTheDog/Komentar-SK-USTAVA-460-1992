@@ -98,6 +98,14 @@ Odsek 2 obsahuje ústavný zákaz prepravy vody odobratej z vodných útvarov na
 
 Príklad: Podnik, ktorý by chcel odvádzať vodu zo slovenskej rieky potrubím do susedného štátu na priemyselné účely, by porušil čl. 4 ods. 2; naproti tomu vývoz minerálnej vody naplnenej do fliaš v slovenskom závode je výslovne dovolený.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sžk/31/2019](https://obcan.justice.sk/content/public/item/c274009d-a11c-47fa-bc73-10ac57981467) — 16. 12. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sžk-31-2019.md)
+  > „Uvedená formulácia v spojení s § 41a ods. 1 písm. a) Zákona o banskej činnosti (upravujúcim účel vyvlastnenia v predmetnom prípade) vyjadruje, že ak je daný účel vyvlastnenia, t. j. dobývanie ložiska vyhradených nerastov, musí sa ešte preukázať, že táto činnosť je vo verejnom záujme, pričom uvedené ustanovenie nemožno (a to ani s odkazom na ciele deklarované v druhej vete článku 4 ods. 1 Ústavy) vykladať tak, že verejný záujem je už zákonom daný, a teda, že ho už v rámci vyvlastňovacieho konania preukazovať netreba.“
+- *NS SR* [8Sžk/23/2018](https://obcan.justice.sk/content/public/item/71a754f7-7389-40ee-975e-2b7f8469d3b7) — 20. 2. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžk-23-2018.md)
+  > „Správne orgány, ako aj správny súd postupovali v súlade so slovenskými právnymi predpismi a slovenskou právnou teóriou, keď v predmetnej veci už aplikovali novú právnu úpravu v zmysle čl. 4 ods. 2 Ústavy Slovenskej republiky, ktorá stanovila zákaz vývozu odobratej vody z vodných útvarov na území SR cez štátnu hranicu SR formou prepravy dopravnými prostriedkami alebo potrubím.“
+  *Poznámka:* Kasačný súd tu aplikoval zákaz prepravy vody podľa čl. 4 ods. 2 na žiadosť o prepravu prírodnej minerálnej vody potrubím do zahraničia; aktuálne znenie výslovne vyníma prírodnú minerálnu vodu balenú do spotrebiteľských obalov na území SR.
+
 ### Čl. 5
 
 **Znenie predpisu:**
@@ -111,6 +119,13 @@ Príklad: Podnik, ktorý by chcel odvádzať vodu zo slovenskej rieky potrubím 
 Odsek 2 predstavuje ústavnú záruku: nikomu nemožno odňať štátne občianstvo Slovenskej republiky proti jeho vôli. Rozhodujúce je slovo „odňať“, ktoré označuje jednostranný úkon štátu. Zákaz sa vzťahuje na akékoľvek rozhodnutie orgánu verejnej moci, ktorým by občan prišiel o občianstvo bez svojho súhlasu, napríklad ako sankcia. Zákonná úprava straty občianstva podľa odseku 1 preto musí byť konštruovaná tak, aby strata nastala na základe vôle občana alebo jeho slobodného rozhodnutia; výkladovou otázkou je, nakoľko sa za prejav vôle môže považovať iné dobrovoľné konanie občana, s ktorým zákon spája stratu občianstva.
 
 Štátne občianstvo je predpokladom viacerých ústavných práv vyhradených občanom – napríklad práva na slobodný vstup na územie a zákazu vyhostenia (čl. 23 ods. 4), práva zakladať politické strany (čl. 29 ods. 2), volebného práva do Národnej rady Slovenskej republiky (čl. 30 a 74) či práva na odpor (čl. 32). Výklad čl. 5 má preto význam aj pre rozsah týchto práv.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Sžo/99/2014](https://obcan.justice.sk/content/public/item/a7be022c-ab03-4a0a-91e3-bfb3203ef1dd) — 23. 11. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžo-99-2014.md)
+  > „Automatické právo občana iného štátu na udelenie štátneho občianstva Slovenskej republiky, len na základe preukázania spĺňania minimálnych požiadaviek stanovených zákonom neexistuje.“
+  >
+  > „Pri rozhodovaní o udelení štátneho občianstva treba brať osobitný zreteľ na to, že štátne občianstvo v zmysle čl. 5 ods. 2 Ústavy Slovenskej republiky nemožno nikomu odňať proti jeho vôli. Je teda výsostným oprávnením Slovenskej republiky starostlivo uvážiť konštituovanie štátoobčianskeho zväzku s tým - ktorým konkrétnym jedincom.“
 
 ### Čl. 6
 

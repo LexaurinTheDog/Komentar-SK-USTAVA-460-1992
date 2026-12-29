@@ -337,6 +337,11 @@ Podľa čl. 51 ods. 1 sa práv z čl. 42 možno domáhať len v medziach vykoná
 
 Príklad: Súkromná stredná škola môže od žiakov požadovať školné (odsek 3); štátna stredná škola od občanov za samotné vzdelávanie úhradu požadovať nemôže (odsek 2).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Asan/36/2020](https://obcan.justice.sk/content/public/item/e92d50bf-eb6f-404d-966a-820cbed03ba7) — 14. 12. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Asan-36-2020.md)
+  > „Vylúčenie zo štúdia predstavuje nielen zásah do práva na vzdelanie garantovaného čl. 42 ods. 1 Ústavy SR , ale je nutné ho vnímať i v širších súvislostiach, resp. z hľadiska ďalších s tým spojených negatívnych dopadov na práva dotknutej osoby (tu patrí najmä čas a náklady vynaložené na štúdium), ale i nemateriálnu ujmu spôsobenú vylúčením zo štúdia napr. psychickú ujmu, či spoločenskú difamáciu, ktorá je častokrát vyššia ako pri uložení peňažných trestov.“
+
 ### Čl. 43
 
 **Znenie predpisu:**
@@ -650,6 +655,15 @@ Druhá veta umožňuje azyl odoprieť tomu, kto konal v rozpore so základnými 
 Podrobnosti ustanoví zákon. Formulácia „poskytuje“ naznačuje, že pri splnení podmienok štát azyl poskytnúť má; zákonná úprava však určuje konanie a podrobnejšie kritériá. Podľa čl. 156 nadobudol čl. 53 účinnosť až so zmenou ústavných pomerov vtedajšej federácie.
 
 Príklad: Novinár, ktorý je vo svojom štáte prenasledovaný za kritické články o vláde, spĺňa ústavný dôvod azylu; ak by však sám predtým ako príslušník bezpečnostných zložiek mučil väzňov, azyl by mu mohol byť odopretý podľa druhej vety.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Sža/29/2015](https://obcan.justice.sk/content/public/item/1a98a22f-b712-487f-9d05-b4a3c909cac7) — 26. 8. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sža-29-2015.md)
+  > „Ústavný rámec ochrany cudzincov v podobe práva na azyl je zakotvený v článku 53 Ústavy Slovenskej republiky, ktorý sa obmedzuje len na dôvody udelenia azylu (t. j. osoba musí byť prenasledovaná pre uplatňovanie politických práv a slobôd). Podmienky poskytnutia ochrany a ďalšie náležitosti azylového konania odkazujú na zákonnú úpravu, ktorú predstavuje zákon o azyle.“
+- *NSS SR* [2Sak/3/2024](https://obcan.justice.sk/content/public/item/9a468778-d5fe-4ebe-a197-bb4567e544f6) — 30. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sak-3-2024.md)
+  > „Dôvody na udelenie azylu sú ustanovené v článku 53 Ústavy slovenskej republiky v účinnom znení a § 8 zákona o azyle.“
+  >
+  > „Samotná nespokojnosť s aktuálnou vládnou mocou a vojnovým konfliktom nezakladá právo na udelenie azylu, pokiaľ žalobca nie je prenasledovaný alebo pokiaľ neexistujú opodstatnené obavy z jeho prenasledovania.“
 
 ### Čl. 54
 

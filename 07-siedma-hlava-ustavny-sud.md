@@ -200,6 +200,11 @@ Kto môže návrh podať, vyplýva z čl. 130 ods. 1 (napr. pätina poslancov, p
 
 Príklad: Ak vznikne spor medzi prezidentom a vládou o tom, či prezident môže odmietnuť vymenovať ministra navrhnutého predsedom vlády podľa čl. 111, môže vláda požiadať Ústavný súd o výklad tohto článku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/44/2022](https://obcan.justice.sk/content/public/item/9e8d999f-e603-4abf-aa81-25cc991ed58d) — 19. 12. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Svk-44-2022.md)
+  > „kasačný súd konštatuje, že pokiaľ sťažovateľka mala na mysli konanie o výklade ústavy alebo ústavných zákonov podľa čl. 128 ústavy, pre podanie takého návrhu neboli splnené procesné podmienky. Najmä nebola splnená podmienka, že musí ísť o spor o výklad ústavnej normy medzi dvoma rozdielnymi ústavnými orgánmi (z ktorých jedným by bol súd v súvislosti s prejednávanou vecou), ktoré majú pri aplikácii tejto normy určité práva alebo povinnosti z tejto normy vyplývajúce. Je tiež potrebné si uvedomiť, že toto konanie je rozdielne od konania iniciovaného súdom o súlade právnych predpisov podľa čl. 144 ods. 2 ústavy v spojení s čl. 125 ods. 1 ústavy a § 100 ods. 1 písm. b/ SSP.“
+
 ### Čl. 129
 
 **Znenie predpisu:**

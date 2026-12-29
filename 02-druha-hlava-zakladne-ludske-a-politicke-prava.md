@@ -84,6 +84,11 @@ Pojem „každý“ znamená, že spôsobilosť na práva má každý človek be
 
 V spojení s čl. 12 ods. 1 (ľudia sú rovní v dôstojnosti i v právach) z čl. 14 vyplýva, že právny poriadok nesmie poznať kategórie ľudí, ktorí by boli vylúčení z právnej subjektivity. Ako výkladovú otázku treba vnímať vzťah k čl. 15 ods. 1 druhej vete, podľa ktorej je ľudský život hodný ochrany už pred narodením; ústava tým priznáva ochranu nenarodenému životu, ale samotný čl. 14 nevymedzuje začiatok spôsobilosti na práva – to je vecou zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Sfk/2/2022](https://obcan.justice.sk/content/public/item/b0874b55-4809-4bc8-b451-b5ff65af2eb8) — 26. 4. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Sfk-2-2022.md)
+  > „V právnom poriadku Slovenskej republiky sú obchodné spoločnosti, akou je aj sťažovateľka, samostatnými (od konateľov a spoločníkov oddelenými) subjektami práva, ktoré majú spôsobilosť mať práva a povinnosti ako aj spôsobilosť vykonávať právne úkony (§ 56 ods. 1 Obchodný zákonník v spojení § 18 ods. 1 č. 40/1964 Zb. Občiansky zákonník). Spôsobilosť právnických osôb na práva a na právne úkony vyplýva aj priamo z čl. 14 Ústavy (rozhodnutie Ústavného súdu Slovenskej republiky sp.zn. IV. ÚS 109/05 zo dňa 20. apríla 2005, publikované v ZNaUÚS pod č. 78/2005).“
+
 ### Čl. 15
 
 **Znenie predpisu:**
@@ -391,6 +396,15 @@ Systematicky s čl. 24 súvisí čl. 25 ods. 2 (odopretie vojenskej služby z d�
 
 Príklad: Ak by štátny orgán podmieňoval registráciu duchovného konkrétnej cirkvi svojím súhlasom s jeho osobou, zasahoval by do autonómie cirkvi podľa čl. 24 ods. 3.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sžk/33/2020](https://obcan.justice.sk/content/public/item/ea884218-2d99-478f-b106-15cf12d1db8f) — 3. 4. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžk-33-2020.md)
+  > „Štát je povinný vytvárať rovnaké podmienky pre fungovanie všetkých náboženských komunít pri zachovaní svojho neutrálneho postoja. Je oprávnený určiť podmienky na ich pôsobenie a pri dodržaní princípov legitimity, legality a proporcionality, je oprávnený prejav náboženského vyznania aj obmedziť. Nemôže však vyjadrovať svoj postoj formou, z ktorej možno vyvodiť odlišné, nerovné postavenie cirkví alebo náboženských spoločností, ktoré uznáva a k tým, ktoré neuznáva.“
+  >
+  > „Základnou požiadavkou však je, aby členstvo bolo založené na dobrovoľnosti, a teda zakazuje sa nútené a nedobrovoľné ovplyvňovanie k členstvu. Rovnako garantovaná je aj možnosť vzdania sa členstva, t.j. vystúpenia z príslušnej cirkvi“
+- *NS SR* [1Cdo/192/2017](https://www.nsud.sk/data/att/0ac/503235.92a094.pdf) — 28. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-192-2017.md)
+  > „Právo na spravovanie vnútorných vecí znamená (vyjadruje) autonómiu cirkví a náboženských spoločností od štátu, resp. štátnych orgánov a spadá do základných práv cirkví a náboženských spoločností. Registrované cirkvi a náboženské spoločnosti sú osobitným druhom právnických osôb, ktoré okrem svojho osobitného postavenia (podľa článku 24 Ústavy) požívajú aj ďalšie práva priznané právnickým osobám.“
+
 ### Čl. 25
 
 **Znenie predpisu:**
@@ -468,6 +482,13 @@ Podľa čl. 54 môže zákon obmedziť petičné právo príslušníkom ozbrojen
 
 Príklad: Obyvatelia mesta zbierajú podpisy pod výzvu mestskému zastupiteľstvu, aby neschválilo výstavbu skládky. Ide o petíciu vo veci verejného záujmu, ktorú mesto musí prijať a vybaviť, nie je však povinné jej vyhovieť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/33/2017](https://obcan.justice.sk/content/public/item/8ccc4f36-f9ea-44e4-af33-111b76ab240e) — 17. 10. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-33-2017.md)
+  > „Pokiaľ ide o petičné právo dovolací súd považuje za potrebné dodať, že petičné právo je zaručené v čl. 18 ods. 1 Listiny základných práv a slobôd, v čl. 27 ods. 1 Ústavy SR, v ktorom v prvej vete garantuje petičné právo, druhou vetou čl. 27 ods. 1 priznáva právo obracať sa na orgány verejnej moci prostredníctvom „žiadostí“, „návrhov“ a „sťažností“. Doslovným výkladom tohto článku možno odlíšiť žiadosti, návrhy a sťažnosti od petícií, ktoré sú predmetom úpravy čl. 27 ods. 2. Petícia predstavujme zvláštny kvalifikovaný prípad slobody prejavu, ktorý je spojený s povinnosťou orgánu verejnej moci na obsah petície reagovať. Pri výklade oboch viet vo vzájomnom spojení možno odvodiť, že všetky tieto prostriedky sú formou uplatnenia petičného práva.“
+- *NS SR* [1MCdo/4/2010](https://obcan.justice.sk/content/public/item/970553c2-4bd3-47b2-88b7-5bcc6373e80e) — 29. 2. 2012, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1MCdo-4-2010.md)
+  > „Petícia predstavuje zvláštny kvalifikovaný prípad slobody prejavu, ktorý je spojený s povinnosťou orgánu verejnej moci na obsah petície reagovať.“
+
 ### Čl. 28
 
 **Znenie predpisu:**
@@ -509,6 +530,15 @@ Odsek 3 pripúšťa obmedzenie výkonu práv podľa odsekov 1 a 2 len v prípado
 Odsek 4 ustanovuje oddelenie politických strán, hnutí, spolkov, spoločností a iných združení od štátu. Štát nesmie tieto subjekty riadiť a nesmú sa stať jeho súčasťou; zároveň z toho vyplýva, že strany a združenia nesmú vykonávať štátnu moc. Ustanovenie nadväzuje na čl. 1 ods. 1 (štát sa neviaže na ideológiu) a čl. 31 (slobodná súťaž politických síl). O rozpustení alebo pozastavení činnosti politickej strany alebo hnutia rozhoduje Najvyšší správny súd (čl. 142 ods. 2 písm. b)); o tom, či je také rozhodnutie v zhode s ústavnými zákonmi a inými zákonmi, rozhoduje Ústavný súd (čl. 129 ods. 4).
 
 Príklad: Ak by zákon umožnil ministerstvu bez súdneho prieskumu zrušiť registráciu politickej strany len pre jej kritiku vlády, porušil by čl. 29 ods. 3 aj čl. 31.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sžk/33/2020](https://obcan.justice.sk/content/public/item/ea884218-2d99-478f-b106-15cf12d1db8f) — 3. 4. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžk-33-2020.md)
+  > „Ak sa vec týka organizácie náboženskej komunity, potom článok 9 Dohovoru (článok 24 Ústavy Slovenskej republiky) treba vykladať v spojení s článkom 11 Dohovoru (článok 29 Ústavy Slovenskej republiky), ktorý garantuje združovacie právo, ktoré chráni pred neodôvodnenými zásahmi štátu.“
+  >
+  > „Jedným z najdôležitejších aspektov práva na slobodu združovania je vytvorenie právneho priestoru umožňujúceho jednotlivcom spoločne zakladať cirkvi a náboženské spoločnosti so statusom právnickej osoby, prostredníctvom ktorých môžu kolektívne konať v oblasti vzájomných záujmov.“
+- *NSS SR* [18SKomp/7/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 20. 11. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-18SKomp-7-2024.md)
+  > „Oprávnenie právnickej osoby (združenia alebo inej) upraviť práva a povinnosti svojich členov (vrátane napríklad povinnosti podrobiť sa rozhodnutiu tejto právnickej osoby, ktorým sa mu uložila určitá sankcia) je tak prejavom slobody združovania sa podľa cit. čl. 29 ústavy a jej vnútornej autonómie. Toto právo tak právnická osoba nezískava od štátu iným, osobitným predpisom; naopak, štát ho zákonom môže len obmedziť.“
 
 ### Čl. 30
 
@@ -558,6 +588,13 @@ Ustanovenie sa obracia na tri adresáty: zákonodarcu (zákonná úprava), orgá
 Prakticky to znamená, že pri viacerých možných výkladoch volebných alebo straníckych predpisov treba voliť ten, ktorý zachováva rovnosť šancí politických subjektov a neznevýhodňuje opozíciu alebo nové strany. Pravidlá, ktoré by neprimerane sťažovali vznik nových politických strán alebo zvýhodňovali vládnuce strany (napr. pri prístupe k médiám alebo financovaní), môžu byť v rozpore s čl. 31.
 
 Príklad: Ak by zákon umožnil vysielať predvolebné relácie vo verejnoprávnom vysielaní len stranám zastúpeným v parlamente, vznikla by otázka súladu s čl. 31, pretože by sa obmedzovala súťaž nových politických síl.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [14Svp/1/2025](https://obcan.justice.sk/content/public/item/13383776-64dc-4021-9d98-aabb9a689639) — 4. 6. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-14Svp-1-2025.md)
+  > „Evolutívny výklad daný potrebou reagovať na aktuálny spoločenský vývoj charakterizovaný novými, najmä „online“ formami volebnej kampane, ako aj výklad v súlade s čl. 31 ústavy a účelový a systematický výklad vedú Najvyšší správny súd k záveru, že porušenia volebného moratória s možným vplyvom na ústavnosť a zákonnosť volieb sa možno dopustiť nielen konaním, ktoré spadá pod ustanovenie § 14 ods. 1 zákona o volebnej kampani (zverejňovanie informácií cez tradičné hromadné informačné prostriedky), ale aj konaním kandidáta alebo politickej strany spadajúcim pod všeobecný pojem volebnej kampane podľa § 2 ods. 1 zákona o volebnej kampani počas obdobia 48 hodín pred dňom konania volieb na základe § 2 ods. 2 zákona o volebnej kampani.“
+- *NSS SR* [11Svp/1/2024](https://obcan.justice.sk/content/public/item/9448e4d0-7106-4479-833a-78c77c4192ce) — 16. 2. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-11Svp-1-2024.md)
+  > „Všeobecnosť princípu slobodnej súťaže politických síl sa tak prirodzene praktickým uplatňovaním zužuje a je smerovaná do volebného procesu i volebnej kampane. Vzájomná spojitosť článku 30 a článku 31 Ústavy Slovenskej republiky je neprehliadnuteľná aj v rozhodovacej činnosti Ústavného súdu Slovenskej republiky, keď vo väčšine prípadoch sa porušenie článku 31 Ústavy Slovenskej republiky namieta práve v spojení s článkom 30 Ústavy Slovenskej republiky“
 
 ### Čl. 32
 

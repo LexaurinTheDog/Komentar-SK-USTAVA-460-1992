@@ -17,6 +17,11 @@
 >
 > „Pre úplnosť kasačný súd dodáva, že v prípade uznesení vlády SR napadnutých sťažovateľkou, vydaných na základe čl. 5 ods. 2 ústavného zákona č. 227/2002 Z.z. o bezpečnosti štátu, v konaní podľa čl. 129 ods. 6 ústavy súd nie je procesne legitimovaným subjektom na podanie návrhu na začatie konania (§ 189 zákona č. 314/2018 Z.z.).“
 
+**K Čl. 128:**
+
+> „kasačný súd konštatuje, že pokiaľ sťažovateľka mala na mysli konanie o výklade ústavy alebo ústavných zákonov podľa čl. 128 ústavy, pre podanie takého návrhu neboli splnené procesné podmienky. Najmä nebola splnená podmienka, že musí ísť o spor o výklad ústavnej normy medzi dvoma rozdielnymi ústavnými orgánmi (z ktorých jedným by bol súd v súvislosti s prejednávanou vecou), ktoré majú pri aplikácii tejto normy určité práva alebo povinnosti z tejto normy vyplývajúce. Je tiež potrebné si uvedomiť, že toto konanie je rozdielne od konania iniciovaného súdom o súlade právnych predpisov podľa čl. 144 ods. 2 ústavy v spojení s čl. 125 ods. 1 ústavy a § 100 ods. 1 písm. b/ SSP.“
+
 ## Citované v komentári
 
 - Čl. 129 — [07-siedma-hlava-ustavny-sud.md](../07-siedma-hlava-ustavny-sud.md)
+- Čl. 128 — [07-siedma-hlava-ustavny-sud.md](../07-siedma-hlava-ustavny-sud.md)

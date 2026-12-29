@@ -271,6 +271,13 @@ S čl. 65 súvisí kontrolná pôsobnosť Najvyššieho kontrolného úradu pod�
 
 Príklad: Obec môže predať svoj pozemok bez súhlasu štátu, musí však dodržať podmienky nakladania s majetkom, ktoré ustanoví zákon (napr. požiadavky na transparentnosť alebo schválenie zastupiteľstvom).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/175/2019](https://obcan.justice.sk/content/public/item/e5f223a0-0468-4740-9a5d-6e55f9efaba1) — 27. 4. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-175-2019.md)
+  > „Pri výkone samosprávy, ktorej podstatou je predovšetkým hospodárenie s majetkom, kedy o spôsoboch jeho využitia a nakladania s ním rozhoduje v medziach zákona verejnoprávna korporácia (právnická osoba - čl. 65 ods. 1 Ústavy Slovenskej republiky) samostatne, verejnoprávna korporácia vstupuje do súkromnoprávnych vzťahov, kde platia súkromnoprávne princípy, predovšetkým princíp rovnosti strán a ďalšie princípy občianskeho práva, vrátane princípu vydania bezdôvodného obohatenia vzniknutého užívaním cudzieho majetku.“
+- *NS SR* [8Usam/1/2017](https://obcan.justice.sk/content/public/item/ccdfed86-7a79-4b6e-a055-e0e8a073977f) — 12. 12. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Usam-1-2017.md)
+  > „Pri posúdení, čo možno považovať za ,,vec územnej samosprávy obce“, je okrem iného, dôležitým kritériom na vymedzenie tohto pojmu čl. 65 Ústavy SR, v zmysle ktorého je obec právnická osoba, ktorá za podmienok ustanovených zákonom samostatne hospodári s vlastným majetkom a so svojimi finančnými prostriedkami.“
+
 ### Čl. 66
 
 **Znenie predpisu:**
@@ -365,6 +372,17 @@ Odseky 4 až 6 upravujú obdobne orgány vyššieho územného celku: zastupite�
 Priama voľba starostu aj predsedu vyššieho územného celku znamená, že výkonný orgán má samostatnú demokratickú legitimitu a nie je volený zastupiteľstvom. Vzťah medzi zastupiteľstvom a výkonným orgánom preto nie je vzťahom podriadenosti; ich pôsobnosť rozdeľuje zákon. Názvy orgánov mesta upravuje zákon podľa čl. 70.
 
 Príklad: Ak by zákon umožnil obecnému zastupiteľstvu odvolať starostu jednoduchým uznesením pre nespokojnosť s jeho prácou, vznikla by otázka súladu s ústavou, pretože starosta je volený priamo obyvateľmi a zákon má ustanoviť dôvody jeho odvolania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [11Svp/22/2022](https://obcan.justice.sk/content/public/item/6f617029-af10-4838-99eb-58f604647d75) — 25. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-11Svp-22-2022.md)
+  > „Miesto, ktoré občan ohlásil ako svoj trvalý pobyt, však ústavodarca spojil s miestom výkonu aktívneho volebného práva vo voľbách do orgánov samosprávy obce (čl. 69 ods.2 a 3 ústavy).“
+  >
+  > „Prihlásenie sa na trvalý pobyt v určitej obci a uplatnenie aktívneho volebného práva vo voľbách do orgánov samosprávy tejto obce nie je v zásade oprávnený skúmať a na tom základe zasahovať do výsledkov uskutočnených volieb do orgánov samosprávy obce ani súd v konaní vo volebných veciach.“
+- *NS SR* [6Usam/1/2020](https://obcan.justice.sk/content/public/item/351205e2-568f-4f63-b926-f695551f4919) — 20. 1. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Usam-1-2020.md)
+  > „Postavenie starostu ako výkonného orgánu obce znamená, že okrem realizácie vlastnej vyhradenej kompetencie, v rámci ktorej najmä vykonáva správu obce, „uvádza do života“ aj rozhodnutia obecného zastupiteľstva prijaté v oblasti kompetencie obecného zastupiteľstva a aplikuje úlohy obce v jednotlivých oblastiach správy obce, ktoré obec zabezpečuje a rovnako aj úlohy v oblasti súkromnoprávnych vzťahov, do ktorých obec vstupuje.“
+  >
+  > „Keďže starosta obce a obecné zastupiteľstvo predstavujú dva rôzne orgány s vlastnou kompetenciou a principiálne odlišným charakterom, platí, že starosta obce predstavuje vo vzťahu k obecnému zastupiteľstvu rovnocenný orgán v štruktúre obecnej samosprávy. Vzťah starostu obce vo vzťahu k obecnému zastupiteľstvu teda nie je vzťahom subordinácie (organizačnej podriadenosti), ale vzťahom koordinácie (spolupráce).“
 
 ### Čl. 70
 

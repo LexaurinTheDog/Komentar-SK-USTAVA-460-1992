@@ -115,6 +115,16 @@ Príklad: V prvom kole kandidujú štyria kandidáti, nikto nezíska potrebnú v
 
 Príklad: Prezident chce udeliť amnestiu na určité trestné činy. Rozhodnutie bude platné len s podpisom predsedu vlády; ak ide o individuálnu milosť pre konkrétneho odsúdeného, podpis predsedu vlády sa nevyžaduje.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Svk/4/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 22. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-4-2021.md)
+  > „Ide o kreačnú právomoc prezidenta, ktorá je viazaná na návrh iného subjektu. Súčasne, formulácia „vymenúva a odvoláva“ v zmysle rozhodovacej praxe Ústavného súdu SR znamená, že prezident takýto návrh posudzuje autonómne a disponuje diskréciou, či navrhnutého kandidáta odvolá, alebo nie. Ako vyplýva z rozhodovacej prace Ústavného súdu k dôvodom nevymenovania navrhnutého kandidáta do verejnej funkcie, ktoré sú podľa kasačného súdu aplikovateľné aj vo vzťahu k návrhu na odvolanie z verejnej funkcie, tieto dôvody nesmú byť svojvoľné“
+- *NS SR* [4Tdo/15/2015](https://www.nsud.sk/data/att/ae1/594755.99a98f.pdf) — 14. 7. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Tdo-15-2015.md)
+  > „Došlo by tým podľa čl. 46 ods. 1 Ústavy a čl. 6 ods. 1 Dohovoru aj k porušeniu základného práva na súdnu ochranu, resp. práva na spravodlivé súdne konanie a zároveň i k neprípustnému zásahu do výlučnej ústavnej právomoci prezidenta Slovenskej republiky danej mu ustanovením čl. 102 ods. 1 písm. j) Ústavy.“
+  >
+  > „Znamenalo by to nepriamo i narušenie idey rovnováhy, vzájomných bŕzd a protiváh trojdelenia štátnej moci medzi mocou výkonnou, zákonodarnou a súdnou, na ktorej je koncipovaná Ústava.“
+  *Poznámka:* Dovolací súd tu posudzoval, či možno uložiť spoločný trest, ak skoršie odsúdenie za čiastkový útok pokračovacieho trestného činu bolo zahladené amnestiou prezidenta.
+
 ### Čl. 103
 
 **Znenie predpisu:**
@@ -467,6 +477,11 @@ Výpočet zahŕňa:
 Rozsah pôsobnosti vlády po vyslovení nedôvery je obmedzený na písmená uvedené v čl. 115 ods. 3. Vyhlásenie núdzového stavu (písm. n)) je výlučnou právomocou vlády, kým vojnový a výnimočný stav vyhlasuje prezident na návrh vlády (čl. 102 ods. 1 písm. m)). Súlad rozhodnutia o núdzovom stave s ústavou preskúmava Ústavný súd (čl. 129 ods. 6).
 
 Príklad: Ak by minister vnútra sám vyhlásil núdzový stav bez uznesenia vlády, rozhodnutie by bolo protiústavné, pretože podľa písm. n) o ňom rozhoduje vláda v zbore.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžp/6/2013](https://obcan.justice.sk/content/public/item/9cc9ad1e-6533-4750-8bb8-0f1d8e6e5877) — 10. 2. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžp-6-2013.md)
+  > „Nemenej významným kritériom pre posudzovanie aplikovateľnosti trestného práva na oblasť správneho trestania je aj delená právomoc orgánov štátu pri rušení uložených sankcií, t. j. prezident republiky v zmysle čl. 102 ods. 1 písm. j) ústavy odpúšťa (zmierňuje) tresty uložené súdmi v trestnom konaní; naopak vláda v zmysle čl. 119 písm. l) ústavy je oprávnená rozhodnúť o udelení amnestie vo veciach priestupkov.“
 
 ### Čl. 120
 

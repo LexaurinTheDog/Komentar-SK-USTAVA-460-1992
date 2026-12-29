@@ -18,6 +18,14 @@ Výnimkou z monopolu nie sú ani návrhy prijaté v referende – podľa čl. 98
 
 Jednokomorová štruktúra parlamentu vyplýva z toho, že ústava nepozná iný zákonodarný orgán.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžk/8/2020](https://obcan.justice.sk/content/public/item/7d7197ce-ed2e-4e06-93a3-e369eb883e31) — 13. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžk-8-2020.md)
+  > „Zákonodarná moc je ústavnými predpismi zverená najmä Národnej rade Slovenskej republiky [čl. 72, čl. 86 písm. a) Ústavy SR], pričom konkrétne v súlade s čl. 87 ods. 1 Ústavy SR návrh zákona môžu podať výbory Národnej rady Slovenskej republiky, poslanci a vláda Slovenskej republiky, a teda legislatívnou právomocou nepochybne nedisponuje správny, a rovnako ani kasačný súd.“
+- *NS SR* [10Sžsk/42/2017](https://obcan.justice.sk/content/public/item/b39f6922-f8d1-49c6-b561-01081c2f9380) — 24. 10. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sžsk-42-2017.md)
+  > „Preto Národná rada Slovenskej republiky síce zostáva stále jediným vnútroštátnym zákonodarným orgánom (čl. 72 ústavy), nie však jediným orgánom oprávneným normovať obsah spoločenských vzťahov na úrovni zákonnej sily. Za určitých okolností teda slovenské orgány aplikujúce právo (aj súdy) musia skúmať nielen vôľu zákonodarcu, ale aj vôľu únijného tvorcu zodpovedajúcej právnej regulácie, ktorá je z hľadiska právnej relevancie úpravy správania subjektov práva v právnych vzťahoch postavená na roveň, ba niekedy aj nad vôľu zákonodarcu.“
+  *Poznámka:* Ide o citát z nálezu ÚS SR sp. zn. III. ÚS 666/2016, z ktorého kasačný súd vychádza.
+
 ### Čl. 73
 
 **Znenie predpisu:**
