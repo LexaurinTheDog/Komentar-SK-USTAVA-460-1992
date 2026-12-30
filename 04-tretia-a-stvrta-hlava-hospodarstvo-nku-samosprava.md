@@ -239,6 +239,11 @@ Príklad: Ak úrad pri kontrole ministerstva zistí závažné nedostatky pri ob
 
 Územná samospráva je jednou z foriem decentralizácie verejnej moci a je odlišná od štátnej správy. Štát môže na samosprávu preniesť výkon úloh štátnej správy (čl. 71), ale do jej samosprávnej činnosti môže zasahovať len spôsobom ustanoveným zákonom (čl. 67 ods. 3).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1SVs/3/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 28. 4. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1SVs-3-2022.md)
+  > „Územná samospráva je v Slovenskej republike tvorená obcami a vyššími územnými celkami (samosprávnymi krajmi). Základným prvkom územnej samosprávy je však obec (čl. 64 Ústavy SR) ako samostatný územný samosprávny a správny celok Slovenskej republiky združujúci osoby majúce na jej území trvalý pobyt a súčasne právnická osoba samostatne hospodáriaca s vlastným majetkom a s vlastnými príjmami.“
+
 ### Čl. 64a
 
 **Znenie predpisu:**
@@ -252,6 +257,11 @@ Ustanovenie obsahuje tri prvky. Obec a vyšší územný celok sú **samostatné
 Trvalý pobyt je teda rozhodujúcim kritériom príslušnosti k obci, ktoré sa premieta aj do volebného práva do orgánov obce a vyššieho územného celku (čl. 69 ods. 2, 3, 5 a 6).
 
 Príklad: Osoba, ktorá má trvalý pobyt v jednej obci a v inej obci vlastní chatu, patrí do samosprávneho spoločenstva len obce trvalého pobytu; v druhej obci nemá volebné právo do jej orgánov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [13Svp/5/2022](https://obcan.justice.sk/content/public/item/6588e734-7b99-4ab0-a7bf-859b1263a57f) — 24. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-13Svp-5-2022.md)
+  > „K námietke žalobcu Najvyšší správny súd uvádza, že obec je základným prvkom územnej samosprávy (čl. 64 Ústavy). Predstavuje samostatný územný samosprávny a správny celok združujúci osoby, ktoré majú na jej území trvalý pobyt (čl. 64a Ústavy). Obec je teda z Ústavy oprávnená vykonávať verejnú moc, pričom zdrojom tejto moci je jej personálny substrát - obyvatelia s trvalým pobytom na jej území (čl. 64a Ústavy). Ústavnú požiadavku trvalého pobytu obyvateľov obce participujúcich na voľbách do orgánov územnej samosprávy nemožno vnímať ako formálnu či samoúčelnú. Naopak, požiadavka trvalého pobytu obyvateľa participujúceho na územnej samospráve konkrétnej obce je administratívnym pretavením materiálnej požiadavky kvalifikovaného vzťahu obyvateľa k určitej obci, jej územiu a občianskej spoločnosti žijúcej v obci.“
 
 ### Čl. 65
 
@@ -313,6 +323,13 @@ Odsek 2 ustanovuje, že povinnosti a obmedzenia pri výkone samosprávy možno o
 Odsek 3 ustanovuje, že štát môže zasahovať do činnosti obce a vyššieho územného celku len spôsobom ustanoveným zákonom. Ide o kľúčovú záruku samosprávy – akýkoľvek zásah štátu (kontrola, dozor, zrušenie rozhodnutia) musí mať zákonný základ a musí sa uskutočniť zákonom ustanoveným postupom. Ustanovenie nadväzuje na čl. 2 ods. 2.
 
 Príklad: Ak by okresný úrad bez zákonného zmocnenia nariadil obci, aby zrušila uznesenie obecného zastupiteľstva o prenájme obecného majetku, zasahoval by do samosprávy v rozpore s čl. 67 ods. 3.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1SVs/3/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 28. 4. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1SVs-3-2022.md)
+  > „Rozhodovanie správneho súdnictva vo veciach územnej samosprávy nie je teda len otázkou ochrany zákonnosti, ale i ochrany Ústavy SR a ústavného postavenia územnej samosprávy. Správne súdnictvo musí dbať na ústavný príkaz uvedený v čl. 67 ods. 3 Ústavy SR ako súčasť „štátu“, kategórie opozitnej voči územnej samospráve, prinajmenšom na účely štvrtej hlavy Ústavy SR.“
+  >
+  > „Má predpísanú privilegovanú formu zásahu do jej vecí (čl. 67 ods. 2 a 3 Ústavy SR; len spôsobom ustanoveným zákonom, resp. len zákonom alebo medzinárodnou zmluvou) a privilegovanú formu ochrany proti takýmto zásahom (čl. 127a Ústavy SR; tzv. komunálna ústavná sťažnosť).“
 
 ### Čl. 68
 

@@ -21,7 +21,12 @@
 
 > „kasačný súd konštatuje, že pokiaľ sťažovateľka mala na mysli konanie o výklade ústavy alebo ústavných zákonov podľa čl. 128 ústavy, pre podanie takého návrhu neboli splnené procesné podmienky. Najmä nebola splnená podmienka, že musí ísť o spor o výklad ústavnej normy medzi dvoma rozdielnymi ústavnými orgánmi (z ktorých jedným by bol súd v súvislosti s prejednávanou vecou), ktoré majú pri aplikácii tejto normy určité práva alebo povinnosti z tejto normy vyplývajúce. Je tiež potrebné si uvedomiť, že toto konanie je rozdielne od konania iniciovaného súdom o súlade právnych predpisov podľa čl. 144 ods. 2 ústavy v spojení s čl. 125 ods. 1 ústavy a § 100 ods. 1 písm. b/ SSP.“
 
+**K Čl. 108:**
+
+> „Čo sa týka posúdenia možnosti preskúmania uznesení vlády v správnom súdnictve, kasačný súd uvádza, že vláda SR je vrcholným orgánom výkonnej moci (čl. 108 ústavy). Podľa § 1aa zákona č. 575/2001 Z.z. o organizácii činnosti vlády a organizácii ústrednej štátnej správy vláda rozhoduje spravidla formou uznesenia vlády, ktoré nepodlieha preskúmaniu súdom (ak osobitný predpis neustanovuje inak, výnimka je stanovená len podľa § 9e zákona č. 45/2011 Z.z. o kritickej infraštruktúre).“
+
 ## Citované v komentári
 
 - Čl. 129 — [07-siedma-hlava-ustavny-sud.md](../07-siedma-hlava-ustavny-sud.md)
 - Čl. 128 — [07-siedma-hlava-ustavny-sud.md](../07-siedma-hlava-ustavny-sud.md)
+- Čl. 108 — [06-siesta-hlava-vykonna-moc.md](../06-siesta-hlava-vykonna-moc.md)

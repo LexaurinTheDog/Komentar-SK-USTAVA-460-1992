@@ -392,6 +392,11 @@ Odsek 4 ustanovuje, že zákon nadobúda platnosť vyhlásením. Podrobnosti o v
 
 Príklad: Prezident vráti zákon s pripomienkami. Národná rada ho schváli v pôvodnom znení hlasmi 80 poslancov. Prezident ho odmietne podpísať, zákon sa však aj tak vyhlási a nadobudne platnosť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžk/8/2020](https://obcan.justice.sk/content/public/item/7d7197ce-ed2e-4e06-93a3-e369eb883e31) — 13. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžk-8-2020.md)
+  > „Zákonodarná moc je ústavnými predpismi zverená najmä Národnej rade Slovenskej republiky [čl. 72, čl. 86 písm. a) Ústavy SR], pričom konkrétne v súlade s čl. 87 ods. 1 Ústavy SR návrh zákona môžu podať výbory Národnej rady Slovenskej republiky, poslanci a vláda Slovenskej republiky, a teda legislatívnou právomocou nepochybne nedisponuje správny, a rovnako ani kasačný súd.“
+
 ### Čl. 88
 
 **Znenie predpisu:**
@@ -521,6 +526,11 @@ Odsek 3 obsahuje **negatívne vymedzenie predmetu**: predmetom referenda nemôž
 Súlad predmetu referenda s ústavou môže na návrh prezidenta posúdiť Ústavný súd ešte pred jeho vyhlásením (čl. 95 ods. 2 a čl. 125b).
 
 Príklad: Návrh referenda o zrušení dane z nehnuteľností by bol podľa čl. 93 ods. 3 neprípustný; referendum o tom, či má štát budovať určitú infraštruktúru, je prípustné podľa odseku 2.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sfk/37/2025](https://obcan.justice.sk/content/public/item/0e40db46-1e1d-4ea6-875f-8e4ec79a32d3) — 25. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sfk-37-2025.md)
+  > „K formulácii jeho záverov prispela i právna úprava referenda v čl. 93 ods. 3 Ústavy, ktorý negatívne vymedzuje, čo nemôže byť jeho predmetom: základné práva a slobody, dane, odvody a štátny rozpočet. Ústava odvody ako ekonomický nástroj teda priamo predpokladá, resp. s určitou mierou pravdepodobnosti vychádza z kasačným súdom nastolenej premisy, že dane a odvody sú typologicky obdobnými verejnými platbami.“
 
 ### Čl. 94
 

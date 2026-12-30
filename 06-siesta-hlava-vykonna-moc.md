@@ -46,6 +46,15 @@ Výkladovou otázkou v odseku 4 je formulácia „nadpolovičnú väčšinu plat
 
 Príklad: V prvom kole kandidujú štyria kandidáti, nikto nezíska potrebnú väčšinu. Do druhého kola postúpia dvaja s najvyšším počtom hlasov; ak sa jeden z nich vzdá, nahradí ho tretí v poradí.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [11Svp/1/2024](https://obcan.justice.sk/content/public/item/9448e4d0-7106-4479-833a-78c77c4192ce) — 16. 2. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-11Svp-1-2024.md)
+  > „Toto konanie v rámci správneho súdnictva predstavuje mechanizmus súdnej ochrany zákonného rámca slobodnej súťaže politických síl v demokratickej spoločnosti v Slovenskej republike vo vzťahu k prezidentským voľbám, konkrétne ochrany práva navrhovať kandidátov na funkciu hlavy štátu (článok 101 ods. 3 Ústavy Slovenskej republiky). Prijatie návrhu na kandidáta na prezidenta Slovenskej republiky je podmienkou uvedenia tohto kandidáta na hlasovacom lístku, preto kandidát, ktorého kandidatúra nebola predsedom … Národnej rady Slovenskej republiky (alebo v tomto konaní správnym súdom; § 291 ods. 1 SSP) prijatá, sa nemôže zúčastniť na voľbách“
+- *NS SR* [3Volpp/1/2019](https://obcan.justice.sk/content/public/item/25054b15-9294-4eae-92c5-3bfdeba5fc0c) — 7. 2. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Volpp-1-2019.md)
+  > „Zásadnou otázkou bolo, či ide o navrhnutie kandidáta poslaneckým návrhom alebo petičný spôsob navrhnutia kandidáta. Ústava SR priamo tieto dva spôsoby rozlišuje v ustanovení čl. 101 ods. 3.“
+  >
+  > „Z uvedeného ustanovenia Ústavy SR vyplývajú dva spôsoby návrhu kandidátov na prezidenta so samostatným právnym režimom. Z tohto rozdielneho právneho režimu vychádza i zákon č. 180/2014 Z.z. o podmienkach výkonu volebného práva, ktorý v § 103 ods. 1 ustanovuje náležitosti návrhu a v § 103 ods. 2 náležitosti petície samostatne.“
+
 ### Čl. 102
 
 **Znenie predpisu:**
@@ -249,6 +258,13 @@ Príklad: Ak by prezident úmyselne a opakovane odmietal vymenovať predsedu vl�
 Formulácia „vrcholný orgán“ vyjadruje, že vláda stojí na čele štátnej správy – ministerstvá a ostatné orgány štátnej správy sú jej podriadené. Nie je však „jediným“ orgánom výkonnej moci; výkonná moc je rozdelená medzi vládu a prezidenta, ktorý je zaradený do tej istej hlavy ústavy. Rozdelenie právomocí medzi nimi vyplýva z čl. 102 a 119.
 
 Vláda je kolektívnym orgánom, ktorý o najdôležitejších veciach rozhoduje v zbore (čl. 119). Za výkon svojej funkcie zodpovedá Národnej rade (čl. 114 ods. 1). Slovenský ústavný systém je teda parlamentnou republikou – vláda potrebuje dôveru parlamentu, nie prezidenta.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/44/2022](https://obcan.justice.sk/content/public/item/9e8d999f-e603-4abf-aa81-25cc991ed58d) — 19. 12. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Svk-44-2022.md)
+  > „Čo sa týka posúdenia možnosti preskúmania uznesení vlády v správnom súdnictve, kasačný súd uvádza, že vláda SR je vrcholným orgánom výkonnej moci (čl. 108 ústavy). Podľa § 1aa zákona č. 575/2001 Z.z. o organizácii činnosti vlády a organizácii ústrednej štátnej správy vláda rozhoduje spravidla formou uznesenia vlády, ktoré nepodlieha preskúmaniu súdom (ak osobitný predpis neustanovuje inak, výnimka je stanovená len podľa § 9e zákona č. 45/2011 Z.z. o kritickej infraštruktúre).“
+- *NSS SR* [18SKomp/11/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 10. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-18SKomp-11-2025.md)
+  > „Na jednej strane sú to zákonodarné orgány, ktoré zásadne vytvárajú právne normy (v Slovenskej republike Národná rada Slovenskej republiky na základe čl. 72 Ústavy Slovenskej republiky), na druhej strane sú to orgány výkonnej a súdnej moci, ktorých úlohou je tieto právne normy vykonávať a aplikovať v rôznych právnych vzťahoch. Vzhľadom na odlišnosti v postavení súdov (nezávislosť a nestrannosť, porov. čl. 141 ústavy) a orgánov výkonnej moci (riadenie vládou, porov. čl. 108 ústavy) majú obe tieto sústavy orgánov rôzne úlohy, ktoré realizujú rôznymi oprávneniami a v rôznych procesoch.“
 
 ### Čl. 109
 

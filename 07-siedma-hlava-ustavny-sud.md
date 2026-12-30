@@ -184,6 +184,13 @@ Odsek 2 upravuje rozhodnutie: ak Ústavný súd vyhovie, vysloví, v čom spoč�
 
 Príklad: Ak by ministerstvo bez zákonného základu zakázalo obci predať jej vlastný pozemok, obec by sa mohla brániť komunálnou sťažnosťou podľa čl. 127a, ak by o jej ochrane nerozhodoval iný súd.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1SVs/3/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 28. 4. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1SVs-3-2022.md)
+  > „Súčasťou ústavného rozmeru územnej samosprávy sú nasledujúce skutočnosti.“
+  >
+  > „Má predpísanú privilegovanú formu zásahu do jej vecí (čl. 67 ods. 2 a 3 Ústavy SR; len spôsobom ustanoveným zákonom, resp. len zákonom alebo medzinárodnou zmluvou) a privilegovanú formu ochrany proti takýmto zásahom (čl. 127a Ústavy SR; tzv. komunálna ústavná sťažnosť).“
+
 ### Čl. 128
 
 **Znenie predpisu:**

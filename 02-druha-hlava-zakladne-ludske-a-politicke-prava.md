@@ -507,6 +507,17 @@ Podľa čl. 54 môže zákon obmedziť právo zhromažďovania príslušníkom o
 
 Príklad: Ak by obec vo všeobecne záväznom nariadení ustanovila, že každé zhromaždenie na námestí vyžaduje predchádzajúci súhlas primátora, bolo by to v rozpore s čl. 28 ods. 2 poslednou vetou. Ústavne prípustná je iba povinnosť zhromaždenie vopred oznámiť, ak ju ustanoví zákon.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžo/60/2013](https://www.nsud.sk/data/att/17f/662035.35f9e4.pdf) — 29. 4. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-60-2013.md)
+  > „Najvyšší súd SR dodáva, vychádzajúc z nálezu Ústavného súdu SR, sp.zn. I. ÚS 193/03 z 30. marca 2004, že napriek skutočnosti, že zhromažďovacie právo podľa čl. 28 Ústavy Slovenskej republiky, resp. podľa čl. 11 Dohovoru o ochrane ľudských práv a základných slobôd nie je právom absolútnym a teda môže byť ústavne konformným spôsobom obmedzené, tak v zmysle čl. 13 ods. 3 ústavy, pri obmedzovaní základných práv a slobôd sa musí dbať na ich podstatu a zmysel, pričom takéto obmedzenia sa môžu použiť len na ustanovený cieľ.“
+  >
+  > „Z citovaného čl. 28 ústavy a čl. 11 dohovoru a príslušnej judikatúry ústavného súdu … ďalej vyplýva, že ospravedlniť zasahovanie (obmedzenie) do základného práva pokojne sa zhromažďovať možno len vtedy, ak obmedzenie bolo ustanovené zákonom, zodpovedá niektorému ustanovenému legitímnemu cieľu a je nevyhnutné v demokratickej spoločnosti na dosiahnutie sledovaného cieľa, t.j. ospravedlňuje ho existencia naliehavej spoločenskej potreby a primerane (spravodlivo) vyvážený vzťah medzi použitými prostriedkami a sledovaným cieľom.“
+- *NSS SR* [4Svk/55/2025](https://obcan.justice.sk/content/public/item/0c30cd50-4c7e-4085-bc53-48d589bb6991) — 19. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-55-2025.md)
+  > „Kasačný súd zároveň považuje za rozhodujúce, že rozhodnutie správneho orgánu bolo primerané (proporcionálne). Sťažovateľovi totiž v prvom rade nebolo odňaté právo uskutočniť zhromaždenie ako také, ale ako už bolo uvedené, bola mu ponúknutá alternatíva v podobe iného času a miesta konania. Takýto postup predstavuje najmenej invazívny prostriedok ochrany verejného poriadku a bezpečnosti. Až následne, po pasivite sťažovateľa, žalovaný ako správny orgán rozhodol o zákaze uskutočnenia zhromaždenia.“
+  >
+  > „Za takejto situácie nemožno … dospieť k záveru, že by zákaz zhromaždenia predstavoval neprimeraný zásah do základného práva sťažovateľa podľa čl. 28 Ústavy SR.“
+
 ### Čl. 29
 
 **Znenie predpisu:**

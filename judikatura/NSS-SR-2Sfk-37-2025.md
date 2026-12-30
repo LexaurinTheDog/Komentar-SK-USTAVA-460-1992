@@ -19,6 +19,11 @@
 
 > „Kasačný súd nespochybňuje, že zásah do práva vlastniť majetok je možný len vtedy, ak je primeraný. Rovnako tak nespochybňuje, že čl. 59 Ústavy v kontexte jeho ľudskoprávneho presahu jednak v zmysle čl. 11 ods. 5 Listiny Listina základných práv a slobôd v účinnom znení, ale aj čl. 1 Protokolu č. 1 k Dohovoru je potrebné interpretovať tak, že záujmy hospodárstva štátu musia byť spravodlivo vyvažované so záujmami osôb povinných z platenia, pretože majú právo vlastniť a pokojne užívať svoj majetok.“
 
+**K Čl. 93:**
+
+> „K formulácii jeho záverov prispela i právna úprava referenda v čl. 93 ods. 3 Ústavy, ktorý negatívne vymedzuje, čo nemôže byť jeho predmetom: základné práva a slobody, dane, odvody a štátny rozpočet. Ústava odvody ako ekonomický nástroj teda priamo predpokladá, resp. s určitou mierou pravdepodobnosti vychádza z kasačným súdom nastolenej premisy, že dane a odvody sú typologicky obdobnými verejnými platbami.“
+
 ## Citované v komentári
 
 - Čl. 59 — [04-tretia-a-stvrta-hlava-hospodarstvo-nku-samosprava.md](../04-tretia-a-stvrta-hlava-hospodarstvo-nku-samosprava.md)
+- Čl. 93 — [05-piata-hlava-zakonodarna-moc.md](../05-piata-hlava-zakonodarna-moc.md)

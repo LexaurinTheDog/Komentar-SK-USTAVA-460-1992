@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [460/1992 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1992/460/)
 
-Vyťažených bolo 106 judikatúrnych téz z 100 miestnych rozhodnutí.
+Vyťažených bolo 118 judikatúrnych téz z 106 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -140,6 +140,17 @@ Vyťažených bolo 106 judikatúrnych téz z 100 miestnych rozhodnutí.
   > „Pokiaľ ide o petičné právo dovolací súd považuje za potrebné dodať, že petičné právo je zaručené v čl. 18 ods. 1 Listiny základných práv a slobôd, v čl. 27 ods. 1 Ústavy SR, v ktorom v prvej vete garantuje petičné právo, druhou vetou čl. 27 ods. 1 priznáva právo obracať sa na orgány verejnej moci prostredníctvom „žiadostí“, „návrhov“ a „sťažností“. Doslovným výkladom tohto článku možno odlíšiť žiadosti, návrhy a sťažnosti od petícií, ktoré sú predmetom úpravy čl. 27 ods. 2. Petícia predstavujme zvláštny kvalifikovaný prípad slobody prejavu, ktorý je spojený s povinnosťou orgánu verejnej moci na obsah petície reagovať. Pri výklade oboch viet vo vzájomnom spojení možno odvodiť, že všetky tieto prostriedky sú formou uplatnenia petičného práva.“
 - *NS SR* [1MCdo/4/2010](judikatura/NS-SR-1MCdo-4-2010.md) ([plný text](https://obcan.justice.sk/content/public/item/970553c2-4bd3-47b2-88b7-5bcc6373e80e)) — 29. 2. 2012, rozsudok, citovaná pasáž
   > „Petícia predstavuje zvláštny kvalifikovaný prípad slobody prejavu, ktorý je spojený s povinnosťou orgánu verejnej moci na obsah petície reagovať.“
+
+### [Čl. 28](02-druha-hlava-zakladne-ludske-a-politicke-prava.md)
+
+- *NS SR* [5Sžo/60/2013](judikatura/NS-SR-5Sžo-60-2013.md) ([plný text](https://www.nsud.sk/data/att/17f/662035.35f9e4.pdf)) — 29. 4. 2015, rozsudok, citovaná pasáž
+  > „Najvyšší súd SR dodáva, vychádzajúc z nálezu Ústavného súdu SR, sp.zn. I. ÚS 193/03 z 30. marca 2004, že napriek skutočnosti, že zhromažďovacie právo podľa čl. 28 Ústavy Slovenskej republiky, resp. podľa čl. 11 Dohovoru o ochrane ľudských práv a základných slobôd nie je právom absolútnym a teda môže byť ústavne konformným spôsobom obmedzené, tak v zmysle čl. 13 ods. 3 ústavy, pri obmedzovaní základných práv a slobôd sa musí dbať na ich podstatu a zmysel, pričom takéto obmedzenia sa môžu použiť len na ustanovený cieľ.“
+  >
+  > „Z citovaného čl. 28 ústavy a čl. 11 dohovoru a príslušnej judikatúry ústavného súdu … ďalej vyplýva, že ospravedlniť zasahovanie (obmedzenie) do základného práva pokojne sa zhromažďovať možno len vtedy, ak obmedzenie bolo ustanovené zákonom, zodpovedá niektorému ustanovenému legitímnemu cieľu a je nevyhnutné v demokratickej spoločnosti na dosiahnutie sledovaného cieľa, t.j. ospravedlňuje ho existencia naliehavej spoločenskej potreby a primerane (spravodlivo) vyvážený vzťah medzi použitými prostriedkami a sledovaným cieľom.“
+- *NSS SR* [4Svk/55/2025](judikatura/NSS-SR-4Svk-55-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/0c30cd50-4c7e-4085-bc53-48d589bb6991)) — 19. 3. 2026, uznesenie, citovaná pasáž
+  > „Kasačný súd zároveň považuje za rozhodujúce, že rozhodnutie správneho orgánu bolo primerané (proporcionálne). Sťažovateľovi totiž v prvom rade nebolo odňaté právo uskutočniť zhromaždenie ako také, ale ako už bolo uvedené, bola mu ponúknutá alternatíva v podobe iného času a miesta konania. Takýto postup predstavuje najmenej invazívny prostriedok ochrany verejného poriadku a bezpečnosti. Až následne, po pasivite sťažovateľa, žalovaný ako správny orgán rozhodol o zákaze uskutočnenia zhromaždenia.“
+  >
+  > „Za takejto situácie nemožno … dospieť k záveru, že by zákaz zhromaždenia predstavoval neprimeraný zásah do základného práva sťažovateľa podľa čl. 28 Ústavy SR.“
 
 ### [Čl. 29](02-druha-hlava-zakladne-ludske-a-politicke-prava.md)
 
@@ -303,12 +314,29 @@ Vyťažených bolo 106 judikatúrnych téz z 100 miestnych rozhodnutí.
   >
   > „To znamená, že zásada zákonnosti daňového konania predstavuje významnú garanciu právnej istoty daňových subjektov. Tomuto princípu nezodpovedá taký stav, ktorý by orgánu štátu umožňoval konať podľa vlastnej úvahy a z vlastného rozhodnutia aj nad rámec zákona a tiež iným ako zákonom ustanoveným postupom.“
 
+### [Čl. 64](04-tretia-a-stvrta-hlava-hospodarstvo-nku-samosprava.md)
+
+- *NSS SR* [1SVs/3/2022](judikatura/NSS-SR-1SVs-3-2022.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 28. 4. 2023, uznesenie, citovaná pasáž
+  > „Územná samospráva je v Slovenskej republike tvorená obcami a vyššími územnými celkami (samosprávnymi krajmi). Základným prvkom územnej samosprávy je však obec (čl. 64 Ústavy SR) ako samostatný územný samosprávny a správny celok Slovenskej republiky združujúci osoby majúce na jej území trvalý pobyt a súčasne právnická osoba samostatne hospodáriaca s vlastným majetkom a s vlastnými príjmami.“
+
+### [Čl. 64a](04-tretia-a-stvrta-hlava-hospodarstvo-nku-samosprava.md)
+
+- *NSS SR* [13Svp/5/2022](judikatura/NSS-SR-13Svp-5-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/6588e734-7b99-4ab0-a7bf-859b1263a57f)) — 24. 1. 2023, rozsudok, citovaná pasáž
+  > „K námietke žalobcu Najvyšší správny súd uvádza, že obec je základným prvkom územnej samosprávy (čl. 64 Ústavy). Predstavuje samostatný územný samosprávny a správny celok združujúci osoby, ktoré majú na jej území trvalý pobyt (čl. 64a Ústavy). Obec je teda z Ústavy oprávnená vykonávať verejnú moc, pričom zdrojom tejto moci je jej personálny substrát - obyvatelia s trvalým pobytom na jej území (čl. 64a Ústavy). Ústavnú požiadavku trvalého pobytu obyvateľov obce participujúcich na voľbách do orgánov územnej samosprávy nemožno vnímať ako formálnu či samoúčelnú. Naopak, požiadavka trvalého pobytu obyvateľa participujúceho na územnej samospráve konkrétnej obce je administratívnym pretavením materiálnej požiadavky kvalifikovaného vzťahu obyvateľa k určitej obci, jej územiu a občianskej spoločnosti žijúcej v obci.“
+
 ### [Čl. 65](04-tretia-a-stvrta-hlava-hospodarstvo-nku-samosprava.md)
 
 - *NS SR* [5Cdo/175/2019](judikatura/NS-SR-5Cdo-175-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/e5f223a0-0468-4740-9a5d-6e55f9efaba1)) — 27. 4. 2022, uznesenie, citovaná pasáž
   > „Pri výkone samosprávy, ktorej podstatou je predovšetkým hospodárenie s majetkom, kedy o spôsoboch jeho využitia a nakladania s ním rozhoduje v medziach zákona verejnoprávna korporácia (právnická osoba - čl. 65 ods. 1 Ústavy Slovenskej republiky) samostatne, verejnoprávna korporácia vstupuje do súkromnoprávnych vzťahov, kde platia súkromnoprávne princípy, predovšetkým princíp rovnosti strán a ďalšie princípy občianskeho práva, vrátane princípu vydania bezdôvodného obohatenia vzniknutého užívaním cudzieho majetku.“
 - *NS SR* [8Usam/1/2017](judikatura/NS-SR-8Usam-1-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/ccdfed86-7a79-4b6e-a055-e0e8a073977f)) — 12. 12. 2018, uznesenie, citovaná pasáž
   > „Pri posúdení, čo možno považovať za ,,vec územnej samosprávy obce“, je okrem iného, dôležitým kritériom na vymedzenie tohto pojmu čl. 65 Ústavy SR, v zmysle ktorého je obec právnická osoba, ktorá za podmienok ustanovených zákonom samostatne hospodári s vlastným majetkom a so svojimi finančnými prostriedkami.“
+
+### [Čl. 67](04-tretia-a-stvrta-hlava-hospodarstvo-nku-samosprava.md)
+
+- *NSS SR* [1SVs/3/2022](judikatura/NSS-SR-1SVs-3-2022.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 28. 4. 2023, uznesenie, citovaná pasáž
+  > „Rozhodovanie správneho súdnictva vo veciach územnej samosprávy nie je teda len otázkou ochrany zákonnosti, ale i ochrany Ústavy SR a ústavného postavenia územnej samosprávy. Správne súdnictvo musí dbať na ústavný príkaz uvedený v čl. 67 ods. 3 Ústavy SR ako súčasť „štátu“, kategórie opozitnej voči územnej samospráve, prinajmenšom na účely štvrtej hlavy Ústavy SR.“
+  >
+  > „Má predpísanú privilegovanú formu zásahu do jej vecí (čl. 67 ods. 2 a 3 Ústavy SR; len spôsobom ustanoveným zákonom, resp. len zákonom alebo medzinárodnou zmluvou) a privilegovanú formu ochrany proti takýmto zásahom (čl. 127a Ústavy SR; tzv. komunálna ústavná sťažnosť).“
 
 ### [Čl. 68](04-tretia-a-stvrta-hlava-hospodarstvo-nku-samosprava.md)
 
@@ -342,6 +370,25 @@ Vyťažených bolo 106 judikatúrnych téz z 100 miestnych rozhodnutí.
 - *NS SR* [10Sžsk/42/2017](judikatura/NS-SR-10Sžsk-42-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/b39f6922-f8d1-49c6-b561-01081c2f9380)) — 24. 10. 2018, rozsudok, citovaná pasáž
   > „Preto Národná rada Slovenskej republiky síce zostáva stále jediným vnútroštátnym zákonodarným orgánom (čl. 72 ústavy), nie však jediným orgánom oprávneným normovať obsah spoločenských vzťahov na úrovni zákonnej sily. Za určitých okolností teda slovenské orgány aplikujúce právo (aj súdy) musia skúmať nielen vôľu zákonodarcu, ale aj vôľu únijného tvorcu zodpovedajúcej právnej regulácie, ktorá je z hľadiska právnej relevancie úpravy správania subjektov práva v právnych vzťahoch postavená na roveň, ba niekedy aj nad vôľu zákonodarcu.“
 
+### [Čl. 87](05-piata-hlava-zakonodarna-moc.md)
+
+- *NS SR* [4Sžk/8/2020](judikatura/NS-SR-4Sžk-8-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/7d7197ce-ed2e-4e06-93a3-e369eb883e31)) — 13. 4. 2021, rozsudok, citovaná pasáž
+  > „Zákonodarná moc je ústavnými predpismi zverená najmä Národnej rade Slovenskej republiky [čl. 72, čl. 86 písm. a) Ústavy SR], pričom konkrétne v súlade s čl. 87 ods. 1 Ústavy SR návrh zákona môžu podať výbory Národnej rady Slovenskej republiky, poslanci a vláda Slovenskej republiky, a teda legislatívnou právomocou nepochybne nedisponuje správny, a rovnako ani kasačný súd.“
+
+### [Čl. 93](05-piata-hlava-zakonodarna-moc.md)
+
+- *NSS SR* [2Sfk/37/2025](judikatura/NSS-SR-2Sfk-37-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/0e40db46-1e1d-4ea6-875f-8e4ec79a32d3)) — 25. 5. 2026, rozsudok, citovaná pasáž
+  > „K formulácii jeho záverov prispela i právna úprava referenda v čl. 93 ods. 3 Ústavy, ktorý negatívne vymedzuje, čo nemôže byť jeho predmetom: základné práva a slobody, dane, odvody a štátny rozpočet. Ústava odvody ako ekonomický nástroj teda priamo predpokladá, resp. s určitou mierou pravdepodobnosti vychádza z kasačným súdom nastolenej premisy, že dane a odvody sú typologicky obdobnými verejnými platbami.“
+
+### [Čl. 101](06-siesta-hlava-vykonna-moc.md)
+
+- *NSS SR* [11Svp/1/2024](judikatura/NSS-SR-11Svp-1-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/9448e4d0-7106-4479-833a-78c77c4192ce)) — 16. 2. 2024, uznesenie, citovaná pasáž
+  > „Toto konanie v rámci správneho súdnictva predstavuje mechanizmus súdnej ochrany zákonného rámca slobodnej súťaže politických síl v demokratickej spoločnosti v Slovenskej republike vo vzťahu k prezidentským voľbám, konkrétne ochrany práva navrhovať kandidátov na funkciu hlavy štátu (článok 101 ods. 3 Ústavy Slovenskej republiky). Prijatie návrhu na kandidáta na prezidenta Slovenskej republiky je podmienkou uvedenia tohto kandidáta na hlasovacom lístku, preto kandidát, ktorého kandidatúra nebola predsedom … Národnej rady Slovenskej republiky (alebo v tomto konaní správnym súdom; § 291 ods. 1 SSP) prijatá, sa nemôže zúčastniť na voľbách“
+- *NS SR* [3Volpp/1/2019](judikatura/NS-SR-3Volpp-1-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/25054b15-9294-4eae-92c5-3bfdeba5fc0c)) — 7. 2. 2019, uznesenie, citovaná pasáž
+  > „Zásadnou otázkou bolo, či ide o navrhnutie kandidáta poslaneckým návrhom alebo petičný spôsob navrhnutia kandidáta. Ústava SR priamo tieto dva spôsoby rozlišuje v ustanovení čl. 101 ods. 3.“
+  >
+  > „Z uvedeného ustanovenia Ústavy SR vyplývajú dva spôsoby návrhu kandidátov na prezidenta so samostatným právnym režimom. Z tohto rozdielneho právneho režimu vychádza i zákon č. 180/2014 Z.z. o podmienkach výkonu volebného práva, ktorý v § 103 ods. 1 ustanovuje náležitosti návrhu a v § 103 ods. 2 náležitosti petície samostatne.“
+
 ### [Čl. 102](06-siesta-hlava-vykonna-moc.md)
 
 - *NSS SR* [3Svk/4/2021](judikatura/NSS-SR-3Svk-4-2021.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 22. 2. 2022, rozsudok, citovaná pasáž
@@ -350,6 +397,13 @@ Vyťažených bolo 106 judikatúrnych téz z 100 miestnych rozhodnutí.
   > „Došlo by tým podľa čl. 46 ods. 1 Ústavy a čl. 6 ods. 1 Dohovoru aj k porušeniu základného práva na súdnu ochranu, resp. práva na spravodlivé súdne konanie a zároveň i k neprípustnému zásahu do výlučnej ústavnej právomoci prezidenta Slovenskej republiky danej mu ustanovením čl. 102 ods. 1 písm. j) Ústavy.“
   >
   > „Znamenalo by to nepriamo i narušenie idey rovnováhy, vzájomných bŕzd a protiváh trojdelenia štátnej moci medzi mocou výkonnou, zákonodarnou a súdnou, na ktorej je koncipovaná Ústava.“
+
+### [Čl. 108](06-siesta-hlava-vykonna-moc.md)
+
+- *NSS SR* [7Svk/44/2022](judikatura/NSS-SR-7Svk-44-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/9e8d999f-e603-4abf-aa81-25cc991ed58d)) — 19. 12. 2022, uznesenie, citovaná pasáž
+  > „Čo sa týka posúdenia možnosti preskúmania uznesení vlády v správnom súdnictve, kasačný súd uvádza, že vláda SR je vrcholným orgánom výkonnej moci (čl. 108 ústavy). Podľa § 1aa zákona č. 575/2001 Z.z. o organizácii činnosti vlády a organizácii ústrednej štátnej správy vláda rozhoduje spravidla formou uznesenia vlády, ktoré nepodlieha preskúmaniu súdom (ak osobitný predpis neustanovuje inak, výnimka je stanovená len podľa § 9e zákona č. 45/2011 Z.z. o kritickej infraštruktúre).“
+- *NSS SR* [18SKomp/11/2025](judikatura/NSS-SR-18SKomp-11-2025.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 10. 11. 2025, uznesenie, citovaná pasáž
+  > „Na jednej strane sú to zákonodarné orgány, ktoré zásadne vytvárajú právne normy (v Slovenskej republike Národná rada Slovenskej republiky na základe čl. 72 Ústavy Slovenskej republiky), na druhej strane sú to orgány výkonnej a súdnej moci, ktorých úlohou je tieto právne normy vykonávať a aplikovať v rôznych právnych vzťahoch. Vzhľadom na odlišnosti v postavení súdov (nezávislosť a nestrannosť, porov. čl. 141 ústavy) a orgánov výkonnej moci (riadenie vládou, porov. čl. 108 ústavy) majú obe tieto sústavy orgánov rôzne úlohy, ktoré realizujú rôznymi oprávneniami a v rôznych procesoch.“
 
 ### [Čl. 119](06-siesta-hlava-vykonna-moc.md)
 
@@ -380,6 +434,13 @@ Vyťažených bolo 106 judikatúrnych téz z 100 miestnych rozhodnutí.
   > „Ústavný súd v tejto súvislosti zdôraznil, že právne účinky derogačného nálezu ústavného súdu v konaní podľa čl. 125 ods. 1 ústavy sú orientované (v zásade) pro futuro (ex nunc). Vyplýva to z čl. 125 ods. 3 a 6 ústavy, ktorého zákonným odrazom je § 91 ods. 1 zákona č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky.“
 - *NSS SR* [10Sžak/11/2019](judikatura/NSS-SR-10Sžak-11-2019.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 23. 6. 2023, rozsudok, citovaná pasáž
   > „Ústava v čl. 125 ods. 3 prikazuje zákonodarcovi t. j. orgánu, ktorý vydal taký právny predpis nesúladný s ústavou, uviesť ho do šiestich mesiacov od vyhlásenia rozhodnutia ústavného súdu do súladu s ústavou, ak ide o „podzákonné právne predpisy“ [čl. 125 ods. 1 písm. b) a c) ústavy] aj s inými zákonmi a ak ide o predpisy uvedené v čl. 125 ods. 1 písm. d) ústavy, aj s nariadeniami vlády a so všeobecne záväznými právnymi predpismi ministerstiev a ostatných ústredných orgánov štátnej správy. „Sankciou“ za nesplnenie tejto povinnosti je strata platnosti takého právneho predpisu, jeho časti alebo jednotlivého ustanovenia po márnom uplynutí šiestich mesiacoch legislatívnej pasivity zákonodarcu (normotvorcu) od vyhlásenia nálezu v zbierke zákonov.“
+
+### [Čl. 127a](07-siedma-hlava-ustavny-sud.md)
+
+- *NSS SR* [1SVs/3/2022](judikatura/NSS-SR-1SVs-3-2022.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 28. 4. 2023, uznesenie, citovaná pasáž
+  > „Súčasťou ústavného rozmeru územnej samosprávy sú nasledujúce skutočnosti.“
+  >
+  > „Má predpísanú privilegovanú formu zásahu do jej vecí (čl. 67 ods. 2 a 3 Ústavy SR; len spôsobom ustanoveným zákonom, resp. len zákonom alebo medzinárodnou zmluvou) a privilegovanú formu ochrany proti takýmto zásahom (čl. 127a Ústavy SR; tzv. komunálna ústavná sťažnosť).“
 
 ### [Čl. 128](07-siedma-hlava-ustavny-sud.md)
 
