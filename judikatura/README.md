@@ -16,10 +16,10 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 111 rozhodnutí
 | NS SR | [1Cdo/192/2017](NS-SR-1Cdo-192-2017.md) | 28. 4. 2021 | rozsudok | Čl. 24 | [NS-SR-1Cdo-192-2017.md](NS-SR-1Cdo-192-2017.md) |
 | NS SR | [1CdoR/13/2024](NS-SR-1CdoR-13-2024.md) | 26. 3. 2025 | uznesenie | Čl. 41 | [NS-SR-1CdoR-13-2024.md](NS-SR-1CdoR-13-2024.md) |
 | NS SR | [1MCdo/4/2010](NS-SR-1MCdo-4-2010.md) | 29. 2. 2012 | rozsudok | Čl. 27 | [NS-SR-1MCdo-4-2010.md](NS-SR-1MCdo-4-2010.md) |
-| NS SR | [1Sžhpu/1/2009](NS-SR-1Sžhpu-1-2009.md) | 30. 12. 2013 | rozsudok | Čl. 55 | [NS-SR-1Sžhpu-1-2009.md](NS-SR-1Sžhpu-1-2009.md) |
+| NS SR | [1Sžhpu/1/2009](NS-SR-1Sžhpu-1-2009.md) | 30. 12. 2013 | **zrušený rozsudok** (II. ÚS 893/2014) | Čl. 55 | [NS-SR-1Sžhpu-1-2009.md](NS-SR-1Sžhpu-1-2009.md) |
 | NS SR | [1Sžk/11/2017](NS-SR-1Sžk-11-2017.md) | 20. 2. 2018 | uznesenie | Čl. 68 | [NS-SR-1Sžk-11-2017.md](NS-SR-1Sžk-11-2017.md) |
 | NS SR | [1Sžnz/5/2015](NS-SR-1Sžnz-5-2015.md) | 28. 6. 2016 | rozsudok | Čl. 141 | [NS-SR-1Sžnz-5-2015.md](NS-SR-1Sžnz-5-2015.md) |
-| NS SR | [2Cdo/135/2018](NS-SR-2Cdo-135-2018.md) | 19. 12. 2019 | rozsudok | Čl. 48 | [NS-SR-2Cdo-135-2018.md](NS-SR-2Cdo-135-2018.md) |
+| NS SR | [2Cdo/135/2018](NS-SR-2Cdo-135-2018.md) | 19. 12. 2019 | uznesenie | Čl. 48 | [NS-SR-2Cdo-135-2018.md](NS-SR-2Cdo-135-2018.md) |
 | NS SR | [2Obdo/7/2025](NS-SR-2Obdo-7-2025.md) | 25. 11. 2025 | uznesenie | Čl. 59 | [NS-SR-2Obdo-7-2025.md](NS-SR-2Obdo-7-2025.md) |
 | NS SR | [2Oboer/2/2019](NS-SR-2Oboer-2-2019.md) | 10. 12. 2019 | uznesenie | Čl. 142 | [NS-SR-2Oboer-2-2019.md](NS-SR-2Oboer-2-2019.md) |
 | NS SR | [2Sžf/46/2016](NS-SR-2Sžf-46-2016.md) | 13. 6. 2018 | rozsudok | Čl. 59 | [NS-SR-2Sžf-46-2016.md](NS-SR-2Sžf-46-2016.md) |

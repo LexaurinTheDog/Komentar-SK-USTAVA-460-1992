@@ -266,7 +266,7 @@ Vyťažených bolo 124 judikatúrnych téz z 111 miestnych rozhodnutí.
 
 - *NSS SR* [8Asan/28/2020](judikatura/NSS-SR-8Asan-28-2020.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 31. 7. 2023, rozsudok, citovaná pasáž
   > „Následným rozsudkom krajského súdu, ktorý sa po náleze ústavného súdu márne snažil situáciu zvrátiť postúpením veci späť najvyššiemu súdu, teda bolo porušené minimálne ústavne garantované právo sťažovateľa na zákonného sudcu v zmysle článku 48 ods. 1 Ústavy SR, pretože tento súd nebol na preskúmanie zákonnosti rozhodnutia žalovaného vecne príslušný. Pri uplatnení ústavne konformného výkladu § 440 ods. 1 písm. e/ SSP kasačný súd uzatvára, že tento kasačný dôvod bol sťažovateľom uplatnený opodstatnene, keďže vo veci rozhodol nesprávne obsadený súd, za ktorý sa považuje i vecne nepríslušný súd.“
-- *NS SR* [2Cdo/135/2018](judikatura/NS-SR-2Cdo-135-2018.md) ([plný text](https://www.nsud.sk/data/att/499/517140.fd5ace.pdf)) — 19. 12. 2019, rozsudok, citovaná pasáž
+- *NS SR* [2Cdo/135/2018](judikatura/NS-SR-2Cdo-135-2018.md) ([plný text](https://www.nsud.sk/data/att/499/517140.fd5ace.pdf)) — 19. 12. 2019, uznesenie, citovaná pasáž
   > „Na podporu uvedeného dovolací súd poukazuje aj na judikatúru ústavného súdu - viď PLz. ÚS 2/2015 pod č. 48/2015 Zb. nálezov a uznesení - z hľadiska podstaty a obsahu základného práva na zákonného sudcu garantovaného čl. 48 ods. 1 ústavy je akceptovateľné a udržateľné iba také prerozdelenie už pridelenej veci, t. j. veci už skôr pridelenej tak sudcovi spravodajcovi a súčasne aj ostatným členom senátu všeobecného súdu ako zákonným sudcom, podľa ktorého bude vec pridelená novému senátu toho istého všeobecného súdu, ktorého členom je sudca, ktorému vec bola pôvodne pridelená ako sudcovi spravodajcovi, avšak ostatní členovia nového senátu sa zmenili v súlade s rozvrhom práce príslušného všeobecného súdu.“
 
 ### [Čl. 49](03-druha-hlava-socialne-prava-a-sudna-ochrana.md)
@@ -302,8 +302,14 @@ Vyťažených bolo 124 judikatúrnych téz z 111 miestnych rozhodnutí.
 ### [Čl. 55](04-tretia-a-stvrta-hlava-hospodarstvo-nku-samosprava.md)
 
 - *NS SR* [1Sžhpu/1/2009](judikatura/NS-SR-1Sžhpu-1-2009.md) ([plný text](https://obcan.justice.sk/content/public/item/e99ef955-ca39-415e-afe3-1c7b4f3eb883)) — 30. 12. 2013, rozsudok, citovaná pasáž
+
+  **Zrušený rozsudok.** Citácia má iba historický význam. Ústavný súd SR nálezom sp. zn. II. ÚS 893/2014 zo 17. júna 2015 (body 1 a 2 výroku) rozsudok zrušil a vec vrátil najvyššiemu súdu. Dôvodom bola nezákonná zmena zloženia senátu.
+
   > „Nie všetky praktiky takýchto subjektov však podporujú riadne pôsobenie trhového mechanizmu. Z pohľadu vnútroštátneho práva v tomto smere najviac vyhraňuje, resp. limituje charakter jednotlivých praktík subjektov čl. 55 ústavy, pričom predmetom regulácie (čl. 55 ods. 2 ústavy) sú potom iba tie, ktoré môžu na hospodárstvo Slovenskej republiky z hľadiska znakov trhovej ekonomiky (vrátane aspektov sociálnych a ekologických) negatívne pôsobiť.“
 - *NSS SR* [8Shk/1/2023](judikatura/NSS-SR-8Shk-1-2023.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 23. 4. 2026, rozsudok, citovaná pasáž
+
+  **Pôvod citácie.** V bode 181 kasačný súd preberá záver z bodu 38 nálezu ÚS SR sp. zn. I. ÚS 505/2015 z 13. januára 2016. Podľa bodu 39 nálezu sa v konaní o ochrane hospodárskej súťaže môže uplatniť konkrétne základné procesné právo, ak je splnená podmienka jeho účelu.
+
   > „Ochrana hospodárskej súťaže je osobitným ústavným princípom výslovne zaručeným v čl. 55 ods. 2 ústavy. Z dosiaľ uvedeného ústavný súd vyvodzuje čiastkový záver o tom, že niet ústavnoprávneho dôvodu pre subsumpciu ochrany hospodárskej súťaže do kategórie kvázi trestného práva.“
   >
   > „Z uvedeného tak vyplýva, že Ústavný súd Slovenskej republiky nevidí priestor na uplatňovanie zásad trestného konania v správnych konaniach týkajúcich sa ochrany hospodárskej súťaže.“

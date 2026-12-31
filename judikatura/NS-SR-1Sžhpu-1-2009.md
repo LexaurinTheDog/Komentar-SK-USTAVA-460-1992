@@ -1,5 +1,13 @@
 # NS SR 1Sžhpu/1/2009
 
+**Zrušený rozsudok.** Citácia má iba historický význam. Ústavný súd SR nálezom sp. zn. [II. ÚS 893/2014](https://www.ustavnysud.sk/docDownload/e33472cd-eda6-454d-9bf4-9d541f04a4e0) zo 17. júna 2015 (body 1 a 2 výroku) rozsudok zrušil a vec vrátil najvyššiemu súdu. Dôvodom bola nezákonná zmena zloženia senátu.
+
+Ústavný súd na s. 39 až 41 vysvetlil, prečo nestačilo, že v senáte zostal pôvodný predseda. Ďalšie dve členky senátu boli nahradené bez náhodného výberu a takto zmenený senát rozhodol vo veci samej. Porušil tým právo na zákonného sudcu aj právo na prejednanie veci nezávislým a nestranným súdom.
+
+Po vrátení veci Najvyšší súd SR rozsudkom sp. zn. 5Sžh/2/2015 z 2. novembra 2016 zmenil rozsudok krajského súdu a žaloby všetkých šiestich žalobcov zamietol (výrok, k priebehu konania body 88 až 91). Citovaná pasáž o čl. 55 pochádza zo zrušeného rozsudku z roku 2013.
+
+Ústavný súd SR uznesením sp. zn. [III. ÚS 459/2017](https://www.ustavnysud.sk/docDownload/6c036875-b178-491c-b0d7-ce119a025729) zo 4. júla 2017 odmietol sťažnosti troch spoločností proti postupu a novému rozsudku ako zjavne neopodstatnené. Pri posúdení pridelenia veci po jej vrátení vyzdvihol transparentnosť náhodného výberu senátu (s. 20 až 21).
+
 | | |
 |---|---|
 | Súd | Najvyšší súd Slovenskej republiky |
