@@ -126,6 +126,13 @@ Ustanovenie vyvažuje požiadavku verejnej kontroly súdnictva s ochranou nezáv
 
 Príklad: Súdna rada zistí, že sudca nevie vysvetliť pôvod svojho majetku. Prijme stanovisko, že nespĺňa predpoklady sudcovskej spôsobilosti; o odvolaní sudcu však môže rozhodnúť len disciplinárny súd v disciplinárnom konaní.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/7/2022](https://obcan.justice.sk/content/public/item/072dbd5b-82aa-4293-ab17-773fa910b48a) — 22. 11. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-7-2022.md)
+  > „Povinnosť sudcu spĺňať predpoklady sudcovskej spôsobilosti plynie z § 5 ods. 1 písm. e) zákona o sudcoch. Zároveň z § 5 ods. 1 písm. c) cit. zákona vyplýva povinnosť byť zdravotne spôsobilý na výkon funkcie. Tieto dve spôsobilosti sú upravené samostatne, a tak každá z nich musí mať samostatný obsah.“
+  >
+  > „V týchto prípadoch by stratil zdravotnú spôsobilosť na výkon funkcie sudcu, ktorá by mohla viesť až k návrhu Súdnej rady na jeho odvolanie (čl. 147 ods. 2 Ústavy). Aj čl. 141b ods. 2 Ústavy však ustanovuje, že o strate predpokladov sudcovskej spôsobilosti sa rozhoduje v disciplinárnom konaní. Predmet oboch rozhodovaní tak musí byť odlišný.“
+
 ### Čl. 142
 
 **Znenie predpisu:**
@@ -398,6 +405,11 @@ Kreačný postup kombinuje parlament (návrh) a prezidenta (vymenovanie a odvola
 Generálny prokurátor má aj ďalšie ústavné právomoci: môže podať návrh na začatie konania pred Ústavným súdom (čl. 130 ods. 1 písm. f)) a rozhoduje o sťažnosti sudcu proti začatiu jeho trestného stíhania (čl. 148 ods. 5).
 
 Výkladovou otázkou je, či je prezident návrhom Národnej rady viazaný; text ustanovenia hovorí o vymenovaní „na návrh“, bez výslovnej úpravy prípadného odmietnutia.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/8/2025](https://obcan.justice.sk/content/public/item/41fdc61e-b6d4-4d63-8b3c-0b6dbdc3878e) — 18. 12. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-8-2025.md)
+  > „Znenie Čl. 150 ústavy premietnuté aj do § 2 zákona o prokuratúre, v zmysle ktorého na čele prokuratúry stojí generálny prokurátor, totiž dopadá „len“ na sústavu prokuratúry (§ 38 ods. 1 zákona o prokuratúre), do ktorej Etická komisia prokuratúry formálne nepatrí.“
 
 ### Čl. 151
 

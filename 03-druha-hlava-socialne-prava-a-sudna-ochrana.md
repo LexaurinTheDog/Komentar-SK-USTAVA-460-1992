@@ -148,6 +148,13 @@ Podľa čl. 51 ods. 1 sa práva na štrajk (čl. 37 ods. 4) možno domáhať len
 
 Príklad: Ak by zákon určil, že v podniku môže pôsobiť len jedna odborová organizácia, porušil by čl. 37 ods. 2.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžnz/3/2018](https://obcan.justice.sk/content/public/item/227f58e1-4a38-4759-a0b8-cfa9ac9318bb) — 22. 7. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Sžnz-3-2018.md)
+  > „V tejto súvislosti je nevyhnutné zdôrazniť, že odborové hnutie je špecifická forma združovania zamestnancov.“
+  >
+  > „Vnútroštátna práva úprava odborového združovania zamestnancov je realizáciou medzinárodných záväzkov vyplývajúcich z Dohovoru MOP o slobode združovania a ochrane práva odborovo sa organizovať. Z ustanovenia čl. 37 ods. 2 Ústavy SR implicitne vyplýva, že činnosť odborových organizácii je spojená s určitým podnikom alebo odvetvím.“
+
 ### Čl. 38
 
 **Znenie predpisu:**

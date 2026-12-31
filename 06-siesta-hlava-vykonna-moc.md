@@ -314,6 +314,11 @@ Druhá veta ustanovuje, že za podpredsedu vlády a ministra môže byť vymenov
 
 Odvolanie člena vlády na návrh predsedu vlády upravuje aj čl. 116 ods. 4. Spolu s čl. 110 tak ústava zveruje predsedovi vlády rozhodujúci vplyv na zloženie vlády.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/43/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 30. 7. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-43-2025.md)
+  > „Minister síce podľa čl. 111 ústavy a § 4 ods. 1 zákona č. 575/2001 Z. z. o organizácii činnosti vlády a organizácii ústrednej štátnej správy v znení neskorších predpisov riadi ministerstvo, ale to neznamená, že ich možno celkom stotožňovať, osobitne ak ústava v čl. 122 zveruje oprávnenie vydávať všeobecne záväzné právne predpisy ministerstvu.“
+
 ### Čl. 112
 
 **Znenie predpisu:**
@@ -544,6 +549,13 @@ Ustanovenie dopĺňa právomoc prezidenta udeľovať milosti a amnestie vo vecia
 Ide o výhradu zákona pre organizáciu štátnej správy. Vláda ani prezident nemôžu zriadiť ministerstvo alebo iný orgán štátnej správy vlastným rozhodnutím. Ustanovenie nadväzuje na čl. 86 písm. e), podľa ktorého Národná rada zriaďuje zákonom ministerstvá a ostatné orgány štátnej správy. Rovnaké pravidlo platí pre miestne orgány štátnej správy, ktoré tak nemôžu vznikať ani zanikať len na základe rozhodnutia vlády.
 
 Zákonná forma zabezpečuje parlamentnú kontrolu nad štruktúrou výkonnej moci a umožňuje aj kontrolu ústavnosti podľa čl. 125.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sžik/1/2021](https://obcan.justice.sk/content/public/item/ec29970d-0d15-44e9-b6d8-e1af1f7c7217) — 16. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sžik-1-2021.md)
+  > „Naopak, vykonávateľom štátnej správy môže byť napr. aj samospráva (v režime delegovanej štátnej správy) a nie je vylúčené ani to, aby štátnu správu vykonávali dokonca fyzické osoby, príp. právnické osoby na základe zákonného splnomocnenia.“
+  >
+  > „Napokon, čl. 122 Ústavy SR (na ktorý odkazuje žalobca vo vyjadrení ku kasačnej sťažnosti) neznamená, že vykonávateľmi štátnej správy môžu byť len ústredné orgány štátnej a miestne orgány štátnej správy … keď toto ustanovenie je vo svojej podstatne „iba“ ústavnoprávnym imperatívom pre požiadavku zriaďovania ministerstiev a ostatných ústredných orgánov štátnej správy zákonom a nejedná sa o ustanovenie, ktoré by predstavovalo taxatívny výpočet kategórií vykonávateľov štátnej správy.“
 
 ### Čl. 123
 

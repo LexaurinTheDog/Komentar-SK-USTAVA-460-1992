@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [460/1992 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1992/460/)
 
-Vyťažených bolo 118 judikatúrnych téz z 106 miestnych rozhodnutí.
+Vyťažených bolo 124 judikatúrnych téz z 111 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -193,6 +193,13 @@ Vyťažených bolo 118 judikatúrnych téz z 106 miestnych rozhodnutí.
 - *NSS SR* [6Ssk/76/2025](judikatura/NSS-SR-6Ssk-76-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/8df24188-940f-428c-a940-7933bc4fdf4b)) — 25. 3. 2026, rozsudok, citovaná pasáž
   > „Základné právo na ochranu pred svojvoľným prepúšťaním zo zamestnania, garantované čl. 36 písm. b) Ústavy Slovenskej republiky, nemožno vykladať ako garanciu nemennosti existujúceho pracovného alebo obdobného pracovnoprávneho vzťahu, ani ako absolútny zákaz jeho zmeny či skončenia. Uvedené právo znamená ochranu pred arbitrárnym, teda právne neodôvodneným a zákonom nepodloženým skončením pracovného pomeru. Nezakladá však nárok na zachovanie určitého statusu bez ohľadu na zákonné podmienky a limity, ktoré pre zamestnávateľa vyplývajú z ústavného a zákonného rámca.“
 
+### [Čl. 37](03-druha-hlava-socialne-prava-a-sudna-ochrana.md)
+
+- *NS SR* [3Sžnz/3/2018](judikatura/NS-SR-3Sžnz-3-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/227f58e1-4a38-4759-a0b8-cfa9ac9318bb)) — 22. 7. 2019, uznesenie, citovaná pasáž
+  > „V tejto súvislosti je nevyhnutné zdôrazniť, že odborové hnutie je špecifická forma združovania zamestnancov.“
+  >
+  > „Vnútroštátna práva úprava odborového združovania zamestnancov je realizáciou medzinárodných záväzkov vyplývajúcich z Dohovoru MOP o slobode združovania a ochrane práva odborovo sa organizovať. Z ustanovenia čl. 37 ods. 2 Ústavy SR implicitne vyplýva, že činnosť odborových organizácii je spojená s určitým podnikom alebo odvetvím.“
+
 ### [Čl. 39](03-druha-hlava-socialne-prava-a-sudna-ochrana.md)
 
 - *NSS SR* [6Ssk/29/2025](judikatura/NSS-SR-6Ssk-29-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/fe2e13a5-15ee-4e25-9c6a-f813696cb520)) — 30. 6. 2025, rozsudok, citovaná pasáž
@@ -375,6 +382,13 @@ Vyťažených bolo 118 judikatúrnych téz z 106 miestnych rozhodnutí.
 - *NS SR* [4Sžk/8/2020](judikatura/NS-SR-4Sžk-8-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/7d7197ce-ed2e-4e06-93a3-e369eb883e31)) — 13. 4. 2021, rozsudok, citovaná pasáž
   > „Zákonodarná moc je ústavnými predpismi zverená najmä Národnej rade Slovenskej republiky [čl. 72, čl. 86 písm. a) Ústavy SR], pričom konkrétne v súlade s čl. 87 ods. 1 Ústavy SR návrh zákona môžu podať výbory Národnej rady Slovenskej republiky, poslanci a vláda Slovenskej republiky, a teda legislatívnou právomocou nepochybne nedisponuje správny, a rovnako ani kasačný súd.“
 
+### [Čl. 89](05-piata-hlava-zakonodarna-moc.md)
+
+- *NSS SR* [11Svp/1/2024](judikatura/NSS-SR-11Svp-1-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/9448e4d0-7106-4479-833a-78c77c4192ce)) — 16. 2. 2024, uznesenie, citovaná pasáž
+  > „Neobsahuje žiadnu enumeráciu, pozitívnu a ani negatívnu, ktorá by vzhľadom na ústavný rozsah právomocí predsedu Národnej rady v článku 89 ods. 2 Ústavy Slovenskej republiky vymedzila rozsah tohto zastupovania. Znamená to, že podpredsedovia Národnej rady zastupujú predsedu Národnej rady v celom rozsahu jeho ústavných právomocí podľa článku 89 ods. 2 Ústavy Slovenskej republiky.“
+  >
+  > „Za takto nastavených pravidiel najvyšší správny súd dospel k záveru, že pokiaľ zákon č. 180/2014 Z.z. v § 103 ods. 3 „používa“ pojem predseda Národnej rady Slovenskej republiky myslí sa tým automaticky aj podpredseda Národnej rady Slovenskej republiky.“
+
 ### [Čl. 93](05-piata-hlava-zakonodarna-moc.md)
 
 - *NSS SR* [2Sfk/37/2025](judikatura/NSS-SR-2Sfk-37-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/0e40db46-1e1d-4ea6-875f-8e4ec79a32d3)) — 25. 5. 2026, rozsudok, citovaná pasáž
@@ -405,10 +419,22 @@ Vyťažených bolo 118 judikatúrnych téz z 106 miestnych rozhodnutí.
 - *NSS SR* [18SKomp/11/2025](judikatura/NSS-SR-18SKomp-11-2025.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 10. 11. 2025, uznesenie, citovaná pasáž
   > „Na jednej strane sú to zákonodarné orgány, ktoré zásadne vytvárajú právne normy (v Slovenskej republike Národná rada Slovenskej republiky na základe čl. 72 Ústavy Slovenskej republiky), na druhej strane sú to orgány výkonnej a súdnej moci, ktorých úlohou je tieto právne normy vykonávať a aplikovať v rôznych právnych vzťahoch. Vzhľadom na odlišnosti v postavení súdov (nezávislosť a nestrannosť, porov. čl. 141 ústavy) a orgánov výkonnej moci (riadenie vládou, porov. čl. 108 ústavy) majú obe tieto sústavy orgánov rôzne úlohy, ktoré realizujú rôznymi oprávneniami a v rôznych procesoch.“
 
+### [Čl. 111](06-siesta-hlava-vykonna-moc.md)
+
+- *NSS SR* [7Ssk/43/2025](judikatura/NSS-SR-7Ssk-43-2025.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 30. 7. 2025, rozsudok, citovaná pasáž
+  > „Minister síce podľa čl. 111 ústavy a § 4 ods. 1 zákona č. 575/2001 Z. z. o organizácii činnosti vlády a organizácii ústrednej štátnej správy v znení neskorších predpisov riadi ministerstvo, ale to neznamená, že ich možno celkom stotožňovať, osobitne ak ústava v čl. 122 zveruje oprávnenie vydávať všeobecne záväzné právne predpisy ministerstvu.“
+
 ### [Čl. 119](06-siesta-hlava-vykonna-moc.md)
 
 - *NS SR* [4Sžp/6/2013](judikatura/NS-SR-4Sžp-6-2013.md) ([plný text](https://obcan.justice.sk/content/public/item/9cc9ad1e-6533-4750-8bb8-0f1d8e6e5877)) — 10. 2. 2015, rozsudok, citovaná pasáž
   > „Nemenej významným kritériom pre posudzovanie aplikovateľnosti trestného práva na oblasť správneho trestania je aj delená právomoc orgánov štátu pri rušení uložených sankcií, t. j. prezident republiky v zmysle čl. 102 ods. 1 písm. j) ústavy odpúšťa (zmierňuje) tresty uložené súdmi v trestnom konaní; naopak vláda v zmysle čl. 119 písm. l) ústavy je oprávnená rozhodnúť o udelení amnestie vo veciach priestupkov.“
+
+### [Čl. 122](06-siesta-hlava-vykonna-moc.md)
+
+- *NSS SR* [2Sžik/1/2021](judikatura/NSS-SR-2Sžik-1-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/ec29970d-0d15-44e9-b6d8-e1af1f7c7217)) — 16. 2. 2022, rozsudok, citovaná pasáž
+  > „Naopak, vykonávateľom štátnej správy môže byť napr. aj samospráva (v režime delegovanej štátnej správy) a nie je vylúčené ani to, aby štátnu správu vykonávali dokonca fyzické osoby, príp. právnické osoby na základe zákonného splnomocnenia.“
+  >
+  > „Napokon, čl. 122 Ústavy SR (na ktorý odkazuje žalobca vo vyjadrení ku kasačnej sťažnosti) neznamená, že vykonávateľmi štátnej správy môžu byť len ústredné orgány štátnej a miestne orgány štátnej správy … keď toto ustanovenie je vo svojej podstatne „iba“ ústavnoprávnym imperatívom pre požiadavku zriaďovania ministerstiev a ostatných ústredných orgánov štátnej správy zákonom a nejedná sa o ustanovenie, ktoré by predstavovalo taxatívny výpočet kategórií vykonávateľov štátnej správy.“
 
 ### [Čl. 123](06-siesta-hlava-vykonna-moc.md)
 
@@ -470,6 +496,13 @@ Vyťažených bolo 118 judikatúrnych téz z 106 miestnych rozhodnutí.
 - *NSS SR* [5Snz/1/2024](judikatura/NSS-SR-5Snz-1-2024.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 23. 5. 2024, uznesenie, citovaná pasáž
   > „Súdna rada Slovenskej republiky je ústavný orgán sudcovskej legitimity (čl. 141a ods. 1 Ústavy SR). Pokiaľ členka súdnej rady, ktorá je sudkyňou vykonáva pôsobnosť v rámci súdnej rady nejde o výkon súdnictva, ale o nezávislý výkon pôsobnosti ústavného činiteľa.“
 
+### [Čl. 141b](08-sudy-prokuratura-verejny-ochranca-prav.md)
+
+- *NSS SR* [31D/7/2022](judikatura/NSS-SR-31D-7-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/072dbd5b-82aa-4293-ab17-773fa910b48a)) — 22. 11. 2022, rozhodnutie, citovaná pasáž
+  > „Povinnosť sudcu spĺňať predpoklady sudcovskej spôsobilosti plynie z § 5 ods. 1 písm. e) zákona o sudcoch. Zároveň z § 5 ods. 1 písm. c) cit. zákona vyplýva povinnosť byť zdravotne spôsobilý na výkon funkcie. Tieto dve spôsobilosti sú upravené samostatne, a tak každá z nich musí mať samostatný obsah.“
+  >
+  > „V týchto prípadoch by stratil zdravotnú spôsobilosť na výkon funkcie sudcu, ktorá by mohla viesť až k návrhu Súdnej rady na jeho odvolanie (čl. 147 ods. 2 Ústavy). Aj čl. 141b ods. 2 Ústavy však ustanovuje, že o strate predpokladov sudcovskej spôsobilosti sa rozhoduje v disciplinárnom konaní. Predmet oboch rozhodovaní tak musí byť odlišný.“
+
 ### [Čl. 142](08-sudy-prokuratura-verejny-ochranca-prav.md)
 
 - *NS SR* [6Sžk/11/2019](judikatura/NS-SR-6Sžk-11-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/09b8a6d7-49a3-4e0a-9297-b0ca36d02b9b)) — 15. 10. 2020, rozsudok, citovaná pasáž
@@ -519,6 +552,11 @@ Vyťažených bolo 118 judikatúrnych téz z 106 miestnych rozhodnutí.
   > „Skutočnosť, že Ústava Slovenskej republiky zaradila štátny orgán - prokuratúru do samostatnej ôsmej hlavy, nasvedčuje tomu, že tento orgán nie je orgánom verejnej správy. Predtým platný zákon o prokuratúre (zákon č. 314/1996 Zb.), ani v súčasnosti platný zákon č. 153/2001 Z. z. o prokuratúre nezveruje prokurátorom právomoc rozhodovať o právach a povinnostiach fyzických a právnických osôb v oblasti verejnej správy. Z uvedeného potom jednoznačne vyplýva, že prokuratúru nemožno považovať za orgán verejnej správy v zmysle legálnej definície obsiahnutej v Správnom poriadku, a že rozhodnutia prokurátora sú preto vylúčené z právomoci súdov v správnom súdnictve.“
 - *NS SR* [10Sžk/12/2018](judikatura/NS-SR-10Sžk-12-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/0ca95287-c5c0-4f2c-abd9-7187b1db52b5)) — 21. 8. 2019, uznesenie, citovaná pasáž
   > „Na účely posúdenia prejednávanej veci možno v rámci širšieho ponímania štátu a verejnej správy prokuratúru spolu s ochrancom práv zaradiť v istom smere do moci súdnej, a to v zmysle výkonu prieskumnej právomoci. Podľa čl. 149 Ústavy SR ako aj § 2 zákona č. 153/2001 Z.z. je prokuratúra štátnym orgánom s osobitným postavením a jej úlohou je chrániť práva a zákonom chránené záujmy fyzických a právnických osôb a štátu.“
+
+### [Čl. 150](08-sudy-prokuratura-verejny-ochranca-prav.md)
+
+- *NSS SR* [1Svk/8/2025](judikatura/NSS-SR-1Svk-8-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/41fdc61e-b6d4-4d63-8b3c-0b6dbdc3878e)) — 18. 12. 2025, rozsudok, citovaná pasáž
+  > „Znenie Čl. 150 ústavy premietnuté aj do § 2 zákona o prokuratúre, v zmysle ktorého na čele prokuratúry stojí generálny prokurátor, totiž dopadá „len“ na sústavu prokuratúry (§ 38 ods. 1 zákona o prokuratúre), do ktorej Etická komisia prokuratúry formálne nepatrí.“
 
 ### [Čl. 152](09-deviata-hlava-prechodne-a-zaverecne-ustanovenia.md)
 

@@ -461,6 +461,13 @@ Okrem odseku 2 má predseda Národnej rady aj ďalšie ústavné úlohy – napr
 
 Príklad: Po voľbách do Národnej rady, ešte pred ustanovujúcou schôdzou, zostáva doterajší predseda vo funkcii a môže napríklad vyhlásiť voľby do orgánov územnej samosprávy, ak to vyžaduje ich termín.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [11Svp/1/2024](https://obcan.justice.sk/content/public/item/9448e4d0-7106-4479-833a-78c77c4192ce) — 16. 2. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-11Svp-1-2024.md)
+  > „Neobsahuje žiadnu enumeráciu, pozitívnu a ani negatívnu, ktorá by vzhľadom na ústavný rozsah právomocí predsedu Národnej rady v článku 89 ods. 2 Ústavy Slovenskej republiky vymedzila rozsah tohto zastupovania. Znamená to, že podpredsedovia Národnej rady zastupujú predsedu Národnej rady v celom rozsahu jeho ústavných právomocí podľa článku 89 ods. 2 Ústavy Slovenskej republiky.“
+  >
+  > „Za takto nastavených pravidiel najvyšší správny súd dospel k záveru, že pokiaľ zákon č. 180/2014 Z.z. v § 103 ods. 3 „používa“ pojem predseda Národnej rady Slovenskej republiky myslí sa tým automaticky aj podpredseda Národnej rady Slovenskej republiky.“
+
 ### Čl. 90
 
 **Znenie predpisu:**
