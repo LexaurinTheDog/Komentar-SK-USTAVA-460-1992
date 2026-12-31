@@ -392,6 +392,10 @@ Prokurátori podliehajú osobitným obmedzeniam: nesmú štrajkovať (čl. 37 od
 - *NS SR* [10Sžk/12/2018](https://obcan.justice.sk/content/public/item/0ca95287-c5c0-4f2c-abd9-7187b1db52b5) — 21. 8. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-10Sžk-12-2018.md)
   > „Na účely posúdenia prejednávanej veci možno v rámci širšieho ponímania štátu a verejnej správy prokuratúru spolu s ochrancom práv zaradiť v istom smere do moci súdnej, a to v zmysle výkonu prieskumnej právomoci. Podľa čl. 149 Ústavy SR ako aj § 2 zákona č. 153/2001 Z.z. je prokuratúra štátnym orgánom s osobitným postavením a jej úlohou je chrániť práva a zákonom chránené záujmy fyzických a právnických osôb a štátu.“
 
+**Postavenie prokuratúry a individuálna sťažnosť.** Ústavný súd vysvetlil, že článok 149 vymedzuje postavenie prokuratúry a nezakladá jednotlivcovi základné právo ani slobodu. Časť sťažnosti namietajúcu priamo porušenie tohto článku preto odmietol pre nedostatok právomoci (bod 41).
+
+*Ústavný súd SR, uznesenie zo dňa 17. 9. 2019, [I. ÚS 383/2019](https://www.ustavnysud.sk/docDownload/520e0794-4f0c-4588-bad8-ef176202a3a5).*
+
 ### Čl. 150
 
 **Znenie predpisu:**

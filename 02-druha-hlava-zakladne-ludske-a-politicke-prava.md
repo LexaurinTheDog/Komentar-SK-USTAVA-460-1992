@@ -33,6 +33,18 @@ Príklad: Zamestnávateľ preradí zamestnanca na horšie platenú pozíciu po t
 - *NSS SR* [7Ssk/93/2023](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-93-2023.md)
   > „Ústavný súd jasne uviedol, že kritériá odlišovania uvedené v článku 12 ods. 2 ústavy sú charakteristikami, ktoré sú dané a ktoré jednotlivec nevie ovplyvniť, avšak doby poistenia takýmto typickým kritériom nie sú. Naopak, doba poistenia je štandardným kritériom pre vznik nároku na dôchodok a rozumným dôvodom rozlišovania.“
 
+**Námietka rozdielnej rozhodovacej praxe.** Sťažovateľ poukazoval na odlišnú kvalifikáciu obdobných skutkov. Ústavný súd v bodoch 32 až 34 vysvetlil, že princíp rovnosti zohľadňuje pri ochrane konkrétnych práv. V tejto veci nezistil porušenie označených práv a odmietol aj námietku podľa ods. 1, 2 a 4.
+
+*Ústavný súd SR, uznesenie zo dňa 22. 1. 2015, [II. ÚS 48/2015](https://www.ustavnysud.sk/docDownload/287e1480-3c20-4cce-84fa-437e5b3b2b32).*
+
+**Námietka porušenia čl. 12 pri rozhodovaní o obnove.** Pri odkaze sťažovateľa na odseky 1, 2 a 4 ústavný súd zdôraznil povahu čl. 12 ako všeobecného ústavného princípu a pozitívny záväzok štátu premietnuť antidiskriminačné zásady do právneho poriadku. Samostatnú námietku založenú na tomto článku v danej veci neprijal. Odôvodnenie rozhodnutia o obnove následne preveril aj z hľadiska čl. 46 ods. 1 (body 11, 15 a 16).
+
+*Ústavný súd SR, uznesenie zo dňa 6. 7. 2022, [IV. ÚS 375/2022](https://www.ustavnysud.sk/docDownload/0f8f27f1-0ddf-4ef2-812c-24ff8b9081d0).*
+
+**Dosah odseku 1 v individuálnej veci.** Ústavný súd vyložil odsek 1 ako záväzok štátu premietnuť antidiskriminačné zásady a opatrenia do právneho poriadku. V spore o elektronickú prihlášku ho nepovažoval za priamo aplikovateľný v individuálnom prípade a tejto časti sťažnosti nevyhovel (bod 38).
+
+*Ústavný súd SR, nález zo dňa 22. 10. 2019, [II. ÚS 100/2019](https://www.ustavnysud.sk/docDownload/c1bbe8f4-3293-4e80-8e9b-73831c173969).*
+
 ### Čl. 13
 
 **Znenie predpisu:**
@@ -180,6 +192,66 @@ Príklad: Polícia zadrží podozrivého z krádeže v pondelok o 10.00 hod. Ak 
   >
   > „Ak má byť pozbavenie osobnej slobody (vo všeobecnosti) oprávnené, rozhodnutie musí byť vydané zákonom stanoveným postupom a musí byť účelné a efektívne, pričom všetky podmienky musia byť splnené súčasne“
 
+**Osobná sloboda pri vykonaní uloženého trestu.** Pri preskúmaní postupu pri vydaní príkazu na dodanie do výkonu trestu Ústavný súd SR vychádzal z rozsahu petitu a chronológie vybavenia sťažnosti odsúdeného. Príkaz nasledoval až po zamietnutí sťažnosti s odkladným účinkom. Ústavnú sťažnosť týkajúcu sa odsekov 1, 3 a 4 odmietol ako zjavne neopodstatnenú (body 13 až 20).
+
+*Ústavný súd SR, uznesenie zo dňa 10. 9. 2019, [I. ÚS 366/2019](https://www.ustavnysud.sk/docDownload/697420af-e6b2-45d7-ae01-f0d44411a698).*
+
+**Zákonný spôsob trestného stíhania.** Plénum pri výklade obmedzení ďalšieho dovolania spojilo požiadavku zákonného postupu podľa odseku 2 s medzami výkonu štátnej moci a so súdnou ochranou. Ak doslovný výklad zachováva prístup k súdu, nemožno ho v neprospech obvineného obmedziť rozšírením procesnej prekážky pomocou analógie.
+
+*Ústavný súd SR, uznesenie zo dňa 22. 10. 2014, [PLz. ÚS 3/2014](https://www.ustavnysud.sk/docDownload/c5346579-20d0-4b43-8cc5-ae0c573f81a3).*
+
+**Väzba pri zmene kvalifikácie skutku.** Sťažovateľ porovnával hodinu začiatku väzby s hodinou vydania uznesenia o jej ďalšom trvaní po roku. Pre ústavný súd bolo podstatné skoršie upozornenie na prísnejšiu kvalifikáciu, ktorá zmenila kategóriu činu a tým aj celkovú lehotu väzby. Námietku neprítomnosti obhajcu posúdil oddelene ako neprípustnú.
+
+*Ústavný súd SR, uznesenie zo dňa 21. 2. 2013, [II. ÚS 150/2013](https://www.ustavnysud.sk/docDownload/92d4c80d-5c86-434c-8005-a1460760a88c).*
+
+**Súvislosť medzi namietaným zásahom a napadnutým rozhodnutím.** V bodoch 28, 29 a 48 ústavný súd oddelil rozhodovanie o vine a treste od rozhodovania o trvaní väzby. V konaní o odvolaní proti odsudzujúcemu rozsudku krajský súd nerozhodoval o sťažnosti proti väzobnému uzneseniu. Medzi napadnutým rozhodnutím a vytýkanou nezákonnosťou väzby tak chýbala príčinná súvislosť.
+
+*Ústavný súd SR, uznesenie zo dňa 22. 1. 2015, [II. ÚS 48/2015](https://www.ustavnysud.sk/docDownload/287e1480-3c20-4cce-84fa-437e5b3b2b32).*
+
+**Odvodená námietka osobnej slobody.** Sťažovateľ spojil zásah do osobnej slobody výlučne s tvrdeným porušením práva na súdnu ochranu pri odmietnutí dovolania. Po vylúčení tohto východiska ústavný súd odmietol v bodoch 23 a 24 aj odvodenú námietku. Záver závisel od spôsobu, akým sťažovateľ obe výhrady spojil.
+
+*Ústavný súd SR, uznesenie zo dňa 28. 10. 2021, [II. ÚS 497/2021](https://www.ustavnysud.sk/docDownload/1ab44246-e230-4d21-a274-d65cc837413e).*
+
+**Osobná sloboda pri námietke premlčania výkonu trestu.** Sťažovateľ tvrdil, že trest už nebolo možné vykonať. V časti II.2 ústavný súd preskúmal dôvody, pre ktoré krajský súd považoval premlčaciu dobu za spočívajúcu. V súhrne okolností prípadu akceptoval záver o úmysle vyhýbať sa výkonu trestu pobytom v cudzine. Sťažnosť proti krajskému súdu odmietol ako zjavne neopodstatnenú.
+
+*Ústavný súd SR, uznesenie zo dňa 23. 4. 2015, [II. ÚS 266/2015](https://www.ustavnysud.sk/docDownload/f778ea15-5ea5-470f-b9b2-182c58cac389).*
+
+**Preskúmateľnosť odôvodnenia ďalšieho trvania väzby.** Osoba vo väzbe musí mať možnosť predložiť argumenty proti jej ďalšiemu trvaniu a dostať zrozumiteľnú odpoveď na podstatné právne a skutkové otázky. Ústavný súd označil spôsob, akým sa krajský súd stotožnil s okresným súdom a odkázal na skoršie rozhodnutie, za prípustný, hoci nie ideálny. Dôvody boli sťažovateľovi známe a z uznesenia nevyplývalo, že by súd jeho námietky obišiel.
+
+*Ústavný súd SR, uznesenie zo dňa 18. 10. 2011, [III. ÚS 447/2011](https://www.ustavnysud.sk/docDownload/1af03c6c-a1eb-4b42-bd37-ef425df85a38).*
+
+**Účinná možnosť namietať dôvody väzby.** Pri výklade vypočutia podľa § 72 ods. 2 Trestného poriadku Ústavný súd prihliadol aj na čl. 17 ods. 5 ústavy. Za rozhodujúcu považoval možnosť poznať konkrétne dôvody väzby a vyjadriť sa k nim pred rozhodnutím. Samotná účasť na verejnom zasadnutí o dovolaní v tejto veci nestačila. Výrok nálezu vyslovil porušenie čl. 5 ods. 1 písm. c) a ods. 3 a 4 dohovoru.
+
+*Ústavný súd SR, nález zo dňa 22. 5. 2013, [II. ÚS 597/2012](https://www.ustavnysud.sk/docDownload/59fc7496-efe5-44e6-8ce3-a7ca1890a7e9).*
+
+**Intenzita zásahu pri zaistení žiadateľa o azyl.** V bodoch 32 a 33 kasačný súd zdôraznil, že podľa povahy, trvania, dôsledkov a spôsobu výkonu môže zaistenie dosiahnuť intenzitu pozbavenia osobnej slobody. V posudzovanej veci napriek závažnosti zásahu nezistil dôvod zrušiť rozsudok krajského súdu. Za podstatné považoval konkrétne správanie žiadateľa pri hodnotení rizika úteku.
+
+*NS SR, rozsudok zo dňa 21. 11. 2019, [1Szak/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128396), ECLI:SK:NSSR:2019:7019200748.1.*
+
+**Osobná sloboda pri preskúmaní väzby.** ÚS časť sťažnosti proti prvostupňovému uzneseniu odmietol pre nedostatok právomoci, lebo o opravnom prostriedku rozhodoval NS. Pri kontrole rozhodnutia NS podľa čl. 17 a čl. 5 ods. 1 dohovoru považoval konkrétne odôvodnenie útekovej a preventívnej väzby za ústavne prijateľné.
+
+*Ústavný súd SR, uznesenie zo dňa 15. 11. 2017, [I. ÚS 582/2017](https://www.ustavnysud.sk/docDownload/8f481296-eb14-4cb6-b8b1-564c9608f3ac).*
+
+**Ochrana pred svojvôľou a účel väzby.** NS spojil požiadavku zákonného postupu s ochranou osobnej slobody pred svojvôľou. Zdôraznil výnimočnosť väzby a potrebu použiť iný zákonný prostriedok, ak ním možno dosiahnuť rovnaký účel. V konkrétnej veci posúdil dôveryhodnosť sľubu aj praktickú možnosť dohľadu a sťažnosť zamietol.
+
+*NS SR, uznesenie zo dňa 23. 6. 2015, [2 Tost 20/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=45384).*
+
+**Opätovné rozhodovanie po zrušení väzobného uznesenia.** Pre pochybnosti o nestrannosti sudcu ústavný súd vyslovil porušenie práv podľa ods. 1 a 2 a zrušil uznesenie najvyššieho súdu. V bode 43 uložil pri novom rozhodovaní o sťažnosti zohľadniť aj prípadné zmeny okolností po zrušenom rozhodnutí a preskúmať trvanie dôvodov väzby ku dňu nového rozhodovania.
+
+*Ústavný súd SR, nález zo dňa 22. 6. 2021, [III. ÚS 39/2021](https://www.ustavnysud.sk/docDownload/9ce4ac55-0d93-43b7-aeb1-2083263572b1).*
+
+**Dĺžka skutočného pozbavenia slobody.** Ústavný súd vyslovil porušenie osobnej slobody postupom prvostupňového aj odvolacieho súdu. Zákonné rozdelenie úloh pri nariadení výkonu a započítaní neodstránilo problém zavádzajúcich údajov o čase obmedzenia slobody (body 36 a 41 až 43).
+
+*Ústavný súd SR, nález zo dňa 30. 9. 2021, [III. ÚS 435/2021](https://www.ustavnysud.sk/docDownload/cf9457c6-1b9d-4e67-94c3-577524744953).*
+
+**Zákonný spôsob stíhania.** Ústavný súd spojil článok 17 ods. 2 s otázkou, či možno viesť stíhanie bez súhlasu poškodenej spoločnosti. V bodoch 64 a 68 vytkol aj to, že generálny prokurátor nenapravil rozhodovanie o sťažnosti prokurátorom, ktorého pokyn viedol k vzneseniu obvinenia.
+
+*Ústavný súd SR, nález zo dňa 27. 8. 2020, [II. ÚS 185/2020](https://www.ustavnysud.sk/docDownload/0eb0a859-d626-452e-89fc-e35ccb906f35).*
+
+**Skutkový záver bez opory v dôkazoch.** Ústavný súd spojil nedostatočné preukázanie vedomej účasti sťažovateľky a nedostatky odôvodnenia s uložením trestu odňatia slobody. Vyslovil aj porušenie čl. 17 ods. 2 (bod 25).
+
+*Ústavný súd SR, nález zo dňa 27. 10. 2022, [III. ÚS 505/2022](https://www.ustavnysud.sk/docDownload/fd19fca1-e348-426a-a1cc-a63784ae249d).*
+
 ### Čl. 18
 
 **Znenie predpisu:**
@@ -244,6 +316,28 @@ Príklad: Ak súkromná firma bez právneho základu zverejní na internete zozn
   >
   > „Pritom čl. 19 ods. 2 Ústavy SR nezaručuje ochranu súkromného a rodinného života pred akýmkoľvek zasahovaním. Zaručuje ochranu len pred takým zasahovaním, ktoré je neoprávnené.“
 
+**Odpočúvanie, záznam a ďalšie uchovávanie údajov**
+
+Ústavný súd pri posúdení príkazu Špeciálneho súdu zo 16. júna 2006 rozlíšil zásah do súkromného života od zhromažďovania údajov. Samotné odpočúvanie posudzoval podľa odseku 2, zaznamenávanie komunikácie aj podľa odseku 3. Vydanie príkazu v tejto veci nepovažoval za zásah do dôstojnosti, cti, povesti ani mena podľa odseku 1. Osobitne posúdil aj použitie zariadení, vyhotovenie a uchovávanie výsledkov. Popri zrušení príkazu uložil obom dotknutým policajným útvarom zabezpečiť zničenie záznamov vrátane prepisov a odvodených materiálov týkajúcich sa sťažovateľky.
+
+V samostatnej veci týkajúcej sa Slovenskej informačnej služby (SIS) bolo rozhodujúce, čo sa s údajmi stalo po zrušení súhlasu. Nález z roku 2016 zrušil rozhodnutie krajského súdu. Po čiastočnom povolení obnovy konania sa ústavný súd v roku 2024 zaoberal nezničením materiálov v dispozícii SIS. V bode 51 výslovne označil skorší názor na uloženie sekundárneho materiálu v informačných systémoch SIS za prekonaný. Ochrana sa vzťahovala aj na odvodené správy odhaľujúce súkromie sťažovateľa.
+
+*ÚS SR, III. ÚS 669/2023, 17. 12. 2025, [ECLI:SK:USSR:2025:3.US.669.2023.1](https://www.ustavnysud.sk/docDownload/cddf4e07-2178-4a14-abb8-cb3580d478eb), nález, výroky 1 až 5 a body 15 až 18.*
+
+*ÚS SR, III. ÚS 490/2015, 2. 2. 2016, [ECLI:SK:USSR:2016:3.US.490.2015.1](https://www.ustavnysud.sk/docDownload/2e45a477-3f10-453a-ac9b-5d7474b3e92b), nález, výroky 1 a 2.*
+
+*ÚS SR, III. ÚS 117/2023, 12. 10. 2023, [ECLI:SK:USSR:2023:3.US.117.2023.2](https://www.ustavnysud.sk/docDownload/23235c96-0179-4f42-b3f8-ee341d9c907b), nález, výroky 3 a 4.*
+
+*ÚS SR, III. ÚS 490/2015, 21. 8. 2024, [ECLI:SK:USSR:2024:3.US.490.2015.2](https://www.ustavnysud.sk/docDownload/e8f49aad-0f5c-4d9d-bd8b-0e0b1bfc88fa), nález, výroky 1 a 2 a body 49 až 57.*
+
+**Dôsledky preventívnej väzby pre rodinný život.** Ústavný súd posúdil osobitne aj námietku zásahu do súkromného a rodinného života. Vychádzal z toho, že v tejto veci išlo o oprávnené obmedzenie osobnej slobody s cieľom zabrániť pokračovaniu v trestnej činnosti. Nezistil preto príčinnú súvislosť medzi postupom krajského súdu a namietaným porušením práva podľa odseku 2. Aj túto časť sťažnosti odmietol ako zjavne neopodstatnenú.
+
+*Ústavný súd SR, uznesenie zo dňa 18. 10. 2011, [III. ÚS 447/2011](https://www.ustavnysud.sk/docDownload/1af03c6c-a1eb-4b42-bd37-ef425df85a38).*
+
+**Ochrana osobnosti ako dôvod obmedzenia prejavu.** Najvyšší súd uznal ochranu osobnosti za legitímny cieľ obmedzenia prejavu. V spore o novinový článok skúmal aj zákonnosť, nevyhnutnosť a primeranosť obmedzenia. Pri konkrétnom vyvážení oboch práv vychádzal z nálezu IV. ÚS 107/2010. Prednosť slobody prejavu viazal na okolnosti tohto uverejnenia.
+
+*NS SR, rozsudok zo dňa 13. 8. 2015, [3 Cdo 53/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=46180).*
+
 ### Čl. 20
 
 **Znenie predpisu:**
@@ -280,6 +374,38 @@ Príklad: Štát potrebuje pozemok na stavbu diaľnice. Pozemok možno vyvlastni
   > „dovolací súd uvádza, že posúdenie súladu ústavnosti je v kompetencii ústavného súdu (čl. 152 ústavy). Pokiaľ ústavný súd nerozhodol o nesúlade inštitútu primeranej jednorazovej náhrady za podmienok vyplývajúcich z Elektrizačného zákona, platí prezumpcia jeho ústavnosti, teda súlad s ústavou a tým aj s dohovorom (§ 193 CSP).“
 - *NSS SR* [3Svk/55/2022](https://obcan.justice.sk/content/public/item/1171dc77-6096-4bce-8338-f296294b7358) — 27. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-55-2022.md)
   > „kasačný súd zastáva názor, že nastavovanie limitov a usmernení pre umiestňovanie reklamných stavieb v regulatívoch Územného plánu mesta Nitra nedosahuje intenzitu potrebnú pre jeho vnímanie ako núteného obmedzenia vlastníckeho práva (teda de facto vyvlastnenie). Ide tu o nastavenie podmienok výkonu vlastníckeho práva k pozemkom s ohľadom na limity vychádzajúce zo všeobecných záujmov vyplývajúcich z funkcií určitého územia v obci, ktoré sú chránené zákonom a obec má na nich zákonné splnomocnenie. Kasačný súd preto zastáva názor, že regulatívy obsiahnuté v Územnom pláne mesta Nitra sú úpravou spadajúcou pod čl. 20 ods. 3 Ústavy“
+
+**Majetková námietka odvodená od procesnej.** V bodoch 39 až 42 ústavný súd spojil namietaný zásah do vlastníckeho práva s postupom pri odmietnutí dovolania. Keďže v tomto postupe nezistil tvrdené porušenie súdnej ochrany ani práva na spravodlivé konanie, odmietol aj takto postavenú majetkovú námietku.
+
+*Ústavný súd SR, uznesenie zo dňa 16. 11. 2021, [IV. ÚS 585/2021](https://www.ustavnysud.sk/docDownload/56f5c26b-a4b1-433e-bffa-4172565c5722).*
+
+**Majetková námietka po zamietnutí vylučovacej žaloby.** Ústavný súd posudzoval aj prípadný zásah do vlastníckeho práva a pokojného užívania majetku. Po preskúmaní odpovedí krajského súdu na námietky k vylúčeniu istiny a najvyššieho súdu k prípustnosti dovolania nezistil náznak takého zásahu. Aj túto časť sťažnosti odmietol ako zjavne neopodstatnenú (body 44 a 45).
+
+*Ústavný súd SR, uznesenie zo dňa 20. 3. 2019, [I. ÚS 95/2019](https://www.ustavnysud.sk/docDownload/55c0d966-915a-4286-9041-bb705b5c90ee).*
+
+**Majetkový dosah opomenutého úkonu.** Nepriznanie náhrady trov v dôsledku prehliadnutia vyjadrenia k dovolaniu zasiahlo podľa ústavného súdu aj do majetkových práv sťažovateľky. Popri porušení práva na súdnu ochranu preto vyslovil porušenie čl. 20 ods. 1 a čl. 1 dodatkového protokolu (body 14 až 16).
+
+*Ústavný súd SR, nález zo dňa 15. 6. 2023, [III. ÚS 194/2023](https://www.ustavnysud.sk/docDownload/7c2b3f46-c53c-48ae-971f-addc281d4e76).*
+
+**Majetkový dosah sporu a prípustnosť dovolania.** Sťažnosť proti odmietavému uzneseniu otvárala iba otázku prípustnosti dovolania. Ani úspech sťažovateľa by nezaväzoval dovolací súd vyhovieť mu vo veci samej. Námietku podľa odseku 1 preto Ústavný súd odmietol ako zjavne neopodstatnenú (bod 13).
+
+*Ústavný súd SR, uznesenie zo dňa 28. 10. 2021, [III. ÚS 580/2021](https://www.ustavnysud.sk/docDownload/db75922f-f187-4fa5-bdc1-0b5b156255db).*
+
+**Majetkový účinok procesného rozhodnutia.** Neprihliadnutie na prihlášku pre vzhľad elektronického formulára zhoršilo možnosť uspokojiť pohľadávky veriteľky v konkurze. Ústavný súd preto popri porušení práva na súdnu ochranu zistil aj zásah do práva vlastniť majetok. Zrušil druhý výrok napadnutého uznesenia (body 34 až 36).
+
+*Ústavný súd SR, nález zo dňa 22. 10. 2019, [II. ÚS 100/2019](https://www.ustavnysud.sk/docDownload/c1bbe8f4-3293-4e80-8e9b-73831c173969).*
+
+**Rozdielna intenzita zásahu pri rozhodovaní o trovách.** Vzhľadom na výšku sporných trov 158,15 eura ústavný súd v tejto veci nezistil zásah dostatočnej intenzity do práva vlastniť majetok. Súčasne vyslovil porušenie práva na súdnu ochranu pre vnútornú rozpornosť posúdenia procesného zavinenia (body 29 a 30).
+
+*Ústavný súd SR, nález zo dňa 20. 2. 2020, [II. ÚS 157/2019](https://www.ustavnysud.sk/docDownload/4002ca62-7019-4a9a-844b-10529781046b).*
+
+**Vlastníctvo a odôvodnenie ústavnej sťažnosti.** V bode 18 Ústavný súd pri rozsudku krajského súdu vychádzal zo záveru, že predchodcovia sťažovateľov sporné pozemky podľa predloženého výmeru nenadobudli. V tejto súvislosti označil námietku za zjavne neopodstatnenú. V bodoch 24 až 30 pri námietke podľa čl. 20 ods. 1 proti všetkým trom rozhodnutiam uviedol aj iný dôvod odmietnutia. Sťažovatelia nevysvetlili, ako malo dôjsť k zásahu do vlastníckeho práva.
+
+*Ústavný súd SR, uznesenie zo dňa 30. 10. 2019, [II. ÚS 301/2019](https://www.ustavnysud.sk/docDownload/6893dd36-a732-4f6b-9313-974633e8e13b).*
+
+**Odvodená majetková námietka.** Sťažovateľ založil výhradu voči majetkovým účinkom náhrady trov na tvrdenom porušení procesných práv. Keďže Ústavný súd v preskúmanom postupe nezistil namietaný nedostatok, ani takto odôvodnená majetková námietka neobstála (bod 22).
+
+*Ústavný súd SR, uznesenie zo dňa 14. 4. 2026, [III. ÚS 229/2026](https://www.ustavnysud.sk/docDownload/38502779-6594-4db6-a440-e6e1f6cc07a5).*
 
 ### Čl. 21
 
@@ -337,6 +463,12 @@ Príklad: Zamestnávateľ, ktorý bez právneho základu otvára súkromnú poš
   >
   > „Podľa názoru Najvyššieho súdu Slovenskej republiky teda samotná skutočnosť, že príkaz na odpočúvanie a záznam telekomunikačnej činnosti neobsahuje odôvodnenie, resp. jeho odôvodnenie je po obsahovej stránke nedostatočné, nemusí mať za každých okolností ten následok, že dôkaz získaný na základe takéhoto príkazu je po podaní obžaloby v súdnom konaní nepoužiteľný. Z nálezov Ústavného súdu Slovenskej republiky (napr. I. ÚS 274/2005, I. ÚS 117/2007, III. ÚS 80/2008, II. ÚS 28/2009, IV. ÚS 121/2009 a ďalšie) v podstate vyplýva, že ak príkaz na zaznamenávanie telekomunikačnej činnosti nie je dostatočne odôvodnený, spravidla pôjde o porušenie čl. 22 ods. 1, ods. 2 Ústavy Slovenskej republiky a čl. 8 ods. 2 Európskeho dohovoru o ľudských právach, avšak v prípade, že skutočnosti uvedené v obžalobe sú podporené aj inými zákonnými dôkazmi, takéto dôkazy získané na základe predmetných odposluchov je možné použiť ako usvedčujúci dôkaz.“
 
+**Čo musí vysvetliť súd pri povolení odpočúvania**
+
+V počiatočnom štádiu vyšetrovania ešte súd nemá informácie, ktoré sa majú odpočúvaním získať. Aj vtedy však musí vysvetliť, na základe čoho očakáva získanie relevantných informácií a prečo záujem na odhalení trestnej činnosti v konkrétnej veci prevažuje nad ochranou súkromia. V posudzovanom príkaze súd prevzal výrok uznesenia o začatí trestného stíhania a tvrdenie prokurátora o podozrení. Formulárový záver o možnom objasnení korupcie neukázal, ako súd posúdil legitímny cieľ a primeranosť zásahu. Ústavný súd vyslovil porušenie oboch odsekov čl. 22 a príkaz zrušil.
+
+*ÚS SR, III. ÚS 669/2023, 17. 12. 2025, [ECLI:SK:USSR:2025:3.US.669.2023.1](https://www.ustavnysud.sk/docDownload/cddf4e07-2178-4a14-abb8-cb3580d478eb), nález, výroky 1 a 2 a body 10 až 15.*
+
 ### Čl. 23
 
 **Znenie predpisu:**
@@ -369,6 +501,10 @@ Príklad: Opatrenie, ktorým by sa na základe zákona z dôvodu ochrany verejn�
   > „Úvodom Najvyšší správny súd Slovenskej republiky uvádza, že právo na slobodný výber miesta pobytu fyzickej osoby (sloboda pobytu) je ústavou zaručené základné právo (čl. 23 ods.1 ústavy). Obmedziť túto slobodu je možné iba zákonom, ak je to nevyhnutné pre bezpečnosť štátu, udržanie verejného poriadku, ochranu zdravia alebo ochranu práv a slobôd iných a na vymedzených územiach aj v záujme ochrany prírody ( čl. 23 ústavy).“
   >
   > „Avšak ani povinnosť občana mať formálne evidovaný svoj jeden trvalý pobyt a samotné hlásenie trvalého pobytu v určitom mieste nelimituje občana v slobodnom výbere miesta jeho zdržiavania sa a … pobytu. Ohlásenie trvalého pobytu má evidenčný charakter.“
+
+**Zákonný dôvod vyhostenia podľa ods. 5.** V konaní o sťažnosti proti potvrdeniu vyhostenia ústavný súd skúmal vzťah § 82 ods. 1 a vtedajšieho § 83 ods. 5 zákona č. 404/2011 Z. z. Za ústavne prijateľné považoval, že všeobecný súd prihliadol aj na spôsob získania pobytu. Sťažovateľ získal pobyt na základe účelového manželstva.
+
+*Ústavný súd SR, uznesenie zo dňa 23. 5. 2014, [IV. ÚS 297/2014](https://www.ustavnysud.sk/docDownload/3bfd9c47-a665-4262-a815-7fa13e581361).*
 
 ### Čl. 24
 
@@ -461,6 +597,18 @@ Príklad: Ak by zákon ukladal vydavateľovi novín povinnosť predložiť pred 
   > „Vo veciach ochrany osobnosti musí byť vždy zohľadnená ochrana slobody prejavu, a to v rozsahu jej ústavných záruk, ako i záruk v zmysle dohovoru.“
   >
   > „Rozhodujúcou otázkou pre posúdenie jeho akceptovateľnosti v konkrétnom prípade je preto otázka jeho primeranosti, teda či obmedzenie práva na slobodu prejavu zodpovedá zásade proporcionality.“
+
+**Sloboda šíriť informácie ako dôvod účasti v spore.** Pri žalobe proti vysielateľovi Najvyšší súd v bode 24 zohľadnil, že rozhodnutie založené na protiprávnosti konania tvorcov filmu môže obmedziť aj slobodu autorky vyhľadávať, prijímať a rozširovať idey a informácie. Tento možný následok podporil jej právny záujem na výsledku sporu. Súd nerozhodol o prednosti slobody prejavu pred súkromím žalobkyne.
+
+*NS SR, uznesenie zo dňa 22. 11. 2016, [6Cdo/181/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=153702), ECLI:SK:NSSR:2016:1411213987.1.*
+
+**Správa o podozrení vo veci verejného záujmu.** Pri správe o ohrození bezpečnosti ústavného činiteľa súd hodnotil pôvod informácií u orgánov činných v trestnom konaní, ich dostupnosť v čase publikácie a polemickú formuláciu. Článok rozlišoval podozrenie od viny. Ani možnosť identifikácie osoby časťou čitateľov za týchto okolností neodôvodnila uložené ospravedlnenie a náhradu ujmy.
+
+*Ústavný súd SR, nález zo dňa 28. 10. 2010, [IV. ÚS 107/2010](https://www.ustavnysud.sk/docDownload/d2d64e91-ef03-49e2-9c6a-7f06796d8648).*
+
+**Použitie testu proporcionality po vrátení veci.** Pri strete s ochranou osobnosti súd odkázal na otázky, kto informáciu uverejnil, koho sa týkala, čo obsahovala, kde, kedy a ako odznela. Dovolateľ spochybnil viaceré odpovede. Keďže ich už v tej istej veci odôvodnil ústavný súd, najvyšší súd akceptoval postup odvolacieho súdu, ktorý z nich vychádzal.
+
+*NS SR, rozsudok zo dňa 13. 8. 2015, [3 Cdo 53/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=46180).*
 
 ### Čl. 27
 
@@ -586,6 +734,10 @@ Príklad: Cudzinec s trvalým pobytom v obci môže kandidovať za poslanca obec
   >
   > „Najvyšší správny súd ustálil záver, že povaha zisteného porušenia volebného práva neumožňuje v prejednávanej veci presne kvantifikovať jeho vplyv na výsledky volieb, pretože vzhľadom na čl. 30 ods. 3 ústavy (a teda tajnosť hlasovania) nemožno prihliadať na to, že voliči ktorí spoločne volili boli rodinní príslušníci a teda volili rovnako.“
 
+**Odstránená prekážka registrácie.** V bode 38 okresný súd posudzoval dôsledky nezaregistrovania kandidáta po späťvzatí kolidujúcej listiny. Trvanie na už odstránenom nedostatku označil za formalistické. Pri posúdení zásahu prihliadol aj na voličov, ktorí by kandidatúru podporili.
+
+*Okresný súd Prešov, uznesenie zo dňa 16. 9. 2022, [12S/1/2022](https://obcan.justice.sk/content/public/item/6ddcec2f-c8e1-4fea-898a-77434e57274a), ECLI:SK:OSPO:2022:8022200469.1.*
+
 ### Čl. 31
 
 **Znenie predpisu:**
@@ -606,6 +758,10 @@ Príklad: Ak by zákon umožnil vysielať predvolebné relácie vo verejnoprávn
   > „Evolutívny výklad daný potrebou reagovať na aktuálny spoločenský vývoj charakterizovaný novými, najmä „online“ formami volebnej kampane, ako aj výklad v súlade s čl. 31 ústavy a účelový a systematický výklad vedú Najvyšší správny súd k záveru, že porušenia volebného moratória s možným vplyvom na ústavnosť a zákonnosť volieb sa možno dopustiť nielen konaním, ktoré spadá pod ustanovenie § 14 ods. 1 zákona o volebnej kampani (zverejňovanie informácií cez tradičné hromadné informačné prostriedky), ale aj konaním kandidáta alebo politickej strany spadajúcim pod všeobecný pojem volebnej kampane podľa § 2 ods. 1 zákona o volebnej kampani počas obdobia 48 hodín pred dňom konania volieb na základe § 2 ods. 2 zákona o volebnej kampani.“
 - *NSS SR* [11Svp/1/2024](https://obcan.justice.sk/content/public/item/9448e4d0-7106-4479-833a-78c77c4192ce) — 16. 2. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-11Svp-1-2024.md)
   > „Všeobecnosť princípu slobodnej súťaže politických síl sa tak prirodzene praktickým uplatňovaním zužuje a je smerovaná do volebného procesu i volebnej kampane. Vzájomná spojitosť článku 30 a článku 31 Ústavy Slovenskej republiky je neprehliadnuteľná aj v rozhodovacej činnosti Ústavného súdu Slovenskej republiky, keď vo väčšine prípadoch sa porušenie článku 31 Ústavy Slovenskej republiky namieta práve v spojení s článkom 30 Ústavy Slovenskej republiky“
+
+**Slobodná súťaž pri registrácii.** Okresný súd v bode 35 uviedol ochranu slobodnej súťaže politických síl ako východisko výkladu volebných pravidiel. V bodoch 36 až 39 potom skúmal, či prekážka registrácie v čase rozhodovania komisie ešte existovala. Po späťvzatí jednej listiny dôvod na odmietnutie registrácie nezistil.
+
+*Okresný súd Prešov, uznesenie zo dňa 16. 9. 2022, [12S/1/2022](https://obcan.justice.sk/content/public/item/6ddcec2f-c8e1-4fea-898a-77434e57274a), ECLI:SK:OSPO:2022:8022200469.1.*
 
 ### Čl. 32
 

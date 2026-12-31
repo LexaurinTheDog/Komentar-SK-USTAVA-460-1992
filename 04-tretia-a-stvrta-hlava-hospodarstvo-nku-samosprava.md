@@ -23,8 +23,14 @@ Príklad: Ak by zákon priznal jedinému podniku výlučné právo na poskytovan
 **Judikatúra (z miestnych zdrojov):**
 
 - *NS SR* [1Sžhpu/1/2009](https://obcan.justice.sk/content/public/item/e99ef955-ca39-415e-afe3-1c7b4f3eb883) — 30. 12. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžhpu-1-2009.md)
+
+  **Zrušený rozsudok.** Citácia má iba historický význam. Ústavný súd SR nálezom sp. zn. II. ÚS 893/2014 zo 17. júna 2015 (body 1 a 2 výroku) rozsudok zrušil a vec vrátil najvyššiemu súdu. Dôvodom bola nezákonná zmena zloženia senátu.
+
   > „Nie všetky praktiky takýchto subjektov však podporujú riadne pôsobenie trhového mechanizmu. Z pohľadu vnútroštátneho práva v tomto smere najviac vyhraňuje, resp. limituje charakter jednotlivých praktík subjektov čl. 55 ústavy, pričom predmetom regulácie (čl. 55 ods. 2 ústavy) sú potom iba tie, ktoré môžu na hospodárstvo Slovenskej republiky z hľadiska znakov trhovej ekonomiky (vrátane aspektov sociálnych a ekologických) negatívne pôsobiť.“
 - *NSS SR* [8Shk/1/2023](https://www.nssud.sk/rozhodovacia-cinnost/) — 23. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Shk-1-2023.md)
+
+  **Pôvod citácie.** V bode 181 kasačný súd preberá záver z bodu 38 nálezu ÚS SR sp. zn. I. ÚS 505/2015 z 13. januára 2016. Podľa bodu 39 nálezu sa v konaní o ochrane hospodárskej súťaže môže uplatniť konkrétne základné procesné právo, ak je splnená podmienka jeho účelu.
+
   > „Ochrana hospodárskej súťaže je osobitným ústavným princípom výslovne zaručeným v čl. 55 ods. 2 ústavy. Z dosiaľ uvedeného ústavný súd vyvodzuje čiastkový záver o tom, že niet ústavnoprávneho dôvodu pre subsumpciu ochrany hospodárskej súťaže do kategórie kvázi trestného práva.“
   >
   > „Z uvedeného tak vyplýva, že Ústavný súd Slovenskej republiky nevidí priestor na uplatňovanie zásad trestného konania v správnych konaniach týkajúcich sa ochrany hospodárskej súťaže.“

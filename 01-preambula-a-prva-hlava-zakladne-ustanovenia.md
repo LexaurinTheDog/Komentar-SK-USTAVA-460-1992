@@ -43,6 +43,18 @@ Princíp právneho štátu podľa odseku 1 slúži v praxi aj ako samostatné re
 - *NS SR* [7Sžrk/2/2018](https://obcan.justice.sk/content/public/item/7205386d-b65d-4738-85d6-ee3452e31c34) — 29. 5. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžrk-2-2018.md)
   > „Vo vzťahu k uvedenej námietke sťažovateľa kasačný súd konštatuje, že rozsudok Krajského súdu v Bratislave č. k. 1S 85/2014 z 03.07.2014 zaväzuje iba účastníkov daného konania v predmetnej veci a nie je pre účastníkov v tomto konaní záväzný s pripustením skutočnosti, že nie je možné v súvislosti so zásadou právnej istoty ho opomínať, najmä pokiaľ sa jedná o analogickú, resp. totožnú skutkovú situáciu. Judikatúra Ústavného súdu Slovenskej republiky ako aj judikatúra Najvyššieho súdu Slovenskej republiky nie je absolútna.“
 
+**Princípy právneho štátu v individuálnej sťažnosti.** V bodoch 35 až 37 ústavný súd odlíšil princípy uvedené v čl. 1 od konkrétnej garancie základného práva. Námietku v konaní podľa čl. 127 posudzoval v spojení s označenými právami sťažovateľa. Keďže ich porušenie nezistil, odmietol aj túto časť sťažnosti.
+
+*Ústavný súd SR, uznesenie zo dňa 22. 1. 2015, [II. ÚS 48/2015](https://www.ustavnysud.sk/docDownload/287e1480-3c20-4cce-84fa-437e5b3b2b32).*
+
+**Zrozumiteľnosť prechodného pravidla.** Pri druhej vete § 437 ods. 4 Trestného zákona plénum zistilo, že ani štandardné výkladové metódy nedávajú jednoznačnú odpoveď na otázku prerušenia premlčania pri zmene zákona. Neistotu o tom, ktoré pravidlo použiť na skoršie konanie, spojilo s rizikom rozdielneho rozhodovania a s narušením predvídateľnosti. Vyslovilo nesúlad tejto vety s princípom právneho štátu.
+
+*Ústavný súd SR, nález zo dňa 10. 9. 2014, [PL. ÚS 9/2013](https://www.ustavnysud.sk/docDownload/5d61667e-1700-40e6-a146-3515c41c322c).*
+
+**Uplatnenie princípov pri individuálnej sťažnosti.** V odseku 1 videl Ústavný súd základné princípy štátu. Samotné toto ustanovenie podľa neho nezakladalo konkrétne základné právo uplatniteľné sťažnosťou podľa čl. 127. Túto námietku pri predbežnom prerokovaní odmietol ako zjavne neopodstatnenú (bod 12).
+
+*Ústavný súd SR, uznesenie zo dňa 28. 10. 2021, [III. ÚS 580/2021](https://www.ustavnysud.sk/docDownload/db75922f-f187-4fa5-bdc1-0b5b156255db).*
+
 ### Čl. 2
 
 **Znenie predpisu:**
@@ -67,6 +79,18 @@ Príklad: Obecný úrad vyzve podnikateľa, aby predložil doklad, ktorý žiadn
 
 - *NSS SR* [10Sžk/15/2019](https://obcan.justice.sk/content/public/item/3cda79cb-fd6c-42fe-aa65-f4a19b01d563) — 27. 10. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžk-15-2019.md)
   > „Práve tu je ťažisko činnosti správneho súdnictva, pretože dikcia zákona nemôže byť interpretovaná izolovane, mimo zmyslu a účelu zákona, cieľa právnej regulácie, ktorý zákon sleduje. Orgány štátu realizujúc svoju rozhodovaciu právomoc sú pri výkone svojej moci povinné postupovať v zmysle čl. 2 ods. 2 ústavy, s prihliadnutím na to, že súčasne sú viazané aj právnou úpravou obsiahnutou v medzinárodných zmluvách, ktorými je Slovenská republika viazaná (čl. 7 Ústavy SR) a po vstupe Slovenskej republiky do Európskeho spoločenstva, Európskej únie postupovať tiež v súlade s právne záväznými predpismi Európskeho spoločenstva, Európskej únie.“
+
+**Medze konania štátu a ochrana konkrétneho práva.** Podľa bodov 38 a 39 uznesenia čl. 2 ods. 2 vymedzuje hranice konania štátnych orgánov. V individuálnej sťažnosti súd viazal jeho použitie na porušenie určitého základného práva alebo slobody sťažovateľa. Samostatnú výhradu voči postupu krajského súdu preto nepovažoval za opodstatnenú.
+
+*Ústavný súd SR, uznesenie zo dňa 22. 1. 2015, [II. ÚS 48/2015](https://www.ustavnysud.sk/docDownload/287e1480-3c20-4cce-84fa-437e5b3b2b32).*
+
+**Viazanosť orgánov verejnej moci pri zmene trestného zákona.** Plénum spojilo porušenie čl. 2 ods. 2 s konkrétnym dôsledkom druhej vety § 437 ods. 4 Trestného zákona. Ak by ju orgány činné v trestnom konaní a súdy použili aj na spätné uplatnenie nepriaznivejšieho zákona, konali by v rozpore s čl. 50 ods. 6 ústavy. Podľa súdu tento rozpor nebolo možné odstrániť tým, že si orgán vyberie medzi osobitným prechodným a všeobecným časovým pravidlom.
+
+*Ústavný súd SR, nález zo dňa 10. 9. 2014, [PL. ÚS 9/2013](https://www.ustavnysud.sk/docDownload/5d61667e-1700-40e6-a146-3515c41c322c).*
+
+**Hranice rozhodovania podľa petitu.** Po odmietnutí sťažnosti pre nedostatok splnomocnenia ústavný súd doplnil, že môže rozhodovať len o požadovanom výroku voči označenému porušovateľovi. Petit nesmeroval proti uzneseniu najvyššieho súdu, takže jeho ústavnosť súd neskúmal. Vychádzal z vtedajšieho § 20 ods. 4 zákona č. 38/1993 Z. z. (body 18 a 19).
+
+*Ústavný súd SR, uznesenie zo dňa 15. 8. 2018, [I. ÚS 271/2018](https://www.ustavnysud.sk/docDownload/b2fea25c-41e6-4e10-804c-5d1bec52724b).*
 
 ### Čl. 3
 
